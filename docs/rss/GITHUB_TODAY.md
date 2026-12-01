@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-11-30
+# 📊 🌟 GitHub Trending Daily - 2026-12-01
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **1269809** ⭐ | **134129** 🍴
+**10** Projects | **1349611** ⭐ | **152611** 🍴
 
-**Top Languages:** `TypeScript` (7) · `JavaScript` (2) · `C++` (1)
+**Top Languages:** `TypeScript` (6) · `JavaScript` (2) · `Rust` (1)
 
-**Updated:** 2026-11-30 07:36 UTC
+**Updated:** 2026-12-01 15:33 UTC
 
 **Categories:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 Daily Top 10
 
-### 1. [firecrawl](https://github.com/firecrawl/firecrawl)
+### 1. [ponytail](https://github.com/DietrichGebert/ponytail)
 
 > 🤖 **Why Recommend**  
-> *Firecrawl is a powerful knowledge infrastructure designed to enhance AI agents by enabling seamless web data access. It offers three main services: Firecrawl Local, which allows users to run the tool on their machines for scraping and crawling; Firecrawl Cloud, a hosted solution that scales scraping tasks and provides access to over 550 data providers; and Self-hosting for complete control over the infrastructure. Core features include search, scrape, interact, and agent capabilities, ensuring AI agents can efficiently gather and process web data in various formats.*
+> *Ponytail is a JavaScript project designed to make AI agents work like the laziest senior developer, emphasizing efficiency and simplicity in coding. With over 202,708 stars, it reduces code by up to 53%, while improving time, cost, and testing efficacy. Key features include advanced code reviews, comprehensive repo audits, and a unique command structure that prioritizes minimalism without sacrificing security or accessibility. The latest version (5) enhances performance across various tasks, showcasing a focus on reusability and reduced complexity.*
 
-- ⭐ 213205 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-11-30
-
-![firecrawl](2026/11-30/2026-11-30_daily-top_firecrawl.png)
-
-### 2. [ponytail](https://github.com/DietrichGebert/ponytail)
-
-> 🤖 **Why Recommend**  
-> *Ponytail is an innovative AI agent that streamlines coding by mimicking the efficiency of a seasoned developer. It reduces code complexity by up to 53%, cutting development time and costs while maintaining high-quality outputs. Core features include `/ponytail-review` for in-depth code analysis, `/ponytail-audit` for comprehensive repo checks, and a user-friendly command structure. Ponytail emphasizes essential coding practices, ensuring security and accessibility without unnecessary bloat. With 201,690 stars, it integrates seamlessly with various agents and showcases proven results in enhanced coding efficiency.*
-
-- ⭐ 201690 stars
+- ⭐ 202708 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-11-30
+- 📅 Updated: 2026-12-01
 
-![ponytail](2026/11-30/2026-11-30_daily-top_ponytail.png)
+![ponytail](2026/12-01/2026-12-01_daily-top_ponytail.png)
+
+### 2. [firecrawl](https://github.com/firecrawl/firecrawl)
+
+> 🤖 **Why Recommend**  
+> *Firecrawl is a powerful knowledge infrastructure designed to enhance AI agents by connecting them to the web and to Alexandria, a comprehensive data library. With over 214K stars, it offers three main services: Firecrawl Local for on-premise scraping, Firecrawl Cloud for scalable solutions with integrated search and data providers, and self-hosting options. Key features include web search, data scraping, interactive navigation, and an autonomous agent for data retrieval. Firecrawl supports multiple SDKs, making it versatile for various development environments.*
+
+- ⭐ 214243 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-01
+
+![firecrawl](2026/12-01/2026-12-01_daily-top_firecrawl.png)
 
 ### 3. [ECC](https://github.com/affaan-m/ECC)
 
 > 🤖 **Why Recommend**  
-> *ECC is an advanced performance optimization system for coding agents like Claude Code, Codex, and Cursor, featuring 72 specialized agents and 328 skills to enhance development workflows. Key features include automated planning, continuous learning, security scanning via AgentShield, and a universal guided setup for various environments. ECC ensures optimized context management, reusable workflows, and robust agent collaboration, making it ideal for efficient coding, testing, and security audits. Its open-source nature and extensive documentation support seamless integration and community collaboration.*
+> *ECC is an advanced performance optimization system for coding agents, integrating skills, instincts, memory, and security. Key features include 72 specialized agents, 328 reusable skills, and 99 command shims for diverse tasks like planning, code review, and build fixing. It supports multiple platforms, including Claude Code, Codex, and Cursor, offering seamless installation and integration. ECC emphasizes TDD, security audits, and continuous learning through its AgentShield security scanning. The system is designed for efficient collaboration and enhances productivity in software development.*
 
-- ⭐ 313172 stars
+- ⭐ 314235 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-11-30
+- 📅 Updated: 2026-12-01
 
-![ECC](2026/11-30/2026-11-30_daily-top_ECC.png)
+![ECC](2026/12-01/2026-12-01_daily-top_ECC.png)
 
 ### 4. [AFFiNE](https://github.com/toeverything/AFFiNE)
 
 > 🤖 **Why Recommend**  
-> *AFFiNE is a next-gen, open-source knowledge base that merges planning, creating, and sorting in a privacy-first, local-first environment. With over 80,000 stars on GitHub, it offers a unique canvas for rich text, sticky notes, and embedded content, along with real-time collaboration. AFFiNE features a multimodal AI partner for enhanced productivity and supports self-hosting and customization. It serves as a versatile alternative to Notion and Miro, incorporating tools for wiki management, presentations, and digital asset organization.*
+> *AFFiNE is an open-source, privacy-focused knowledge base that merges productivity and creativity, offering a versatile platform for writing, drawing, and planning. Key features include a fully integrated canvas for various content types, real-time collaboration, and a multimodal AI assistant for enhanced creativity. Users can self-host and customize their experience, while pre-built templates and extensive documentation support seamless onboarding. With over 81,000 stars, AFFiNE aims to redefine digital workspace solutions, positioning itself as a powerful alternative to Notion and Miro.*
 
-- ⭐ 80513 stars
+- ⭐ 81149 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-11-30
+- 📅 Updated: 2026-12-01
 
-![AFFiNE](2026/11-30/2026-11-30_daily-top_AFFiNE.png)
+![AFFiNE](2026/12-01/2026-12-01_daily-top_AFFiNE.png)
 
 ### 5. [stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
 > 🤖 **Why Recommend**  
-> *Stitch Skills is a TypeScript library of Agent Skills designed for integration with the Stitch MCP server, adhering to the Agent Skills open standard for seamless compatibility with coding agents like Codex, Antigravity, and Claude Code. With over 14,500 stars, it offers a suite of plugins including design, build, and utility skills. Core features include converting code to design, generating React components, and enhancing prompts. Users can easily install skills globally or selectively, streamlining workflows for design management and code generation within Stitch projects.*
+> *Stitch Skills is a TypeScript library of Agent Skills designed for use with the Stitch MCP server, adhering to the Agent Skills open standard for compatibility with coding agents like Codex, Antigravity, and Claude Code. It offers a comprehensive suite of plugins, including `stitch-design` for design workflows, `stitch-build` for code generation and integration, and `stitch-utilities` for enhancing prompts and generating design specifications. With features like converting code to designs, generating React components, and creating comprehensive DESIGN.md files, Stitch Skills streamlines the development process for modern applications.*
 
-- ⭐ 14514 stars
+- ⭐ 15141 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-11-30
+- 📅 Updated: 2026-12-01
 
-![stitch-skills](2026/11-30/2026-11-30_daily-top_stitch-skills.png)
+![stitch-skills](2026/12-01/2026-12-01_daily-top_stitch-skills.png)
 
-### 6. [AnyPS5](https://github.com/boykopovar/AnyPS5)
+### 6. [opencode](https://github.com/anomalyco/opencode)
 
 > 🤖 **Why Recommend**  
-> *AnyPS5 is a powerful tool for automatically porting PS5 executables to Linux and Windows, with over 63,000 stars on GitHub. It features a relinker that converts executables to the target system's native format without emulation, alongside implementations of system PRX libraries for dynamic linking. The project supports SDL-mapped controllers and customizable input configurations. Users can access a web converter, track per-game compatibility, and participate in a dedicated Discord community. It aims for research and preservation, adhering to GNU GPL v2 licensing.*
+> *OpenCode is an open-source AI coding agent built with TypeScript, boasting over 230,000 stars on GitHub. It features two primary agents: a full-access development agent and a read-only planning agent, ideal for code exploration. OpenCode offers a desktop application for macOS, Windows, and Linux, along with easy installation via package managers. Users can access extensive documentation and contribute to the project through GitHub. Join the community via Discord for support and collaboration. For more details, visit opencode.ai.*
 
-- ⭐ 63330 stars
+- ⭐ 230417 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-01
+
+![opencode](2026/12-01/2026-12-01_daily-top_opencode.png)
+
+### 7. [rustdesk](https://github.com/rustdesk/rustdesk)
+
+> 🤖 **Why Recommend**  
+> *RustDesk is an open-source remote desktop application built in Rust, designed for self-hosting as an alternative to TeamViewer. With over 132,000 stars, it offers features like easy setup, full control of data, and no configuration required. Users can utilize its rendezvous/relay server or create their own. Key services include secure remote connections, file transfer, and clipboard synchronization across platforms. RustDesk prioritizes security and user privacy, making it a reliable choice for remote access needs. Contributions are welcomed, and multi-language support is available.*
+
+- ⭐ 132473 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-01
+
+![rustdesk](2026/12-01/2026-12-01_daily-top_rustdesk.png)
+
+### 8. [plugins](https://github.com/cursor/plugins)
+
+> 🤖 **Why Recommend**  
+> *The "plugins" project is a repository of official Cursor plugins designed for various developer tools, frameworks, and SaaS products, featuring a user-friendly architecture with standalone plugin directories. Key highlights include plugins for teaching, continual learning, CI workflows, and numerous integrations with popular platforms like Google, Salesforce, and GitHub. Each plugin has a dedicated manifest and offers functionalities such as code reviews, email management, document handling, and analytics. The project has garnered 20,773 stars, showcasing its popularity and utility.*
+
+- ⭐ 20773 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-01
+
+![plugins](2026/12-01/2026-12-01_daily-top_plugins.png)
+
+### 9. [pi](https://github.com/earendil-works/pi)
+
+> 🤖 **Why Recommend**  
+> *Pi is an extensible AI agent toolkit designed for custom workflows, featuring a unified LLM API, interactive coding agent CLI, and terminal UI. Users can adapt Pi with extensions, skills, and prompt templates, sharing them via npm or git. Core functionalities include interactive usage, automation in print or JSON mode, and RPC control. The toolkit supports various AI providers and offers a robust SDK for app development. Pi emphasizes customization, ease of installation, and community collaboration, making it ideal for developers seeking to enhance their AI capabilities.*
+
+- ⭐ 125056 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-01
+
+![pi](2026/12-01/2026-12-01_daily-top_pi.png)
+
+### 10. [openvino](https://github.com/openvinotoolkit/openvino)
+
+> 🤖 **Why Recommend**  
+> *OpenVINO™ is an open-source toolkit designed for optimizing and deploying AI inference across various domains, including computer vision and natural language processing. Key features include inference optimization for popular frameworks (PyTorch, TensorFlow, ONNX), broad platform compatibility (CPU, GPU, NPU), and a supportive community ecosystem. The toolkit allows seamless integration of models, offers extensive documentation and tutorials, and supports Generative AI applications. OpenVINO™ enhances performance and efficiency, making it a valuable resource for AI developers.*
+
+- ⭐ 13416 stars
 - 💻 C++
-- 📅 Updated: 2026-11-30
+- 📅 Updated: 2026-12-01
 
-![AnyPS5](2026/11-30/2026-11-30_daily-top_AnyPS5.png)
-
-### 7. [opencode](https://github.com/anomalyco/opencode)
-
-> 🤖 **Why Recommend**  
-> *OpenCode is an open-source AI coding agent designed to enhance coding productivity. With over 230,000 stars on GitHub, it offers a robust CLI and a desktop application for macOS, Windows, and Linux. Core features include two built-in agents: a full-access agent for development and a read-only agent for code exploration. Users can switch between these agents easily and utilize a general subagent for complex tasks. OpenCode emphasizes community engagement, with resources for documentation and contribution available on its website and Discord channel.*
-
-- ⭐ 230078 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-11-30
-
-![opencode](2026/11-30/2026-11-30_daily-top_opencode.png)
-
-### 8. [pi](https://github.com/earendil-works/pi)
-
-> 🤖 **Why Recommend**  
-> *Pi is an extensible AI agent toolkit designed for customizable workflows. It features a unified LLM API supporting multiple providers, an interactive coding agent CLI, and a terminal UI (TUI) for seamless user interaction. Core functionalities include the ability to create and share extensions, skills, and prompt templates via npm. Pi supports automation in print or JSON modes and offers RPC control, along with a TypeScript SDK for app development. With robust defaults and a strong emphasis on community contributions, Pi empowers developers to tailor their AI interactions effectively.*
-
-- ⭐ 124784 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-11-30
-
-![pi](2026/11-30/2026-11-30_daily-top_pi.png)
-
-### 9. [plugins](https://github.com/cursor/plugins)
-
-> 🤖 **Why Recommend**  
-> *The "plugins" GitHub project offers a collection of official Cursor plugins for developer tools, frameworks, and SaaS products, boasting over 20,460 stars. Each plugin is self-contained with its own manifest and directory structure. Key features include plugins for teaching, continual learning, CI workflows, and integrations with popular services like Google, Salesforce, and Zoom. The project enables developers to scaffold new plugins, conduct PR reviews, and manage tasks across various platforms, enhancing productivity and automation in software development. The repository follows an MIT license.*
-
-- ⭐ 20460 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-11-30
-
-![plugins](2026/11-30/2026-11-30_daily-top_plugins.png)
-
-### 10. [mailflare](https://github.com/hieunc229/mailflare)
-
-> 🤖 **Why Recommend**  
-> *Mailflare is a self-hosted email solution for professionals and teams, offering a comprehensive suite including custom domain email, calendar, file storage, and booking features, all backed by AI agents for enhanced productivity. Key highlights include personal/shared mailboxes, advanced email routing, and support for multiple databases and storage options. Users can deploy on Cloudflare, Docker, or Vercel, with a cloud service option available. Mailflare supports 34 languages and provides free email receiving and sending options, making it a flexible alternative to Google Workspace.*
-
-- ⭐ 8063 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-11-30
-
-![mailflare](2026/11-30/2026-11-30_daily-top_mailflare.png)
+![openvino](2026/12-01/2026-12-01_daily-top_openvino.png)
 
 ---
 
@@ -140,4 +140,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-11-30 07:36:55 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-01 15:33:26 UTC
