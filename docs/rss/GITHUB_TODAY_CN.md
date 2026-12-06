@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-05
+# 📊 🌟 GitHub Trending Daily - 2026-12-06
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **796355** ⭐ | **84985** 🍴
+**10** 个项目 | **884703** ⭐ | **138523** 🍴
 
-**热门语言:** `TypeScript` (5) · `JavaScript` (3) · `C++` (1)
+**热门语言:** `TypeScript` (6) · `C++` (2) · `JavaScript` (1)
 
-**更新时间:** 2026-12-05 07:08 UTC
+**更新时间:** 2026-12-06 06:58 UTC
 
 **分类分布:**
 
@@ -21,112 +21,112 @@
 ### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **推荐理由**  
-> *Orca is an open-source platform for managing a fleet of bots using your own subscriptions like Claude Code and Codex, accessible on desktop, mobile, and remote servers. Key features include orchestrating agent tasks, seamless chat and terminal integration, mobile notifications, and GitHub/Linear task management. Users can run bots in various environments, review AI outputs, and utilize a CLI for automation. With support for multiple platforms and agents, Orca enhances productivity by facilitating real-time collaboration and task execution across devices.*
+> *Orca is an open-source platform that enables users to run a fleet of bots using their own subscriptions, such as Claude Code and Codex, accessible on desktop, mobile, and remote servers. Key features include orchestrating tasks with multiple agents, seamless integration with GitHub and Linear, and a mobile app for real-time notifications and interactions. Users can manage tasks via chat or CLI, review AI outputs, and utilize plugins for customization. With support for various CLI agents, Orca enhances productivity by allowing isolated environments for parallel workflows.*
 
-- ⭐ 156966 stars
+- ⭐ 158763 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![orca](2026/12-05/2026-12-05_daily-top_orca.png)
+![orca](2026/12-06/2026-12-06_daily-top_orca.png)
 
-### 2. [ECC](https://github.com/affaan-m/ECC)
-
-> 🤖 **推荐理由**  
-> *ECC is an advanced agent harness performance optimization system designed for coding environments like Claude Code, Codex, and more. With 72 specialized agents, 328 skills, and 99 command shims, it empowers developers to plan, implement, test, and review code efficiently. Key features include automated security scanning via AgentShield, continuous learning through instinct-based memory, and a guided setup for seamless integration across multiple platforms. ECC supports various languages and frameworks while ensuring code quality through systematic checks and TDD workflows, making it an essential tool for modern software development.*
-
-- ⭐ 316709 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-05
-
-![ECC](2026/12-05/2026-12-05_daily-top_ECC.png)
-
-### 3. [fframes](https://github.com/dmtrKovalenko/fframes)
+### 2. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **推荐理由**  
-> *fframes is a fast, programmatic video rendering framework built in Rust, designed for efficient iteration and real-time previews. It boasts industry-leading rendering speeds, over 30x faster than comparable tools. Users can create videos by composing SVG frames using the `svgr!` macro, enabling seamless integration with AI agents for content generation. The framework includes a wide array of examples, showcasing diverse capabilities like audio visualization and complex animations. With easy installation and extensive documentation, fframes streamlines video creation for developers.*
+> *OpenUI is a framework-agnostic Generative UI platform utilizing a compact, streaming-first language, OpenUI Lang, that reduces token usage by up to 67% compared to JSON. Key features include built-in component libraries for major frameworks (React, Vue, Svelte, Angular), prompt generation from component libraries, and a streaming renderer for live UI updates. The project supports robust applications like chat interfaces and assistants. With 18,472 stars on GitHub, OpenUI aims to streamline model-generated UI development while promoting community engagement through Discord and comprehensive documentation.*
 
-- ⭐ 5307 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-05
-
-![fframes](2026/12-05/2026-12-05_daily-top_fframes.png)
-
-### 4. [archify](https://github.com/tt-a1i/archify)
-
-> 🤖 **推荐理由**  
-> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams, offering 10 diagram types and features like Architecture Diagnosis, explainer pages, and PR walkthroughs. Users can describe their concepts to an AI agent, which generates customizable HTML outputs for easy exploration and sharing. With support for various agents like Claude Code and Codex, Archify facilitates detailed visualization of complex systems while enabling community contributions and integrations. It boasts over 103,000 stars on GitHub, showcasing its popularity and utility.*
-
-- ⭐ 103432 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-05
-
-![archify](2026/12-05/2026-12-05_daily-top_archify.png)
-
-### 5. [plugins](https://github.com/cursor/plugins)
-
-> 🤖 **推荐理由**  
-> *The "plugins" project offers a collection of official Cursor plugins tailored for popular developer tools, frameworks, and SaaS products, leveraging TypeScript. With over 21,000 stars, it features plugins like "Teaching" for learning management, "Gmail" and "Google Drive" for productivity, and "Cursor SDK" for app development. Each plugin includes a standalone directory and a manifest for easy integration. The repository supports a multi-plugin marketplace structure, facilitating seamless access to diverse functionalities for development, productivity, and integrations, all under an MIT license.*
-
-- ⭐ 21729 stars
+- ⭐ 18472 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![plugins](2026/12-05/2026-12-05_daily-top_plugins.png)
+![openui](2026/12-06/2026-12-06_daily-top_openui.png)
 
-### 6. [crossdesk](https://github.com/kunkundi/crossdesk)
+### 3. [Strata](https://github.com/Niko1221/Strata)
 
 > 🤖 **推荐理由**  
-> *CrossDesk is a lightweight, cross-platform remote desktop software supporting Windows, macOS, Linux, iOS, Android, and web access. Key features include direct IP connections for LAN access, multi-device management with DeskHub, terminal control with ANSI and graphics rendering, and high-quality video/audio streaming. It offers bidirectional file transfers, trusted device restrictions, and self-hosting capabilities. With over 11,700 stars on GitHub, CrossDesk is designed for flexible remote access and control, making it ideal for personal and professional use.*
+> *Strata is an open-source AI inference engine that allows users to run powerful AI models on consumer hardware, including Intel, AMD, Nvidia, and Apple devices. With a one-click installation for Windows, Linux, and Mac, Strata supports various model packs tailored to different hardware capabilities, enabling tasks like chatting, coding, and image processing locally. It features a user-friendly desktop app, terminal commands for advanced users, and compatibility with popular AI tools. Strata emphasizes privacy and independence, requiring no user accounts.*
 
-- ⭐ 11726 stars
+- ⭐ 52308 stars
 - 💻 C++
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![crossdesk](2026/12-05/2026-12-05_daily-top_crossdesk.png)
+![Strata](2026/12-06/2026-12-06_daily-top_Strata.png)
 
-### 7. [ohmygame](https://github.com/WhiteTowerAI/ohmygame)
+### 4. [TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 > 🤖 **推荐理由**  
-> *OhMyGame is an open-source game development studio leveraging AI to facilitate solo game creation. Key features include an integrated canvas for managing game assets—such as design documents, art, and code—allowing seamless collaboration and organization. The AI agent aids in drafting designs, coding, live testing, and publishing games online. Users can extend functionality with plugins and integrate personal AI models. Notable capabilities include multiplayer support, easy publishing, and a community platform for sharing creations. Available for macOS and Windows, OhMyGame is in beta, inviting user feedback for improvement.*
+> *TradingAgents is a cutting-edge research tool aimed at agentic finance, built in TypeScript and boasting 125,500 stars on GitHub. It enables users to conduct financial research using various AI models, including Tauric AI, OpenAI, and self-hosted solutions. Key features include an intuitive command interface, agent capabilities for equity research, macro strategy, and risk analysis, along with skills for company evaluation and market analysis. Users can generate reports, resume sessions, and customize agents. Get started by signing up for an API key at Tauric Research.*
 
-- ⭐ 5364 stars
+- ⭐ 125500 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![ohmygame](2026/12-05/2026-12-05_daily-top_ohmygame.png)
+![TradingAgents](2026/12-06/2026-12-06_daily-top_TradingAgents.png)
 
-### 8. [astryx](https://github.com/meta/astryx)
-
-> 🤖 **推荐理由**  
-> *Astryx is an open-source, fully customizable design system developed by Meta, currently in Beta and built on React 19+. It features over 150 accessible components, brand-level theming, and a cohesive CLI for easy integration. Key highlights include open internals allowing deep component customization, no styling lock-in with StyleX, and seamless collaboration between human developers and AI tools. With extensive documentation, a live Storybook, and customizable themes, Astryx serves as a versatile solution for building modern applications efficiently.*
-
-- ⭐ 34959 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-05
-
-![astryx](2026/12-05/2026-12-05_daily-top_astryx.png)
-
-### 9. [agent-skills](https://github.com/addyosmani/agent-skills)
+### 5. [ECC](https://github.com/affaan-m/ECC)
 
 > 🤖 **推荐理由**  
-> *Agent Skills is a production-grade library designed to enhance AI coding agents with structured workflows that emulate senior engineering practices. It features 26 skills that guide agents through the software development lifecycle, from defining and planning to building, verifying, and shipping. Key highlights include automated activation of skills based on developer actions, a fast CLI for installation into various agents, and specialized personas for targeted reviews. This project ensures quality and consistency, embedding best practices from Google's engineering culture.*
+> *ECC is an advanced performance optimization system for coding agents, designed to enhance workflows across platforms like Claude Code, Codex, and Kimi. It features 72 specialized agents, 328 reusable skills, and 99 command shims for efficient coding practices. Key highlights include continuous learning capabilities, memory management, security audits via AgentShield, and a guided setup process. ECC supports various harnesses with tailored adapters, ensuring seamless integration and enhanced productivity for software development. The project is open-source and MIT-licensed, fostering community contributions.*
 
-- ⭐ 122719 stars
+- ⭐ 317257 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![agent-skills](2026/12-05/2026-12-05_daily-top_agent-skills.png)
+![ECC](2026/12-06/2026-12-06_daily-top_ECC.png)
 
-### 10. [openui](https://github.com/thesysdev/openui)
+### 6. [fframes](https://github.com/dmtrKovalenko/fframes)
 
 > 🤖 **推荐理由**  
-> *OpenUI is a full-stack, framework-agnostic Generative UI framework that utilizes OpenUI Lang, a compact language for structured UI generation designed for streaming output. Key features include built-in component libraries for various UI elements, progressive rendering in React, Vue, Svelte, and Angular, and efficient token usage—up to 67% fewer tokens than JSON. Services include CLI scaffolding, support for chat interfaces, and integrations with LangChain. OpenUI aims to streamline the creation of dynamic user interfaces while maintaining control over component output.*
+> *fframes is a high-performance video rendering framework developed in Rust, designed for efficient and rapid video creation through code. With over 5,800 stars, it boasts industry-leading rendering speeds—30x faster than alternatives like Remotion. Users can create videos by composing SVG frames, utilizing real-time previews for instant feedback. Key features include seamless integration with AI agents, customizable templates, and support for various codecs. The framework is ideal for developers looking to generate dynamic visual content quickly and effectively.*
 
-- ⭐ 17444 stars
+- ⭐ 5846 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-06
+
+![fframes](2026/12-06/2026-12-06_daily-top_fframes.png)
+
+### 7. [infisical](https://github.com/Infisical/infisical)
+
+> 🤖 **推荐理由**  
+> *Infisical is an open-source security infrastructure platform designed to manage secrets, certificates, privileged access, and AI agent access. Key features include a user-friendly dashboard for secret management, secret syncing with popular platforms, robust secret scanning, and comprehensive certificate lifecycle management. It also offers an Infisical Key Management System (KMS) and privileged access management (PAM) with session recording. Infisical supports self-hosting and cloud deployment, aiming to enhance security accessibility for all teams.*
+
+- ⭐ 32135 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-05
+- 📅 Updated: 2026-12-06
 
-![openui](2026/12-05/2026-12-05_daily-top_openui.png)
+![infisical](2026/12-06/2026-12-06_daily-top_infisical.png)
+
+### 8. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+> 🤖 **推荐理由**  
+> *chrome-devtools-mcp is a powerful TypeScript-based tool that enables coding agents like Antigravity and Copilot to control and inspect live Chrome browsers. With over 61,000 stars, it provides essential features such as advanced browser debugging, performance insights through Chrome DevTools, and reliable automation using Puppeteer. The project includes a Model-Context-Protocol (MCP) server and a CLI for seamless browser interactions. Key skills focus on debugging, performance optimization, and accessibility audits, making it a comprehensive solution for web development automation and analysis.*
+
+- ⭐ 61086 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-06
+
+![chrome-devtools-mcp](2026/12-06/2026-12-06_daily-top_chrome-devtools-mcp.png)
+
+### 9. [bitcoin](https://github.com/bitcoin/bitcoin)
+
+> 🤖 **推荐理由**  
+> *Bitcoin Core is the primary software for connecting to the Bitcoin peer-to-peer network, enabling the download and validation of blocks and transactions. It features a built-in wallet and a graphical user interface. The project emphasizes rigorous testing, with automated unit tests and comprehensive CI for stability across platforms. Regularly updated, it is maintained under the MIT license, and contributions are encouraged via a well-defined workflow. For more information and downloads, visit the official site at bitcoin.org.*
+
+- ⭐ 91368 stars
+- 💻 C++
+- 📅 Updated: 2026-12-06
+
+![bitcoin](2026/12-06/2026-12-06_daily-top_bitcoin.png)
+
+### 10. [plugins](https://github.com/cursor/plugins)
+
+> 🤖 **推荐理由**  
+> *The "plugins" project hosts official Cursor plugins for various developer tools, frameworks, and SaaS products, boasting 21,968 stars on GitHub. Each plugin is structured with its own manifest and includes diverse functionalities such as skill mapping, CI workflows, and automated memory updates. Key plugins include Teaching, Continual Learning, and integrations with major platforms like Google Drive, GitHub, and Zoom. The repository supports a multi-plugin marketplace framework, enabling seamless plugin management and extensive integration options for developers.*
+
+- ⭐ 21968 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-06
+
+![plugins](2026/12-06/2026-12-06_daily-top_plugins.png)
 
 ---
 
@@ -140,4 +140,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-05 07:08:31 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-06 06:58:07 UTC
