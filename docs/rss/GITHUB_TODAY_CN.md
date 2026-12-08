@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-07
+# 📊 🌟 GitHub Trending Daily - 2026-12-08
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **413607** ⭐ | **90823** 🍴
+**10** 个项目 | **427303** ⭐ | **75836** 🍴
 
-**热门语言:** `C++` (4) · `TypeScript` (4) · `Rust` (1)
+**热门语言:** `TypeScript` (4) · `C++` (3) · `Rust` (2)
 
-**更新时间:** 2026-12-07 07:30 UTC
+**更新时间:** 2026-12-08 10:39 UTC
 
 **分类分布:**
 
@@ -21,112 +21,112 @@
 ### 1. [Strata](https://github.com/Niko1221/Strata)
 
 > 🤖 **推荐理由**  
-> *Strata is an open-source AI inference engine that enables users to run large AI models locally on Windows, Linux, and Mac hardware, supporting Intel, AMD, Nvidia, and Apple devices. With a one-click installation, Strata allows seamless interaction with models for chatting, coding, and image processing without the need for an account. It offers a variety of model packs tailored for different hardware capabilities, ensuring optimal performance. The project has garnered significant community support, evidenced by over 54,882 stars on GitHub.*
+> *Strata is an open-source AI inference engine designed to run powerful AI models on consumer hardware, compatible with Intel, AMD, Nvidia, and Apple devices. With one-click installation for Windows, Linux, and Mac, users can engage with AI for chat, coding, and image processing without needing an account. The platform supports various model packs tailored for different hardware specifications, enhancing performance based on available resources. Key features include a user-friendly desktop app, terminal commands for advanced users, and integration with popular coding tools.*
 
-- ⭐ 54882 stars
+- ⭐ 57131 stars
 - 💻 C++
-- 📅 Updated: 2026-12-07
+- 📅 Updated: 2026-12-08
 
-![Strata](2026/12-07/2026-12-07_daily-top_Strata.png)
+![Strata](2026/12-08/2026-12-08_daily-top_Strata.png)
 
 ### 2. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **推荐理由**  
-> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for efficient model-generated user interfaces. It features OpenUI Lang, a compact language that uses up to 67% fewer tokens than JSON, enabling structured and streaming UI generation. Key highlights include built-in component libraries for React, Vue, Svelte, and Angular, as well as a unique streaming renderer for progressive UI updates. OpenUI supports chat interfaces, app surfaces, and offers a CLI for rapid project scaffolding, making it ideal for creating interactive applications effortlessly.*
+> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for structured, streaming output. With its compact OpenUI Lang, it efficiently generates UI components for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, using up to 67% fewer tokens than JSON. Key features include built-in component libraries, a streaming renderer for progressive updates, and integration with chat platforms like Slack and Microsoft Teams for interactive messaging. The project offers extensive documentation, a CLI for scaffolding, and a vibrant community for support.*
 
-- ⭐ 19702 stars
+- ⭐ 21120 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-07
+- 📅 Updated: 2026-12-08
 
-![openui](2026/12-07/2026-12-07_daily-top_openui.png)
+![openui](2026/12-08/2026-12-08_daily-top_openui.png)
 
-### 3. [infisical](https://github.com/Infisical/infisical)
+### 3. [magnitude](https://github.com/magnitudedev/magnitude)
 
 > 🤖 **推荐理由**  
-> *Infisical is an open-source security infrastructure platform designed to manage secrets, certificates, privileged access, and AI agent access. Key features include centralized secrets management with versioning and rotation, certificate lifecycle management, and privileged access management (PAM) with approval workflows. It also offers secret scanning to prevent leaks, dynamic secrets for on-demand access, and an Agent Vault for secure API calls. Infisical aims to enhance security accessibility for all teams, providing both cloud and self-hosted deployment options.*
+> *Magnitude is an open-source inference engine designed to run powerful models on everyday Macs and PCs. It efficiently utilizes GPU, RAM, and SSD resources, making it compatible with Apple Silicon, NVIDIA, AMD, Intel, or just CPU. Key features include automatic kernel tuning for optimal performance, seamless integration with existing agents like Pi and Codex, and the ability to handle large models by streaming data from SSD to RAM and GPU. With no token costs and a focus on privacy, Magnitude is a free, user-friendly solution for local model inference.*
 
-- ⭐ 32741 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-07
-
-![infisical](2026/12-07/2026-12-07_daily-top_infisical.png)
-
-### 4. [fframes](https://github.com/dmtrKovalenko/fframes)
-
-> 🤖 **推荐理由**  
-> *fframes is a high-performance programmatic video rendering framework built in Rust, designed for rapid iteration and real-time previews. With rendering speeds over 30x faster than competitors, it allows users to compose videos through code, utilizing SVG trees returned by Rust functions. Key features include support for various video formats, a user-friendly command-line interface for creating and previewing videos, and extensive examples to inspire developers. The framework integrates seamlessly with AI agents for efficient video creation, making it ideal for developers seeking speed and flexibility in video production.*
-
-- ⭐ 6155 stars
+- ⭐ 12324 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-07
+- 📅 Updated: 2026-12-08
 
-![fframes](2026/12-07/2026-12-07_daily-top_fframes.png)
+![magnitude](2026/12-08/2026-12-08_daily-top_magnitude.png)
 
-### 5. [llama.cpp](https://github.com/ggml-org/llama.cpp)
-
-> 🤖 **推荐理由**  
-> *llama.cpp is a high-performance library for LLM (Large Language Model) inference in C/C++, boasting over 137,000 stars on GitHub. Built on the ggml framework, it enables seamless model execution on various hardware, both locally and in the cloud. Key features include a user-friendly CLI for model interaction, an OpenAI-compatible API server, and support for multimodal applications such as text-to-speech. Installation is straightforward via curl, PowerShell, Docker, or pre-built binaries. Comprehensive documentation and community contributions are encouraged to enhance functionality.*
-
-- ⭐ 137984 stars
-- 💻 C++
-- 📅 Updated: 2026-12-07
-
-![llama.cpp](2026/12-07/2026-12-07_daily-top_llama.cpp.png)
-
-### 6. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+### 4. [archify](https://github.com/tt-a1i/archify)
 
 > 🤖 **推荐理由**  
-> *chrome-devtools-mcp is a powerful TypeScript library enabling coding agents like Antigravity and Copilot to control and inspect live Chrome browsers via a Model-Context-Protocol (MCP) server and CLI. Key features include performance insights through trace recording, advanced debugging capabilities (network analysis, screenshots, console logging), and reliable automation with Puppeteer. The project supports Google Chrome and emphasizes privacy, with options for usage statistics management. Ideal for enhancing agent functionality in web development and debugging tasks.*
+> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams and one-page answers using AI agents. It supports 10 diagram types and features like Architecture Diagnosis, Story video creation, and PR walkthroughs. With over 106,000 stars on GitHub, Archify enables users to visually explore and customize complex systems, from travel itineraries to code architecture. It integrates with various AI agents, providing a seamless experience for visualizing and sharing insights.*
 
-- ⭐ 61479 stars
+- ⭐ 106069 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-08
+
+![archify](2026/12-08/2026-12-08_daily-top_archify.png)
+
+### 5. [infisical](https://github.com/Infisical/infisical)
+
+> 🤖 **推荐理由**  
+> *Infisical is an open-source platform designed for managing secrets, certificates, access, and AI agent interactions. Key features include centralized secrets management with versioning and rotation, certificate lifecycle management, privileged access management with session recording, and an innovative Agent Vault for AI agents to access APIs securely. Its user-friendly dashboard, robust scanning tools, and self-hosting options enhance usability. With 33,271 stars on GitHub, Infisical aims to make security tools accessible for all teams, not just security specialists.*
+
+- ⭐ 33271 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-07
+- 📅 Updated: 2026-12-08
 
-![chrome-devtools-mcp](2026/12-07/2026-12-07_daily-top_chrome-devtools-mcp.png)
+![infisical](2026/12-08/2026-12-08_daily-top_infisical.png)
 
-### 7. [wacrm](https://github.com/ArnasDon/wacrm)
+### 6. [bitcoin](https://github.com/bitcoin/bitcoin)
 
 > 🤖 **推荐理由**  
-> *wacrm is an open-source, self-hosted CRM template for WhatsApp, designed for businesses to manage communications through a shared inbox. Key features include sales pipelines, contact management with custom fields, broadcasts using Meta-approved templates, and no-code automations. Users can leverage a real-time dashboard, AI reply assistant, and a public REST API for custom automations. Built with Next.js and Supabase, wacrm ensures data ownership and customization without vendor lock-in. Ideal for teams seeking a tailored CRM solution with full control.*
+> *Bitcoin Core is the primary software for the Bitcoin network, facilitating the download and validation of blocks and transactions. Key features include a built-in wallet, graphical user interface, and robust development support with automated testing and continuous integration across major platforms. The project emphasizes security and quality assurance, encouraging community contributions and thorough testing processes. Bitcoin Core is released under the MIT license, with extensive documentation available for developers and users alike. For immediate use, binary versions can be downloaded from the official site.*
 
-- ⭐ 3704 stars
+- ⭐ 92180 stars
+- 💻 C++
+- 📅 Updated: 2026-12-08
+
+![bitcoin](2026/12-08/2026-12-08_daily-top_bitcoin.png)
+
+### 7. [basalt](https://github.com/jesdga95/basalt)
+
+> 🤖 **推荐理由**  
+> *Basalt is a local inference engine optimized for NVIDIA Blackwell GPUs, supporting various large language models like Qwen3.8, DeepSeek, and ERNIE-5.5. With a user-friendly server interface that communicates via OpenAI and Anthropic APIs, it efficiently manages memory by utilizing system RAM for models exceeding VRAM limits. Compatible with Linux and Windows, Basalt allows multi-GPU setups and features a web UI for real-time interactions. Key highlights include support for video processing and extensive model documentation. Join the community on Discord for support and contributions.*
+
+- ⭐ 4328 stars
+- 💻 C++
+- 📅 Updated: 2026-12-08
+
+![basalt](2026/12-08/2026-12-08_daily-top_basalt.png)
+
+### 8. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+
+> 🤖 **推荐理由**  
+> *chrome-devtools-mcp is a powerful TypeScript-based tool that enables coding agents (like Antigravity, Claude, and Copilot) to control and inspect live Chrome browsers. Key features include advanced browser debugging, performance insights via Chrome DevTools, and reliable automation using Puppeteer. The project supports seamless integration through an MCP server and CLI, allowing for tasks like recording performance traces, taking screenshots, and debugging network requests. It is designed for secure, efficient automation while providing access to comprehensive debugging tools.*
+
+- ⭐ 61954 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-07
+- 📅 Updated: 2026-12-08
 
-![wacrm](2026/12-07/2026-12-07_daily-top_wacrm.png)
+![chrome-devtools-mcp](2026/12-08/2026-12-08_daily-top_chrome-devtools-mcp.png)
 
-### 8. [basalt](https://github.com/jesdga95/basalt)
-
-> 🤖 **推荐理由**  
-> *Basalt is a local inference engine designed for large language models, optimized for NVIDIA Blackwell GPUs. It supports various models, including Qwen and DeepSeek, and can utilize system RAM for models exceeding VRAM capacity. Key features include compatibility with OpenAI and Anthropic APIs, a user-friendly web interface, and multi-GPU support. Basalt runs on Linux and Windows, providing prebuilt archives for easy installation. The project encourages community contribution and offers detailed documentation for configuration and model usage, making it accessible for developers and researchers.*
-
-- ⭐ 3617 stars
-- 💻 C++
-- 📅 Updated: 2026-12-07
-
-![basalt](2026/12-07/2026-12-07_daily-top_basalt.png)
-
-### 9. [homedroid](https://github.com/sudiptacmd/homedroid)
+### 9. [wacrm](https://github.com/ArnasDon/wacrm)
 
 > 🤖 **推荐理由**  
-> *Homedroid transforms old Android phones into versatile home servers without needing root access. Key features include SSH, web hosting, Jellyfin for media streaming with hardware transcoding, Immich for photo backups, and qBittorrent for torrent management. It also supports Home Assistant for smart home integration and offers a web dashboard for easy management. With 1,479 stars on GitHub, Homedroid provides a cost-effective solution for personal file sharing, local AI, and small team applications, maximizing the utility of unused devices.*
+> *wacrm is an open-source, self-hosted CRM template for WhatsApp, offering a shared inbox, contact management, sales pipelines, broadcasts, and no-code automations via the official WhatsApp Business API. Key features include AI reply assistance, real-time dashboards, and public REST API access. Fully customizable, it allows users to fork the project for ownership without SaaS lock-in. Built with Next.js and Supabase, wacrm emphasizes security and ease of deployment, especially on Hostinger. Ideal for teams seeking a tailored solution for WhatsApp communications.*
 
-- ⭐ 1479 stars
-- 💻 Kotlin
-- 📅 Updated: 2026-12-07
+- ⭐ 3879 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-08
 
-![homedroid](2026/12-07/2026-12-07_daily-top_homedroid.png)
+![wacrm](2026/12-08/2026-12-08_daily-top_wacrm.png)
 
-### 10. [bitcoin](https://github.com/bitcoin/bitcoin)
+### 10. [cua](https://github.com/trycua/cua)
 
 > 🤖 **推荐理由**  
-> *Bitcoin Core is the foundational software for the Bitcoin network, enabling users to connect to its peer-to-peer network, download, and validate blocks and transactions. It features a built-in wallet and an optional graphical user interface. The project emphasizes robust testing and code review to ensure security and stability, with automated and manual QA processes in place. Developers can contribute through the GitHub repository, and translation efforts are managed via Transifex. Bitcoin Core is open-source, licensed under the MIT license, and continually updated for improvements.*
+> *Cua is an innovative open-source project designed to enhance computer usage by integrating multiple devices into a cohesive supercomputer environment. Key features include Cua Spaces for shared desktops, Cua Driver for automating tasks across macOS, Windows, and Linux, and Lume for managing local VMs on Apple Silicon. It also offers CUA-S1 decision models for specialized computer-use tasks and Cua Bench for task evaluation and data generation. With over 35,000 stars on GitHub, Cua aims to empower teams with advanced automation and benchmarking capabilities.*
 
-- ⭐ 91864 stars
-- 💻 C++
-- 📅 Updated: 2026-12-07
+- ⭐ 35047 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-08
 
-![bitcoin](2026/12-07/2026-12-07_daily-top_bitcoin.png)
+![cua](2026/12-08/2026-12-08_daily-top_cua.png)
 
 ---
 
@@ -140,4 +140,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-07 07:30:33 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-08 10:39:14 UTC
