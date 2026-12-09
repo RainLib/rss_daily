@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-08
+# 📊 🌟 GitHub Trending Daily - 2026-12-09
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **427303** ⭐ | **75836** 🍴
+**10** 个项目 | **735835** ⭐ | **80160** 🍴
 
-**热门语言:** `TypeScript` (4) · `C++` (3) · `Rust` (2)
+**热门语言:** `JavaScript` (3) · `TypeScript` (3) · `C++` (2)
 
-**更新时间:** 2026-12-08 10:39 UTC
+**更新时间:** 2026-12-09 10:49 UTC
 
 **分类分布:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 每日 Top 10 精选
 
-### 1. [Strata](https://github.com/Niko1221/Strata)
+### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **推荐理由**  
-> *Strata is an open-source AI inference engine designed to run powerful AI models on consumer hardware, compatible with Intel, AMD, Nvidia, and Apple devices. With one-click installation for Windows, Linux, and Mac, users can engage with AI for chat, coding, and image processing without needing an account. The platform supports various model packs tailored for different hardware specifications, enhancing performance based on available resources. Key features include a user-friendly desktop app, terminal commands for advanced users, and integration with popular coding tools.*
+> *Orca is an open-source platform enabling users to manage a fleet of AI bots, such as Claude Code and Codex, from desktop and mobile devices. Key features include seamless bot integration for tasks like bug fixes via platforms like Slack, parallel workspaces for isolated tasks, and a mobile app for remote management. Users can switch between chat and terminal interfaces, orchestrate complex tasks with multiple agents, and utilize Git integration for efficient development workflows. With rich plugin support and extensive automation capabilities, Orca enhances productivity across various environments.*
 
-- ⭐ 57131 stars
-- 💻 C++
-- 📅 Updated: 2026-12-08
-
-![Strata](2026/12-08/2026-12-08_daily-top_Strata.png)
-
-### 2. [openui](https://github.com/thesysdev/openui)
-
-> 🤖 **推荐理由**  
-> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for structured, streaming output. With its compact OpenUI Lang, it efficiently generates UI components for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, using up to 67% fewer tokens than JSON. Key features include built-in component libraries, a streaming renderer for progressive updates, and integration with chat platforms like Slack and Microsoft Teams for interactive messaging. The project offers extensive documentation, a CLI for scaffolding, and a vibrant community for support.*
-
-- ⭐ 21120 stars
+- ⭐ 168166 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-08
+- 📅 Updated: 2026-12-09
 
-![openui](2026/12-08/2026-12-08_daily-top_openui.png)
+![orca](2026/12-09/2026-12-09_daily-top_orca.png)
+
+### 2. [Strata](https://github.com/Niko1221/Strata)
+
+> 🤖 **推荐理由**  
+> *Strata is an open-source AI inference engine enabling powerful AI model execution on consumer hardware, including Intel, AMD, Nvidia, and Apple devices. With over 58,000 stars on GitHub, it offers a one-click installation for Windows, Linux, and Mac, allowing users to chat, code, and work with images locally. Strata supports various models like ISTA-DASLab and Unsloth, optimized for different hardware specifications. Users can easily install via a desktop or terminal app, making it accessible for developers and tech enthusiasts alike while ensuring no account is required for usage.*
+
+- ⭐ 58338 stars
+- 💻 C++
+- 📅 Updated: 2026-12-09
+
+![Strata](2026/12-09/2026-12-09_daily-top_Strata.png)
 
 ### 3. [magnitude](https://github.com/magnitudedev/magnitude)
 
 > 🤖 **推荐理由**  
-> *Magnitude is an open-source inference engine designed to run powerful models on everyday Macs and PCs. It efficiently utilizes GPU, RAM, and SSD resources, making it compatible with Apple Silicon, NVIDIA, AMD, Intel, or just CPU. Key features include automatic kernel tuning for optimal performance, seamless integration with existing agents like Pi and Codex, and the ability to handle large models by streaming data from SSD to RAM and GPU. With no token costs and a focus on privacy, Magnitude is a free, user-friendly solution for local model inference.*
+> *Magnitude is an open-source inference engine that efficiently distributes models across GPU, RAM, and SSD to enable powerful AI applications on standard Macs and PCs, including Apple Silicon, NVIDIA, AMD, and Intel systems. Key features include seamless integration with popular agents like Pi, OpenCode, and Codex; automatic kernel optimization for specific hardware; and support for large models through streaming from SSD. Magnitude prioritizes privacy, requiring no internet connection or token costs, while being free and open-source under Apache 2.0. Join a growing community with over 13,900 stars on GitHub.*
 
-- ⭐ 12324 stars
+- ⭐ 13902 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-08
+- 📅 Updated: 2026-12-09
 
-![magnitude](2026/12-08/2026-12-08_daily-top_magnitude.png)
+![magnitude](2026/12-09/2026-12-09_daily-top_magnitude.png)
 
-### 4. [archify](https://github.com/tt-a1i/archify)
+### 4. [ECC](https://github.com/affaan-m/ECC)
 
 > 🤖 **推荐理由**  
-> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams and one-page answers using AI agents. It supports 10 diagram types and features like Architecture Diagnosis, Story video creation, and PR walkthroughs. With over 106,000 stars on GitHub, Archify enables users to visually explore and customize complex systems, from travel itineraries to code architecture. It integrates with various AI agents, providing a seamless experience for visualizing and sharing insights.*
+> *ECC is an advanced agent harness performance optimization system designed for developers using Claude Code, Codex, and other platforms. With 72 specialized agents and 328 reusable skills, ECC enhances workflows through features like test-driven development (TDD), memory persistence, automated security checks, and continuous learning. It supports multiple coding environments, including GitHub Copilot and OpenCode, providing seamless integration with a focus on efficiency and security. ECC promotes a structured approach to coding and project management, while its community-driven development ensures ongoing enhancements.*
 
-- ⭐ 106069 stars
+- ⭐ 319833 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-08
+- 📅 Updated: 2026-12-09
 
-![archify](2026/12-08/2026-12-08_daily-top_archify.png)
+![ECC](2026/12-09/2026-12-09_daily-top_ECC.png)
 
-### 5. [infisical](https://github.com/Infisical/infisical)
+### 5. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **推荐理由**  
-> *Infisical is an open-source platform designed for managing secrets, certificates, access, and AI agent interactions. Key features include centralized secrets management with versioning and rotation, certificate lifecycle management, privileged access management with session recording, and an innovative Agent Vault for AI agents to access APIs securely. Its user-friendly dashboard, robust scanning tools, and self-hosting options enhance usability. With 33,271 stars on GitHub, Infisical aims to make security tools accessible for all teams, not just security specialists.*
+> *OpenUI is a versatile, full-stack framework for Generative UI, designed with a compact, streaming-first language. It supports multiple platforms like React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, allowing developers to create interactive UIs efficiently. Key features include OpenUI Lang for structured UI generation, built-in component libraries, and a streaming renderer for real-time updates. The `@openuidev/channels` package enables integration with popular chat platforms like Slack and Discord. With a focus on token efficiency and controlled rendering, OpenUI significantly reduces token usage compared to traditional formats.*
 
-- ⭐ 33271 stars
+- ⭐ 21880 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-08
+- 📅 Updated: 2026-12-09
 
-![infisical](2026/12-08/2026-12-08_daily-top_infisical.png)
+![openui](2026/12-09/2026-12-09_daily-top_openui.png)
 
-### 6. [bitcoin](https://github.com/bitcoin/bitcoin)
-
-> 🤖 **推荐理由**  
-> *Bitcoin Core is the primary software for the Bitcoin network, facilitating the download and validation of blocks and transactions. Key features include a built-in wallet, graphical user interface, and robust development support with automated testing and continuous integration across major platforms. The project emphasizes security and quality assurance, encouraging community contributions and thorough testing processes. Bitcoin Core is released under the MIT license, with extensive documentation available for developers and users alike. For immediate use, binary versions can be downloaded from the official site.*
-
-- ⭐ 92180 stars
-- 💻 C++
-- 📅 Updated: 2026-12-08
-
-![bitcoin](2026/12-08/2026-12-08_daily-top_bitcoin.png)
-
-### 7. [basalt](https://github.com/jesdga95/basalt)
+### 6. [archify](https://github.com/tt-a1i/archify)
 
 > 🤖 **推荐理由**  
-> *Basalt is a local inference engine optimized for NVIDIA Blackwell GPUs, supporting various large language models like Qwen3.8, DeepSeek, and ERNIE-5.5. With a user-friendly server interface that communicates via OpenAI and Anthropic APIs, it efficiently manages memory by utilizing system RAM for models exceeding VRAM limits. Compatible with Linux and Windows, Basalt allows multi-GPU setups and features a web UI for real-time interactions. Key highlights include support for video processing and extensive model documentation. Join the community on Discord for support and contributions.*
+> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams and one-page answers. It supports 10 diagram types, including architecture diagrams and workflows, along with features like Architecture Diagnosis, video storytelling, and PR walkthroughs. Users can engage with AI agents like Claude Code and Codex to create and customize diagrams from descriptions or repositories. With over 106,000 stars on GitHub, Archify enables seamless sharing of self-contained HTML outputs for diverse applications, from project planning to system architecture visualization.*
 
-- ⭐ 4328 stars
-- 💻 C++
-- 📅 Updated: 2026-12-08
+- ⭐ 106548 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-09
 
-![basalt](2026/12-08/2026-12-08_daily-top_basalt.png)
+![archify](2026/12-09/2026-12-09_daily-top_archify.png)
 
-### 8. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-
-> 🤖 **推荐理由**  
-> *chrome-devtools-mcp is a powerful TypeScript-based tool that enables coding agents (like Antigravity, Claude, and Copilot) to control and inspect live Chrome browsers. Key features include advanced browser debugging, performance insights via Chrome DevTools, and reliable automation using Puppeteer. The project supports seamless integration through an MCP server and CLI, allowing for tasks like recording performance traces, taking screenshots, and debugging network requests. It is designed for secure, efficient automation while providing access to comprehensive debugging tools.*
-
-- ⭐ 61954 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-08
-
-![chrome-devtools-mcp](2026/12-08/2026-12-08_daily-top_chrome-devtools-mcp.png)
-
-### 9. [wacrm](https://github.com/ArnasDon/wacrm)
+### 7. [mail](https://github.com/flectar/mail)
 
 > 🤖 **推荐理由**  
-> *wacrm is an open-source, self-hosted CRM template for WhatsApp, offering a shared inbox, contact management, sales pipelines, broadcasts, and no-code automations via the official WhatsApp Business API. Key features include AI reply assistance, real-time dashboards, and public REST API access. Fully customizable, it allows users to fork the project for ownership without SaaS lock-in. Built with Next.js and Supabase, wacrm emphasizes security and ease of deployment, especially on Hostinger. Ideal for teams seeking a tailored solution for WhatsApp communications.*
+> *Flectar Mail is an ultra-lightweight email client built in Rust, designed for speed and efficiency, consuming only about 20 MB of memory at idle. Key features include instant startup, native performance, offline functionality, and support for major email services like Gmail and Outlook. It combines email, calendars, and contacts in one app, prioritizing privacy by blocking remote images. The experimental HTML rendering engine ensures security by avoiding WebViews. Flectar Mail is open-source and compatible with Windows, macOS, Linux, Android, and iOS.*
 
-- ⭐ 3879 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-08
-
-![wacrm](2026/12-08/2026-12-08_daily-top_wacrm.png)
-
-### 10. [cua](https://github.com/trycua/cua)
-
-> 🤖 **推荐理由**  
-> *Cua is an innovative open-source project designed to enhance computer usage by integrating multiple devices into a cohesive supercomputer environment. Key features include Cua Spaces for shared desktops, Cua Driver for automating tasks across macOS, Windows, and Linux, and Lume for managing local VMs on Apple Silicon. It also offers CUA-S1 decision models for specialized computer-use tasks and Cua Bench for task evaluation and data generation. With over 35,000 stars on GitHub, Cua aims to empower teams with advanced automation and benchmarking capabilities.*
-
-- ⭐ 35047 stars
+- ⭐ 3656 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-08
+- 📅 Updated: 2026-12-09
 
-![cua](2026/12-08/2026-12-08_daily-top_cua.png)
+![mail](2026/12-09/2026-12-09_daily-top_mail.png)
+
+### 8. [basalt](https://github.com/jesdga95/basalt)
+
+> 🤖 **推荐理由**  
+> *Basalt is a local inference engine for large language models optimized for NVIDIA Blackwell GPUs, supporting models like Qwen3.8-Flash-Next and DeepSeek-V4.1-Flash. It operates on Linux and Windows, efficiently utilizing VRAM and system RAM for models exceeding GPU capacity. Key features include compatibility with OpenAI and Anthropic APIs, multi-GPU support, and a user-friendly web interface. Basalt also supports video processing with specific models. The project encourages community contributions and offers extensive documentation for setup and configuration.*
+
+- ⭐ 4846 stars
+- 💻 C++
+- 📅 Updated: 2026-12-09
+
+![basalt](2026/12-09/2026-12-09_daily-top_basalt.png)
+
+### 9. [OpenCLI](https://github.com/jackwener/OpenCLI)
+
+> 🤖 **推荐理由**  
+> *OpenCLI is a powerful browser automation CLI that transforms any website into a command-line interface, enabling seamless interaction with your logged-in Chrome. It boasts over 170 built-in site adapters, allowing automated navigation, form filling, clicking, and data extraction. Key features include AI agent integration for automated browsing tasks, quick adapter creation, and extensive output formats (JSON, CSV, Markdown). With support for various popular sites like Twitter, Reddit, and Zhihu, OpenCLI is ideal for developers and AI agents looking to automate web interactions efficiently.*
+
+- ⭐ 32981 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-09
+
+![OpenCLI](2026/12-09/2026-12-09_daily-top_OpenCLI.png)
+
+### 10. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+
+> 🤖 **推荐理由**  
+> *Locally Uncensored is a free, open-source AI studio for Windows, Linux, and Android that combines chat, image and video generation, and coding assistance in a single application. It operates entirely offline, requiring no Docker or terminal use. Key features include a coding agent that provides code diffs and task management, advanced image and video generation through ComfyUI, and optional cloud services for larger models. Users can easily install and switch models based on their hardware, making it accessible for both casual users and developers.*
+
+- ⭐ 5685 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-09
+
+![locally-uncensored](2026/12-09/2026-12-09_daily-top_locally-uncensored.png)
 
 ---
 
@@ -140,4 +140,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-08 10:39:14 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-09 10:49:58 UTC
