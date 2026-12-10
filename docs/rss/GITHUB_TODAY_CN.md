@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-09
+# 📊 🌟 GitHub Trending Daily - 2026-12-10
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **735835** ⭐ | **80160** 🍴
+**10** 个项目 | **745695** ⭐ | **90253** 🍴
 
-**热门语言:** `JavaScript` (3) · `TypeScript` (3) · `C++` (2)
+**热门语言:** `TypeScript` (4) · `Rust` (2) · `JavaScript` (2)
 
-**更新时间:** 2026-12-09 10:49 UTC
+**更新时间:** 2026-12-10 14:04 UTC
 
 **分类分布:**
 
@@ -21,112 +21,112 @@
 ### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **推荐理由**  
-> *Orca is an open-source platform enabling users to manage a fleet of AI bots, such as Claude Code and Codex, from desktop and mobile devices. Key features include seamless bot integration for tasks like bug fixes via platforms like Slack, parallel workspaces for isolated tasks, and a mobile app for remote management. Users can switch between chat and terminal interfaces, orchestrate complex tasks with multiple agents, and utilize Git integration for efficient development workflows. With rich plugin support and extensive automation capabilities, Orca enhances productivity across various environments.*
+> *Orca is an open-source platform that enables users to manage a fleet of bots across desktop, mobile, and remote environments using their own subscriptions (e.g., Claude Code, Codex). Key features include orchestrating agents for parallel task execution, seamless chat or terminal interfaces, Git integration for managing code revisions, and a mobile app for on-the-go notifications and interactions. With support for various CLI agents, rich automation capabilities, and a vibrant community, Orca enhances productivity by allowing users to run and coordinate multiple bots effectively.*
 
-- ⭐ 168166 stars
+- ⭐ 171770 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![orca](2026/12-09/2026-12-09_daily-top_orca.png)
+![orca](2026/12-10/2026-12-10_daily-top_orca.png)
 
-### 2. [Strata](https://github.com/Niko1221/Strata)
-
-> 🤖 **推荐理由**  
-> *Strata is an open-source AI inference engine enabling powerful AI model execution on consumer hardware, including Intel, AMD, Nvidia, and Apple devices. With over 58,000 stars on GitHub, it offers a one-click installation for Windows, Linux, and Mac, allowing users to chat, code, and work with images locally. Strata supports various models like ISTA-DASLab and Unsloth, optimized for different hardware specifications. Users can easily install via a desktop or terminal app, making it accessible for developers and tech enthusiasts alike while ensuring no account is required for usage.*
-
-- ⭐ 58338 stars
-- 💻 C++
-- 📅 Updated: 2026-12-09
-
-![Strata](2026/12-09/2026-12-09_daily-top_Strata.png)
-
-### 3. [magnitude](https://github.com/magnitudedev/magnitude)
+### 2. [magnitude](https://github.com/magnitudedev/magnitude)
 
 > 🤖 **推荐理由**  
-> *Magnitude is an open-source inference engine that efficiently distributes models across GPU, RAM, and SSD to enable powerful AI applications on standard Macs and PCs, including Apple Silicon, NVIDIA, AMD, and Intel systems. Key features include seamless integration with popular agents like Pi, OpenCode, and Codex; automatic kernel optimization for specific hardware; and support for large models through streaming from SSD. Magnitude prioritizes privacy, requiring no internet connection or token costs, while being free and open-source under Apache 2.0. Join a growing community with over 13,900 stars on GitHub.*
+> *Magnitude is an open-source inference engine designed to run powerful models on everyday hardware, including Macs and PCs with Apple Silicon, NVIDIA, AMD, or Intel chips. It efficiently spreads models across GPU, RAM, and SSD without requiring manual tuning. Key features include automatic kernel optimization for specific hardware, seamless integration with popular agents like Pi and Codex, and support for various model types from Hugging Face. With zero costs and full privacy, Magnitude ensures that all operations remain local, making it a versatile tool for developers.*
 
-- ⭐ 13902 stars
+- ⭐ 15842 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![magnitude](2026/12-09/2026-12-09_daily-top_magnitude.png)
+![magnitude](2026/12-10/2026-12-10_daily-top_magnitude.png)
 
-### 4. [ECC](https://github.com/affaan-m/ECC)
-
-> 🤖 **推荐理由**  
-> *ECC is an advanced agent harness performance optimization system designed for developers using Claude Code, Codex, and other platforms. With 72 specialized agents and 328 reusable skills, ECC enhances workflows through features like test-driven development (TDD), memory persistence, automated security checks, and continuous learning. It supports multiple coding environments, including GitHub Copilot and OpenCode, providing seamless integration with a focus on efficiency and security. ECC promotes a structured approach to coding and project management, while its community-driven development ensures ongoing enhancements.*
-
-- ⭐ 319833 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-09
-
-![ECC](2026/12-09/2026-12-09_daily-top_ECC.png)
-
-### 5. [openui](https://github.com/thesysdev/openui)
+### 3. [t3code](https://github.com/pingdotgg/t3code)
 
 > 🤖 **推荐理由**  
-> *OpenUI is a versatile, full-stack framework for Generative UI, designed with a compact, streaming-first language. It supports multiple platforms like React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, allowing developers to create interactive UIs efficiently. Key features include OpenUI Lang for structured UI generation, built-in component libraries, and a streaming renderer for real-time updates. The `@openuidev/channels` package enables integration with popular chat platforms like Slack and Discord. With a focus on token efficiency and controlled rendering, OpenUI significantly reduces token usage compared to traditional formats.*
+> *T3 Code is an open-source control plane for coding agents, enabling seamless management of tools like Claude Code, Codex, and more from any device. With over 95,000 stars on GitHub, its core features include a unified interface for multiple agents, remote access via local networks or apps, and integrated Git support for effortless version control. Available on desktop, iOS, and Android, T3 Code prioritizes performance and user experience, allowing developers to work efficiently across platforms without reselling tokens. The source code is MIT licensed for easy customization.*
 
-- ⭐ 21880 stars
+- ⭐ 95419 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![openui](2026/12-09/2026-12-09_daily-top_openui.png)
+![t3code](2026/12-10/2026-12-10_daily-top_t3code.png)
 
-### 6. [archify](https://github.com/tt-a1i/archify)
-
-> 🤖 **推荐理由**  
-> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams and one-page answers. It supports 10 diagram types, including architecture diagrams and workflows, along with features like Architecture Diagnosis, video storytelling, and PR walkthroughs. Users can engage with AI agents like Claude Code and Codex to create and customize diagrams from descriptions or repositories. With over 106,000 stars on GitHub, Archify enables seamless sharing of self-contained HTML outputs for diverse applications, from project planning to system architecture visualization.*
-
-- ⭐ 106548 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-09
-
-![archify](2026/12-09/2026-12-09_daily-top_archify.png)
-
-### 7. [mail](https://github.com/flectar/mail)
+### 4. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
 
 > 🤖 **推荐理由**  
-> *Flectar Mail is an ultra-lightweight email client built in Rust, designed for speed and efficiency, consuming only about 20 MB of memory at idle. Key features include instant startup, native performance, offline functionality, and support for major email services like Gmail and Outlook. It combines email, calendars, and contacts in one app, prioritizing privacy by blocking remote images. The experimental HTML rendering engine ensures security by avoiding WebViews. Flectar Mail is open-source and compatible with Windows, macOS, Linux, Android, and iOS.*
+> *Locally Uncensored is a free, open-source AI studio for Windows and Linux, offering chat, image and video generation, and a coding agent—all running locally without Docker or cloud dependency. Key features include user-friendly installation, seamless model management, voice interaction, and document chat capabilities. Users can access powerful AI tools and models tailored to their hardware, with optional cloud services for larger models. Designed for ease of use, it empowers anyone to leverage local AI effectively in a single application.*
 
-- ⭐ 3656 stars
+- ⭐ 6915 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-10
+
+![locally-uncensored](2026/12-10/2026-12-10_daily-top_locally-uncensored.png)
+
+### 5. [gpui](https://github.com/zed-industries/gpui)
+
+> 🤖 **推荐理由**  
+> *GPUI is a GPU-accelerated, open-source UI framework for Rust, designed for high performance across macOS, Windows, Linux, and the web via WebAssembly. It combines immediate and retained modes, enabling 120fps rendering using native graphics APIs. Key features include a familiar Flexbox layout, declarative views without a Virtual DOM, and explicit state management, making it suitable for applications like Zed and Delta. GPUI offers comprehensive documentation, a community Discord, and examples to facilitate development, all under the Apache-2.0 license.*
+
+- ⭐ 4137 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![mail](2026/12-09/2026-12-09_daily-top_mail.png)
+![gpui](2026/12-10/2026-12-10_daily-top_gpui.png)
+
+### 6. [ECC](https://github.com/affaan-m/ECC)
+
+> 🤖 **推荐理由**  
+> *ECC (the agent harness performance optimization system) enhances coding workflows with specialized agents, reusable skills, and security features. It offers 72 agents for planning, review, and security, alongside 328 skills for TDD, documentation, and more. Key services include memory persistence, continuous learning, and AgentShield for security scanning. ECC integrates seamlessly with platforms like Claude Code, Codex, and others, providing guided setup and plugin support. As an open-source project, it fosters community contributions and offers private repository tools through ECC Pro.*
+
+- ⭐ 320631 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-10
+
+![ECC](2026/12-10/2026-12-10_daily-top_ECC.png)
+
+### 7. [Mochy-Music](https://github.com/realidkroo/Mochy-Music)
+
+> 🤖 **推荐理由**  
+> *Mochy-Music is a modern, open-source music player for Android, developed in Kotlin and currently in beta with over 5,800 stars on GitHub. It offers a sleek interface, supports Android 8.0 and newer, and prioritizes user privacy by avoiding data collection. Key features include seamless integration with platforms like YouTube Music and Spotify for library syncing, personalized lyric display, and customizable settings. Users can download the app directly from its GitHub releases page, ensuring a safe installation. Join the community on Discord for support and feedback.*
+
+- ⭐ 5808 stars
+- 💻 Kotlin
+- 📅 Updated: 2026-12-10
+
+![Mochy-Music](2026/12-10/2026-12-10_daily-top_Mochy-Music.png)
 
 ### 8. [basalt](https://github.com/jesdga95/basalt)
 
 > 🤖 **推荐理由**  
-> *Basalt is a local inference engine for large language models optimized for NVIDIA Blackwell GPUs, supporting models like Qwen3.8-Flash-Next and DeepSeek-V4.1-Flash. It operates on Linux and Windows, efficiently utilizing VRAM and system RAM for models exceeding GPU capacity. Key features include compatibility with OpenAI and Anthropic APIs, multi-GPU support, and a user-friendly web interface. Basalt also supports video processing with specific models. The project encourages community contributions and offers extensive documentation for setup and configuration.*
+> *Basalt is a local inference engine designed for large language models, optimized for NVIDIA Blackwell GPUs. It supports various models, including Qwen3.8-Flash-Next and DeepSeek-V4.1-Flash, functioning on both Linux and Windows. Key features include handling models that exceed VRAM by utilizing system RAM and multi-GPU support. Basalt communicates via OpenAI and Anthropic APIs, and offers a web UI for interaction. With over 5,400 stars on GitHub, it emphasizes community contributions and provides extensive documentation for users and developers.*
 
-- ⭐ 4846 stars
+- ⭐ 5481 stars
 - 💻 C++
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![basalt](2026/12-09/2026-12-09_daily-top_basalt.png)
+![basalt](2026/12-10/2026-12-10_daily-top_basalt.png)
 
-### 9. [OpenCLI](https://github.com/jackwener/OpenCLI)
+### 9. [context-mode](https://github.com/mksglu/context-mode)
 
 > 🤖 **推荐理由**  
-> *OpenCLI is a powerful browser automation CLI that transforms any website into a command-line interface, enabling seamless interaction with your logged-in Chrome. It boasts over 170 built-in site adapters, allowing automated navigation, form filling, clicking, and data extraction. Key features include AI agent integration for automated browsing tasks, quick adapter creation, and extensive output formats (JSON, CSV, Markdown). With support for various popular sites like Twitter, Reddit, and Zhihu, OpenCLI is ideal for developers and AI agents looking to automate web interactions efficiently.*
+> *Context Mode is a free, local plugin for 11 coding agents that optimizes tool output management by keeping unnecessary data out of the agent's context window. It features a local sandbox and SQLite FTS5 search, achieving a median of 99.4% reduction in output size. Key services include code execution, file indexing, and local search, ensuring zero telemetry and data privacy. It operates offline and is compatible with agents like Claude Code and Codex. The Context Mode Gateway offers additional features like session recall and memory sharing across tools, enhancing productivity in coding workflows.*
 
-- ⭐ 32981 stars
+- ⭐ 35692 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![OpenCLI](2026/12-09/2026-12-09_daily-top_OpenCLI.png)
+![context-mode](2026/12-10/2026-12-10_daily-top_context-mode.png)
 
-### 10. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+### 10. [ruflo](https://github.com/ruvnet/ruflo)
 
 > 🤖 **推荐理由**  
-> *Locally Uncensored is a free, open-source AI studio for Windows, Linux, and Android that combines chat, image and video generation, and coding assistance in a single application. It operates entirely offline, requiring no Docker or terminal use. Key features include a coding agent that provides code diffs and task management, advanced image and video generation through ComfyUI, and optional cloud services for larger models. Users can easily install and switch models based on their hardware, making it accessible for both casual users and developers.*
+> *Ruflo is an advanced agent harness designed for deploying intelligent multi-player swarms and coordinating autonomous workflows. Key features include adaptive memory, self-learning capabilities, and federation for secure communication across machines. It integrates seamlessly with Claude Code, Codex, and various other AI models, offering over 100 specialized agents for tasks like coding, testing, and security audits. Ruflo also includes a plugin marketplace and tools for continuous learning, making it suitable for both production environments and experimental setups. With 84,000 stars on GitHub, it stands out as a robust framework for building conversational AI systems.*
 
-- ⭐ 5685 stars
+- ⭐ 84000 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-09
+- 📅 Updated: 2026-12-10
 
-![locally-uncensored](2026/12-09/2026-12-09_daily-top_locally-uncensored.png)
+![ruflo](2026/12-10/2026-12-10_daily-top_ruflo.png)
 
 ---
 
@@ -140,4 +140,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-09 10:49:58 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-10 14:04:55 UTC
