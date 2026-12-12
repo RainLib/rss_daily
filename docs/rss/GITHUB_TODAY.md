@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-11
+# 📊 🌟 GitHub Trending Daily - 2026-12-12
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **651209** ⭐ | **72065** 🍴
+**10** Projects | **531802** ⭐ | **54078** 🍴
 
-**Top Languages:** `TypeScript` (4) · `Rust` (2) · `C++` (1)
+**Top Languages:** `JavaScript` (3) · `Rust` (3) · `TypeScript` (2)
 
-**Updated:** 2026-12-11 14:38 UTC
+**Updated:** 2026-12-12 14:27 UTC
 
 **Categories:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 Daily Top 10
 
-### 1. [orca](https://github.com/stablyai/orca)
+### 1. [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
 > 🤖 **Why Recommend**  
-> *Orca is an open-source platform that enables users to run a fleet of bots, such as Claude Code and Codex, across desktop, mobile, and remote environments. Key features include agent orchestration for managing tasks, seamless chat and terminal integration, and a mobile app for on-the-go management. Users can automate workflows, integrate with GitHub and Linear for task management, and utilize plugins for extended functionality. With support for various CLI agents and an active community on Discord, Orca streamlines bot operations and enhances productivity.*
+> *Hentai-Park is a cross-platform adult content aggregation client that offers a comprehensive collection of images, videos, ASMR, novels, and games. Key features include unified search across multiple sites, customizable rankings, reading and playback capabilities, subscription tracking for updates, offline downloads, and privacy protections. The client supports Android (recommended), iOS, Windows, and web deployment, enabling users to manage and explore adult content efficiently. With over 9,200 stars on GitHub, Hentai-Park is designed for seamless content discovery and interaction.*
 
-- ⭐ 175062 stars
+- ⭐ 9248 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-11
+- 📅 Updated: 2026-12-12
 
-![orca](2026/12-11/2026-12-11_daily-top_orca.png)
+![Hentai-Park](2026/12-12/2026-12-12_daily-top_Hentai-Park.png)
 
-### 2. [magnitude](https://github.com/magnitudedev/magnitude)
-
-> 🤖 **Why Recommend**  
-> *Magnitude is an open-source inference engine designed to run powerful models on everyday hardware, including Macs and PCs with Apple Silicon, NVIDIA, AMD, or Intel CPUs. It optimally distributes model components across GPU, RAM, and SSD, enabling efficient execution without manual tuning. Core features include automatic kernel optimization for specific hardware, seamless integration with popular agents (Pi, OpenCode, Codex), and the ability to run large models through intelligent prefetching. Magnitude is free, private, and requires no internet connection post-installation, making it ideal for developers.*
-
-- ⭐ 17263 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-11
-
-![magnitude](2026/12-11/2026-12-11_daily-top_magnitude.png)
-
-### 3. [ARTEX](https://github.com/BaaRai/ARTEX)
+### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
 
 > 🤖 **Why Recommend**  
-> *ARTEX is an AI-driven, self-hosted penetration testing system that operates autonomously using a dual-graph architecture to track exploration and asset knowledge. Key features include real-time evidence capture through a recording MITM proxy, a human-in-the-loop approval system, and multi-agent capabilities for enhanced testing efficiency. ARTEX is model-agnostic, supporting various LLMs, and offers robust security controls including scope gates and budget limits. Its community-driven continuation of Autumn-27/ARTEX is licensed under AGPL-3.0 and boasts over 37,600 stars on GitHub.*
+> *ARTEX is an AI-driven autonomous penetration testing system designed for self-hosting and model-agnostic operation. It features a dual-graph architecture that links asset knowledge with task progress, ensuring findings are evidence-backed. Key functionalities include multi-agent exploration, human-in-the-loop approvals, and a built-in traffic recording MITM proxy. ARTEX supports PostgreSQL, integrates with various LLMs, and offers robust security controls, including budget management, scope gates, and verified findings. Its community-driven development continues the legacy of Autumn-27's original project.*
 
-- ⭐ 37617 stars
+- ⭐ 38666 stars
 - 💻 Go
-- 📅 Updated: 2026-12-11
+- 📅 Updated: 2026-12-12
 
-![ARTEX](2026/12-11/2026-12-11_daily-top_ARTEX.png)
+![ARTEX](2026/12-12/2026-12-12_daily-top_ARTEX.png)
 
-### 4. [t3code](https://github.com/pingdotgg/t3code)
-
-> 🤖 **Why Recommend**  
-> *T3 Code is an open-source control plane for coding agents, enabling seamless management of models like Claude Code and Codex from any device. With support for desktop, web, and mobile platforms, users can initiate a coding thread on their computer and approve actions via their phone. Key features include integrated Git support, remote access over local networks, and the ability to switch between agents mid-thread. T3 Code respects user subscriptions, ensuring no token reselling. The project is actively maintained with a focus on performance and community-driven development.*
-
-- ⭐ 96626 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-11
-
-![t3code](2026/12-11/2026-12-11_daily-top_t3code.png)
-
-### 5. [gpui](https://github.com/zed-industries/gpui)
+### 3. [magnitude](https://github.com/magnitudedev/magnitude)
 
 > 🤖 **Why Recommend**  
-> *GPUI is a GPU-accelerated UI framework for Rust, designed for high performance and versatility across macOS, Windows, Linux, and the web via WebAssembly. It combines immediate and retained UI modes, enabling fast rendering at 120fps using native graphics APIs like Metal and DirectX 11. Key features include a familiar Flexbox layout, declarative views without a Virtual DOM, and explicit state management. GPUI is actively developed, powering applications like Zed and Delta, and is open-source under the Apache-2.0 license, with comprehensive documentation and community support available.*
+> *Magnitude is an open-source inference engine designed to efficiently run powerful models on everyday Macs and PCs by utilizing GPU, RAM, and SSD resources. It supports Apple Silicon, NVIDIA, AMD, Intel, and CPUs, optimizing performance with automatic kernel tuning for each hardware configuration. Magnitude seamlessly integrates with popular agents like Pi and Codex and allows for concurrent model usage. Key features include a user-friendly setup, privacy with no external data sharing, and support for various model types, ensuring high performance even on limited hardware.*
 
-- ⭐ 5144 stars
+- ⭐ 18073 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-11
+- 📅 Updated: 2026-12-12
 
-![gpui](2026/12-11/2026-12-11_daily-top_gpui.png)
+![magnitude](2026/12-12/2026-12-12_daily-top_magnitude.png)
 
-### 6. [locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
-
-> 🤖 **Why Recommend**  
-> *Locally Uncensored is a free, open-source AI studio for desktop that offers chat, image and video generation, and a coding agent, all running locally on Windows and Linux without the need for Docker or terminal commands. Key features include direct chat responses, a user-friendly interface, and seamless model integration. Optional LU Cloud services provide access to larger models. The app supports various platforms, including Android, ensuring a versatile AI experience while maintaining data privacy. With 7,900 stars on GitHub, it caters to users seeking powerful local AI solutions.*
-
-- ⭐ 7900 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-11
-
-![locally-uncensored](2026/12-11/2026-12-11_daily-top_locally-uncensored.png)
-
-### 7. [worldmonitor](https://github.com/koala73/worldmonitor)
+### 4. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
 > 🤖 **Why Recommend**  
-> *World Monitor is an open-source, real-time global intelligence dashboard that offers an AI-powered interface for monitoring geopolitics, conflicts, shipping chokepoints, markets, and country risk. Key features include curated news feeds, a dual map engine, a Country Instability Index, and a finance radar for stocks and commodities. Users can access the dashboard via a web app, desktop application, or CLI, with multilingual support. The project is maintained actively with a comprehensive REST API and SDKs for Python, Ruby, Go, and more, enabling integration and programmatic access.*
+> *The security-audit-skill transforms coding agents into security auditors, enabling comprehensive codebase audits and CI change reviews through a six-phase workflow. Key features include machine-readable reports detailing security defects, independent verification, and customizable threat modeling. Designed for efficiency, it can audit medium-sized repositories in 1-2.5 hours for $17-51. The skill supports various coding agents and offers both full and incremental audit modes, ensuring robust vulnerability detection and reporting. Ideal for high-stakes code, it emphasizes multi-run audits for enhanced coverage.*
 
-- ⭐ 92711 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-11
-
-![worldmonitor](2026/12-11/2026-12-11_daily-top_worldmonitor.png)
-
-### 8. [ponytail](https://github.com/DietrichGebert/ponytail)
-
-> 🤖 **Why Recommend**  
-> *Ponytail is a JavaScript project designed to optimize AI coding efficiency by emulating a lazy senior developer's approach, focusing on minimal code that works effectively. With over 208,980 stars, it reduces code size by 53%, time by 41%, and cost by 26%. Key features include the `/ponytail-review` for real-time code assessments, `/ponytail-audit` for comprehensive repo checks, and a local board to track project metrics. Additionally, Ponytail emphasizes security and validation without sacrificing performance, making it a robust tool for developers seeking streamlined coding solutions.*
-
-- ⭐ 208980 stars
+- ⭐ 85917 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-11
+- 📅 Updated: 2026-12-12
 
-![ponytail](2026/12-11/2026-12-11_daily-top_ponytail.png)
+![security-audit-skill](2026/12-12/2026-12-12_daily-top_security-audit-skill.png)
 
-### 9. [Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound)
-
-> 🤖 **Why Recommend**  
-> *Levyra-deepsound is an open-source music player for Android, Windows, and Linux, emphasizing music enjoyment without ads or tracking. Key features include seamless playback of both streamed and local files, offline downloads, and synced lyrics. Users can import playlists from various services and customize the interface extensively, including themes and audio settings. Levyra supports a unified library, live radio, and personalized mixes, while ensuring privacy with no required accounts. With 3956 stars on GitHub, Levyra is a robust choice for music enthusiasts seeking a user-friendly and ad-free experience.*
-
-- ⭐ 3956 stars
-- 💻 Kotlin
-- 📅 Updated: 2026-12-11
-
-![Levyra-deepsound](2026/12-11/2026-12-11_daily-top_Levyra-deepsound.png)
-
-### 10. [basalt](https://github.com/jesdga95/basalt)
+### 5. [Argus](https://github.com/Ray-lea/Argus)
 
 > 🤖 **Why Recommend**  
-> *Basalt is a local inference engine optimized for NVIDIA Blackwell GPUs, enabling efficient execution of large language models like Qwen3.8-Flash-Next and DeepSeek-V4.1-Flash on both Linux and Windows platforms. With support for models exceeding VRAM capacity through system RAM, it integrates with OpenAI and Anthropic APIs. Key features include multi-GPU support, a web UI, and the ability to handle diverse document and video inputs. The project, with over 5,950 stars on GitHub, encourages community contributions and offers extensive documentation for setup and usage.*
+> *Argus is a modern task manager for Windows, developed in Rust using the GPUI Kit, designed for speed and efficiency. It offers quick navigation, detailed process management, historical performance tracking, and comprehensive resource monitoring, including CPU temperature and disk health. Key features include multi-process management, real-time performance graphs, file usage detection, service control, and customizable settings. With a sleek interface that supports 11 languages, Argus aims to replace the default Windows Task Manager, providing a responsive and informative user experience.*
 
-- ⭐ 5950 stars
-- 💻 C++
-- 📅 Updated: 2026-12-11
+- ⭐ 15611 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-12
 
-![basalt](2026/12-11/2026-12-11_daily-top_basalt.png)
+![Argus](2026/12-12/2026-12-12_daily-top_Argus.png)
+
+### 6. [context-mode](https://github.com/mksglu/context-mode)
+
+> 🤖 **Why Recommend**  
+> *Context Mode is a free, local plugin designed to optimize coding agents by keeping tool output out of their context window, reducing data clutter by up to 99%. It operates with multiple agents like Claude Code and Codex, storing all usage data on the user's machine with zero telemetry. Key features include a local SQLite index for efficient searches, sandbox execution for code, and the ability to run offline. Additionally, the Context Mode Gateway offers extended features for session recall and memory sharing across agents, enhancing productivity and organization.*
+
+- ⭐ 37489 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-12
+
+![context-mode](2026/12-12/2026-12-12_daily-top_context-mode.png)
+
+### 7. [ponytail](https://github.com/DietrichGebert/ponytail)
+
+> 🤖 **Why Recommend**  
+> *Ponytail is a JavaScript GitHub project designed to enhance AI agents by mimicking a "lazy senior developer," focusing on efficient coding practices. With over 210,000 stars, it emphasizes writing minimal, functional code while maintaining high standards in security and testing. Key features include a comprehensive code review tool, an audit system to identify critical issues, and a task-to-PR function for streamlined development. Ponytail 5 boasts significant reductions in code, time, and costs, making it an ideal solution for developers seeking efficiency without sacrificing quality.*
+
+- ⭐ 210076 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-12
+
+![ponytail](2026/12-12/2026-12-12_daily-top_ponytail.png)
+
+### 8. [gpui](https://github.com/zed-industries/gpui)
+
+> 🤖 **Why Recommend**  
+> *GPUI is a GPU-accelerated, open-source UI framework for Rust, designed for high performance across macOS, Windows, Linux, and browsers via WebAssembly. It combines immediate and retained modes, enabling 120fps rendering using native graphics APIs. Key features include a familiar flexbox layout system, declarative views without a Virtual DOM, and explicit state handling. Proven in production, GPUI powers Zed and Delta applications. Comprehensive documentation, examples, and community resources are available to assist developers in building interactive UIs.*
+
+- ⭐ 5751 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-12
+
+![gpui](2026/12-12/2026-12-12_daily-top_gpui.png)
+
+### 9. [worldmonitor](https://github.com/koala73/worldmonitor)
+
+> 🤖 **Why Recommend**  
+> *World Monitor is an open-source, real-time global intelligence dashboard and REST API designed for monitoring geopolitics, conflicts, shipping chokepoints, and market risks. Key features include AI-powered news aggregation, dual map engines (3D globe and flat map), and a Country Instability Index. It offers various access methods, including a web app, desktop app, terminal dashboard, and CLI, all built from a single codebase. The platform supports multilingual interfaces and provides SDKs for easy integration. With 93,268 stars, it is actively maintained and encourages contributions.*
+
+- ⭐ 93268 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-12
+
+![worldmonitor](2026/12-12/2026-12-12_daily-top_worldmonitor.png)
+
+### 10. [xtool](https://github.com/xtool-org/xtool)
+
+> 🤖 **Why Recommend**  
+> *xtool is a cross-platform replacement for Xcode, enabling the building and deployment of iOS apps using SwiftPM on Linux, Windows, and macOS. Key features include hot reloading, support for building Xcode projects, and compiling macOS apps. Users can manage Apple Developer Services, sign and install iOS apps, and create new SwiftPM projects via a command-line interface. With over 17,000 stars, xtool aims to provide an open-standard alternative to Xcode, making iOS development more accessible across various platforms.*
+
+- ⭐ 17703 stars
+- 💻 Swift
+- 📅 Updated: 2026-12-12
+
+![xtool](2026/12-12/2026-12-12_daily-top_xtool.png)
 
 ---
 
@@ -140,4 +140,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-11 14:38:34 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-12 14:27:45 UTC
