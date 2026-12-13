@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-12
+# 📊 🌟 GitHub Trending Daily - 2026-12-13
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **531802** ⭐ | **54078** 🍴
+**10** Projects | **714792** ⭐ | **70585** 🍴
 
-**Top Languages:** `JavaScript` (3) · `Rust` (3) · `TypeScript` (2)
+**Top Languages:** `JavaScript` (4) · `TypeScript` (3) · `Rust` (2)
 
-**Updated:** 2026-12-12 14:27 UTC
+**Updated:** 2026-12-13 12:54 UTC
 
 **Categories:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 Daily Top 10
 
-### 1. [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+### 1. [hyperframes](https://github.com/heygen-com/hyperframes)
 
 > 🤖 **Why Recommend**  
-> *Hentai-Park is a cross-platform adult content aggregation client that offers a comprehensive collection of images, videos, ASMR, novels, and games. Key features include unified search across multiple sites, customizable rankings, reading and playback capabilities, subscription tracking for updates, offline downloads, and privacy protections. The client supports Android (recommended), iOS, Windows, and web deployment, enabling users to manage and explore adult content efficiently. With over 9,200 stars on GitHub, Hentai-Park is designed for seamless content discovery and interaction.*
+> *HyperFrames is an open-source AI video editor by HeyGen, enabling users to create, edit, and remake videos using HTML, CSS, and JavaScript. It features a user-friendly browser app and a desktop application for seamless editing, alongside integration with AI coding agents like Claude Code and Codex. Key highlights include deterministic MP4 rendering, support for rich animations, and a robust catalog of reusable components. Users can generate branded content, explainer videos, and more, all powered by an Apache 2.0 license. Try it for free at hyperframes.studio.*
 
-- ⭐ 9248 stars
+- ⭐ 101257 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![Hentai-Park](2026/12-12/2026-12-12_daily-top_Hentai-Park.png)
+![hyperframes](2026/12-13/2026-12-13_daily-top_hyperframes.png)
 
-### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
-
-> 🤖 **Why Recommend**  
-> *ARTEX is an AI-driven autonomous penetration testing system designed for self-hosting and model-agnostic operation. It features a dual-graph architecture that links asset knowledge with task progress, ensuring findings are evidence-backed. Key functionalities include multi-agent exploration, human-in-the-loop approvals, and a built-in traffic recording MITM proxy. ARTEX supports PostgreSQL, integrates with various LLMs, and offers robust security controls, including budget management, scope gates, and verified findings. Its community-driven development continues the legacy of Autumn-27's original project.*
-
-- ⭐ 38666 stars
-- 💻 Go
-- 📅 Updated: 2026-12-12
-
-![ARTEX](2026/12-12/2026-12-12_daily-top_ARTEX.png)
-
-### 3. [magnitude](https://github.com/magnitudedev/magnitude)
+### 2. [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
 > 🤖 **Why Recommend**  
-> *Magnitude is an open-source inference engine designed to efficiently run powerful models on everyday Macs and PCs by utilizing GPU, RAM, and SSD resources. It supports Apple Silicon, NVIDIA, AMD, Intel, and CPUs, optimizing performance with automatic kernel tuning for each hardware configuration. Magnitude seamlessly integrates with popular agents like Pi and Codex and allows for concurrent model usage. Key features include a user-friendly setup, privacy with no external data sharing, and support for various model types, ensuring high performance even on limited hardware.*
+> *Hentai-Park is a cross-platform adult content aggregation client that supports images, videos, ASMR, novels, and games. Key features include unified search across multiple sites, content rankings, reading and playback capabilities, subscription tracking, offline downloads, and robust privacy controls. Available primarily for Android devices, it also supports iOS and Windows. Users can easily browse, download, and manage content, while utilizing interactive features like comments and real-time updates. Designed for adult users, it ensures compliance with local laws.*
 
-- ⭐ 18073 stars
+- ⭐ 10728 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-13
+
+![Hentai-Park](2026/12-13/2026-12-13_daily-top_Hentai-Park.png)
+
+### 3. [Argus](https://github.com/Ray-lea/Argus)
+
+> 🤖 **Why Recommend**  
+> *Argus is a modern task manager for Windows, developed in Rust using the GPUI Kit, designed for efficiency and rich information display. Key features include real-time CPU, memory, and disk monitoring, historical process analysis, and advanced file and port management. Users can adjust process priorities, manage startup items, and access comprehensive hardware readings. Argus supports multiple languages and a sleek interface that adapts to Windows themes. With over 17,000 stars on GitHub, it offers a compelling alternative to the standard task manager.*
+
+- ⭐ 17243 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![magnitude](2026/12-12/2026-12-12_daily-top_magnitude.png)
+![Argus](2026/12-13/2026-12-13_daily-top_Argus.png)
 
-### 4. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+### 4. [ponytail](https://github.com/DietrichGebert/ponytail)
 
 > 🤖 **Why Recommend**  
-> *The security-audit-skill transforms coding agents into security auditors, enabling comprehensive codebase audits and CI change reviews through a six-phase workflow. Key features include machine-readable reports detailing security defects, independent verification, and customizable threat modeling. Designed for efficiency, it can audit medium-sized repositories in 1-2.5 hours for $17-51. The skill supports various coding agents and offers both full and incremental audit modes, ensuring robust vulnerability detection and reporting. Ideal for high-stakes code, it emphasizes multi-run audits for enhanced coverage.*
+> *Ponytail is a JavaScript project designed to optimize AI agents for efficient coding, embodying the philosophy of the "laziest senior developer." With over 211,000 stars, it emphasizes writing minimal yet effective code, reducing lines by up to 53% while maintaining high testing coverage (98% for risky logic). Key features include `/ponytail-review` for diff analysis, `/ponytail-audit` for comprehensive repo checks, and the innovative `/ponytail-task-to-pr`, which automates task execution into reviewed pull requests. This tool prioritizes security, efficiency, and ease of integration across multiple platforms.*
 
-- ⭐ 85917 stars
+- ⭐ 211265 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![security-audit-skill](2026/12-12/2026-12-12_daily-top_security-audit-skill.png)
+![ponytail](2026/12-13/2026-12-13_daily-top_ponytail.png)
 
-### 5. [Argus](https://github.com/Ray-lea/Argus)
+### 5. [ARTEX](https://github.com/BaaRai/ARTEX)
 
 > 🤖 **Why Recommend**  
-> *Argus is a modern task manager for Windows, developed in Rust using the GPUI Kit, designed for speed and efficiency. It offers quick navigation, detailed process management, historical performance tracking, and comprehensive resource monitoring, including CPU temperature and disk health. Key features include multi-process management, real-time performance graphs, file usage detection, service control, and customizable settings. With a sleek interface that supports 11 languages, Argus aims to replace the default Windows Task Manager, providing a responsive and informative user experience.*
+> *ARTEX is an AI-driven autonomous penetration testing system designed for offensive security. It operates as a self-hosted, model-agnostic platform, leveraging a dual-graph architecture to link asset knowledge with test progress. Key features include real tool execution, evidence-backed findings with HTTP traffic capture, and a human-in-the-loop approval process. The system supports multi-agent collaboration, offers a comprehensive reporting mechanism, and allows configuration for various LLM providers. ARTEX is released under AGPL-3.0 and has garnered significant community interest with over 39,000 stars on GitHub.*
 
-- ⭐ 15611 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-12
+- ⭐ 39799 stars
+- 💻 Go
+- 📅 Updated: 2026-12-13
 
-![Argus](2026/12-12/2026-12-12_daily-top_Argus.png)
+![ARTEX](2026/12-13/2026-12-13_daily-top_ARTEX.png)
 
 ### 6. [context-mode](https://github.com/mksglu/context-mode)
 
 > 🤖 **Why Recommend**  
-> *Context Mode is a free, local plugin designed to optimize coding agents by keeping tool output out of their context window, reducing data clutter by up to 99%. It operates with multiple agents like Claude Code and Codex, storing all usage data on the user's machine with zero telemetry. Key features include a local SQLite index for efficient searches, sandbox execution for code, and the ability to run offline. Additionally, the Context Mode Gateway offers extended features for session recall and memory sharing across agents, enhancing productivity and organization.*
+> *Context Mode is a free, local plugin that optimizes the context usage of 11 coding agents by keeping tool output out of the context window, utilizing a local SQLite index for efficient search. It reduces context size by up to 99%, operates offline, and requires no telemetry, ensuring user data remains private. It supports agents like Claude Code, Codex, and Copilot CLI. Additionally, the Context Mode Gateway offers advanced features like session recall and memory across sessions for a subscription fee. This plugin enhances coding efficiency while prioritizing user privacy.*
 
-- ⭐ 37489 stars
+- ⭐ 38447 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![context-mode](2026/12-12/2026-12-12_daily-top_context-mode.png)
+![context-mode](2026/12-13/2026-12-13_daily-top_context-mode.png)
 
-### 7. [ponytail](https://github.com/DietrichGebert/ponytail)
+### 7. [archify](https://github.com/tt-a1i/archify)
 
 > 🤖 **Why Recommend**  
-> *Ponytail is a JavaScript GitHub project designed to enhance AI agents by mimicking a "lazy senior developer," focusing on efficient coding practices. With over 210,000 stars, it emphasizes writing minimal, functional code while maintaining high standards in security and testing. Key features include a comprehensive code review tool, an audit system to identify critical issues, and a task-to-PR function for streamlined development. Ponytail 5 boasts significant reductions in code, time, and costs, making it an ideal solution for developers seeking efficiency without sacrificing quality.*
+> *Archify is an open-source tool that transforms ideas, plans, or codebases into interactive diagrams, supporting 10 diagram types and providing features like Architecture Diagnosis and PR walkthroughs. It enables users to create visual representations directly from descriptions or code, offering one-page answers in various styles. Key highlights include customizable HTML outputs, guided story videos at 1080p, and integration with AI agents like Claude and Codex. With over 109,000 stars on GitHub, Archify facilitates collaboration, understanding, and sharing of complex information in a visually engaging manner.*
 
-- ⭐ 210076 stars
+- ⭐ 109309 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![ponytail](2026/12-12/2026-12-12_daily-top_ponytail.png)
+![archify](2026/12-13/2026-12-13_daily-top_archify.png)
 
-### 8. [gpui](https://github.com/zed-industries/gpui)
+### 8. [security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
 > 🤖 **Why Recommend**  
-> *GPUI is a GPU-accelerated, open-source UI framework for Rust, designed for high performance across macOS, Windows, Linux, and browsers via WebAssembly. It combines immediate and retained modes, enabling 120fps rendering using native graphics APIs. Key features include a familiar flexbox layout system, declarative views without a Virtual DOM, and explicit state handling. Proven in production, GPUI powers Zed and Delta applications. Comprehensive documentation, examples, and community resources are available to assist developers in building interactive UIs.*
+> *The security-audit-skill is a JavaScript coding-agent skill designed for comprehensive security audits of codebases. It features a six-phase workflow that uses isolated agents to reproduce findings in a sandbox environment, ensuring machine-readable, independently verified results. Key functionalities include full audits, diff reviews for CI changes, and threat model generation. With a focus on security defect reporting, it provides detailed insights into vulnerabilities, impact analysis, and recommended fixes. This skill serves as the foundation for Cloudflare's vulnerability discovery framework.*
 
-- ⭐ 5751 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-12
+- ⭐ 86651 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-13
 
-![gpui](2026/12-12/2026-12-12_daily-top_gpui.png)
+![security-audit-skill](2026/12-13/2026-12-13_daily-top_security-audit-skill.png)
 
 ### 9. [worldmonitor](https://github.com/koala73/worldmonitor)
 
 > 🤖 **Why Recommend**  
-> *World Monitor is an open-source, real-time global intelligence dashboard and REST API designed for monitoring geopolitics, conflicts, shipping chokepoints, and market risks. Key features include AI-powered news aggregation, dual map engines (3D globe and flat map), and a Country Instability Index. It offers various access methods, including a web app, desktop app, terminal dashboard, and CLI, all built from a single codebase. The platform supports multilingual interfaces and provides SDKs for easy integration. With 93,268 stars, it is actively maintained and encourages contributions.*
+> *World Monitor is an open-source, real-time global intelligence dashboard built with TypeScript, providing AI-powered news aggregation and geopolitical insights. Key features include a dual map engine for visualizing global data, curated news feeds, a Country Instability Index, and a finance radar for market tracking. It offers multiple usage surfaces: a web app, desktop applications for Windows, macOS, and Linux, a terminal dashboard, and various SDKs. The platform enables seamless integration via a REST API and supports multilingual interfaces, making it a comprehensive solution for monitoring geopolitics and market trends.*
 
-- ⭐ 93268 stars
+- ⭐ 93824 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-12
+- 📅 Updated: 2026-12-13
 
-![worldmonitor](2026/12-12/2026-12-12_daily-top_worldmonitor.png)
+![worldmonitor](2026/12-13/2026-12-13_daily-top_worldmonitor.png)
 
-### 10. [xtool](https://github.com/xtool-org/xtool)
+### 10. [gpui](https://github.com/zed-industries/gpui)
 
 > 🤖 **Why Recommend**  
-> *xtool is a cross-platform replacement for Xcode, enabling the building and deployment of iOS apps using SwiftPM on Linux, Windows, and macOS. Key features include hot reloading, support for building Xcode projects, and compiling macOS apps. Users can manage Apple Developer Services, sign and install iOS apps, and create new SwiftPM projects via a command-line interface. With over 17,000 stars, xtool aims to provide an open-standard alternative to Xcode, making iOS development more accessible across various platforms.*
+> *GPUI is an open-source, GPU-accelerated UI framework for Rust, supporting macOS, Windows, Linux, and WebAssembly. It delivers high performance at 120fps by directly utilizing platform graphics APIs like Metal and DirectX 11. Key features include a familiar Flexbox layout, declarative views without a Virtual DOM, and explicit state management. GPUI is actively developed and powers the Zed and Delta applications. Comprehensive documentation, examples, and community support via Discord and GitHub Discussions are available for developers. Licensed under Apache-2.0.*
 
-- ⭐ 17703 stars
-- 💻 Swift
-- 📅 Updated: 2026-12-12
+- ⭐ 6269 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-13
 
-![xtool](2026/12-12/2026-12-12_daily-top_xtool.png)
+![gpui](2026/12-13/2026-12-13_daily-top_gpui.png)
 
 ---
 
@@ -140,4 +140,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-12 14:27:45 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-13 12:54:47 UTC
