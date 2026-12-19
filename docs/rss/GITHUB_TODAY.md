@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-18
+# 📊 🌟 GitHub Trending Daily - 2026-12-19
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **943023** ⭐ | **154964** 🍴
+**10** Projects | **1330506** ⭐ | **194803** 🍴
 
-**Top Languages:** `TypeScript` (4) · `Go` (3) · `Rust` (2)
+**Top Languages:** `TypeScript` (4) · `JavaScript` (2) · `Rust` (2)
 
-**Updated:** 2026-12-18 04:55 UTC
+**Updated:** 2026-12-19 04:46 UTC
 
 **Categories:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 Daily Top 10
 
-### 1. [hyperframes](https://github.com/heygen-com/hyperframes)
+### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **Why Recommend**  
-> *HyperFrames is an open-source AI video editor by HeyGen, enabling users to create, edit, and remake videos using HTML and JavaScript. Key features include browser-based editing, desktop app availability, and integration with AI coding agents like Claude Code and Codex. Users can customize videos by describing them or uploading their footage, with deterministic MP4 rendering. The project supports a variety of video styles and includes a catalog of reusable components. It is designed for accessibility, adaptability, and community-driven development, under the Apache 2.0 license.*
+> *Orca is an open-source platform that enables users to manage a fleet of AI bots, such as Claude Code and Codex, across desktop, mobile, and remote environments. Key features include seamless integration with tools like Slack and GitHub, orchestrating tasks via multiple agents, and a mobile app for on-the-go monitoring. Users can review AI outputs, automate workflows, and leverage parallel worktrees for multitasking. With support for various CLI agents and a rich plugin ecosystem, Orca enhances productivity and collaboration in software development.*
 
-- ⭐ 109730 stars
+- ⭐ 194840 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-18
+- 📅 Updated: 2026-12-19
 
-![hyperframes](2026/12-18/2026-12-18_daily-top_hyperframes.png)
+![orca](2026/12-19/2026-12-19_daily-top_orca.png)
 
-### 2. [plugins](https://github.com/openai/plugins)
+### 2. [rea](https://github.com/morluto/rea)
 
 > 🤖 **Why Recommend**  
-> *The "plugins" repository hosts a curated collection of OpenAI Codex plugin examples, featuring diverse functionalities to enhance coding workflows. Each plugin, located in `plugins/<name>/`, includes a manifest and optional supporting files. Key highlights include plugins for Figma, Notion, iOS, macOS, and web app development, alongside Expo and React Native tools. The marketplace structure supports both standard and API key login users, ensuring easy access to valuable resources. With 11,453 stars, this JavaScript project exemplifies collaboration and innovation in developer tools.*
+> *REA is a powerful tool for reverse engineering applications, games, and websites, enabling users to inspect features down to the binary level. With a seamless integration of tools like Hopper and Ghidra, REA allows users to analyze native binaries, JavaScript, Electron apps, and more. Key features include an AI agent that can explain functionality, provide evidence, and assist in rebuilding features for new projects. The project boasts 504,089 stars on GitHub and is supported by a vibrant community on Discord, offering extensive documentation and practical examples for users.*
 
-- ⭐ 11453 stars
+- ⭐ 504089 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-19
+
+![rea](2026/12-19/2026-12-19_daily-top_rea.png)
+
+### 3. [plugins](https://github.com/openai/plugins)
+
+> 🤖 **Why Recommend**  
+> *The "plugins" repository is a curated collection of OpenAI Codex plugin examples, featuring various implementations for enhanced development workflows. Each plugin includes a manifest and optional components like agents and commands. Key highlights include plugins for Figma (design integration), Notion (knowledge management), iOS and macOS app development, web app deployment, and Expo for React Native. The marketplace supports API key users, offering a rich ecosystem for developers to leverage Codex capabilities across diverse applications in JavaScript.*
+
+- ⭐ 12067 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-18
+- 📅 Updated: 2026-12-19
 
-![plugins](2026/12-18/2026-12-18_daily-top_plugins.png)
-
-### 3. [rea](https://github.com/morluto/rea)
-
-> 🤖 **Why Recommend**  
-> *REA (Reverse Engineer Anything) is a powerful TypeScript-based tool that enables users to analyze and understand app behavior down to the binary level. With over 500,000 stars, REA allows users to investigate features in applications, games, and websites without source code, providing detailed insights and evidence. Key features include support for native binaries, JavaScript, Electron apps, and more. Users can interact with agents to explain features or recreate them for their projects. REA also offers a command-line interface and practice environments for agents. Join the community on Discord for support and collaboration.*
-
-- ⭐ 503119 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-18
-
-![rea](2026/12-18/2026-12-18_daily-top_rea.png)
+![plugins](2026/12-19/2026-12-19_daily-top_plugins.png)
 
 ### 4. [cinetic](https://github.com/Leonxlnx/cinetic)
 
 > 🤖 **Why Recommend**  
-> *Cinetic is a motion design skill for coding agents that enables the creation of cinematic launch films and feature demos using TypeScript. It offers Cinetic Studio, which assists in script writing, artwork animation, and music integration, providing both the finished film and editable source code. Key features include customizable film briefs, local rendering tools, and a focus on pacing and compositing effects. With over 3,000 stars on GitHub, Cinetic supports seamless integration with Codex and Claude Code, making it versatile for various cinematic projects.*
+> *Cinetic is a TypeScript-based project that empowers coding agents to create cinematic launch films and motion designs directly from code. With Cinetic Studio, users can script, animate, and export films for various purposes, including product updates and feature demos. Key features include customizable scripts, animated artwork, music integration, and editable source files. The project boasts a vibrant community with 4,199 stars on GitHub, and offers tools for local rendering and collaborative editing, making it a versatile solution for motion design in coding.*
 
-- ⭐ 3093 stars
+- ⭐ 4199 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-18
+- 📅 Updated: 2026-12-19
 
-![cinetic](2026/12-18/2026-12-18_daily-top_cinetic.png)
+![cinetic](2026/12-19/2026-12-19_daily-top_cinetic.png)
 
-### 5. [rusty-teams](https://github.com/danieldaeschle/rusty-teams)
-
-> 🤖 **Why Recommend**  
-> *Rusty Teams is a fast, native chat client for Microsoft Teams, developed in Rust and compatible with Windows, Linux, and macOS. It features a user-friendly interface with capabilities for managing chats, channels, and meetings, including message editing, rich media support, and keyboard shortcuts. The app offers calendar integration with Outlook and Google Calendar, alongside experimental call functionalities. With automatic updates and an optional local MCP server for coding assistance, Rusty Teams enhances productivity while maintaining user privacy through secure token management.*
-
-- ⭐ 3102 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-18
-
-![rusty-teams](2026/12-18/2026-12-18_daily-top_rusty-teams.png)
-
-### 6. [horizon](https://github.com/horizon-rust/horizon)
+### 5. [taste-skill](https://github.com/Leonxlnx/taste-skill)
 
 > 🤖 **Why Recommend**  
-> *Horizon is a Rust-based rewrite of Minecraft 26.3, allowing players to enjoy vanilla gameplay with enhanced performance. Key features include support for existing worlds and servers, a dedicated server for community play, and a mod system for custom enhancements. Players can experience survival, creative, and hardcore modes with extended terrain, HDR graphics, and dynamic lighting. Horizon is available on Windows, macOS, and Linux, requiring a copy of Minecraft: Java Edition. Join the official SMP server at play.playhorizon.dev to connect with the community.*
+> *Taste Skill is an advanced JavaScript toolkit for creating visually appealing websites, portfolios, and dashboards. With over 131,000 stars, it empowers coding agents to design with taste by selecting layouts, generating copy, and checking results in real browsers. Key features include image and font inspections, layout previews, automated color studies, and typography checks. It supports various platforms and integrates seamlessly with existing stacks. The toolkit also includes tools for interaction testing, character animations, and comprehensive design reviews. Visit tasteskill.dev for more.*
 
-- ⭐ 15158 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-18
+- ⭐ 131071 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-19
 
-![horizon](2026/12-18/2026-12-18_daily-top_horizon.png)
+![taste-skill](2026/12-19/2026-12-19_daily-top_taste-skill.png)
 
-### 7. [magpie](https://github.com/yetone/magpie)
-
-> 🤖 **Why Recommend**  
-> *Magpie is an innovative tool that consolidates multiple AI subscription plans—such as Claude, ChatGPT, and Codex—into a single interface, enabling seamless access across various agents. Key features include dynamic model selection, automatic failover when quotas are exhausted, and privacy masking to protect sensitive data. Magpie supports macOS, Windows, and Linux, offering a user-friendly GUI, CLI, and Docker compatibility. With extensive plugin support and routing groups for efficient resource management, it empowers users to optimize their AI interactions while maintaining privacy and control.*
-
-- ⭐ 49966 stars
-- 💻 Go
-- 📅 Updated: 2026-12-18
-
-![magpie](2026/12-18/2026-12-18_daily-top_magpie.png)
-
-### 8. [fiber](https://github.com/gofiber/fiber)
+### 6. [AiToEarn](https://github.com/yikart/AiToEarn)
 
 > 🤖 **Why Recommend**  
-> *Fiber is an Express-inspired web framework for Go, designed for high performance and rapid development using the Fasthttp engine. Key features include robust routing, middleware support, static file serving, WebSocket and Socket.io integration, and zero memory allocation for optimal speed. It provides tools for API endpoints, session management, rate limiting, and template engines. With a focus on ease of use for new Go developers transitioning from Node.js, Fiber aims to simplify web application development while maintaining performance and flexibility.*
+> *AiToEarn is an open-source AI content marketing agent designed to help creators, brands, and businesses monetize content across major platforms, including TikTok, YouTube, and WeChat. With over 30,000 stars on GitHub, it offers four core capabilities: Monetize (result-oriented payment models), Publish (automated multi-platform content distribution), Engage (automated interactions), and Create (streamlined content generation). The platform supports both Chinese and international deployments, making it a versatile tool for content monetization and engagement.*
 
-- ⭐ 41017 stars
-- 💻 Go
-- 📅 Updated: 2026-12-18
-
-![fiber](2026/12-18/2026-12-18_daily-top_fiber.png)
-
-### 9. [trivy](https://github.com/aquasecurity/trivy)
-
-> 🤖 **Why Recommend**  
-> *Trivy is a powerful open-source security scanner designed to identify vulnerabilities, misconfigurations, and secrets across various targets, including container images, filesystems, Git repositories, VMs, and Kubernetes. It detects known vulnerabilities (CVEs), software dependencies (SBOM), IaC issues, and sensitive information. With support for many programming languages and platforms, Trivy integrates seamlessly with tools like GitHub Actions and Kubernetes operators. Its extensive documentation and community support enhance its usability for developers seeking to improve security in their applications.*
-
-- ⭐ 40874 stars
-- 💻 Go
-- 📅 Updated: 2026-12-18
-
-![trivy](2026/12-18/2026-12-18_daily-top_trivy.png)
-
-### 10. [clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
-
-> 🤖 **Why Recommend**  
-> *Clash Verge Rev is a modern GUI client built on Tauri, offering a tailored proxy experience across Windows, macOS, and Linux. With over 165,000 stars, it features a sleek interface with customizable themes, built-in Clash.Meta support, and advanced configuration management. Users can easily edit nodes and rules visually, utilize system proxy capabilities, and employ TUN mode. The application ensures user privacy by storing all data locally. Key highlights include support for multiple languages, comprehensive installation options, and a focus on performance and reliability.*
-
-- ⭐ 165511 stars
+- ⭐ 30345 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-18
+- 📅 Updated: 2026-12-19
 
-![clash-verge-rev](2026/12-18/2026-12-18_daily-top_clash-verge-rev.png)
+![AiToEarn](2026/12-19/2026-12-19_daily-top_AiToEarn.png)
+
+### 7. [impeccable](https://github.com/pbakaus/impeccable)
+
+> 🤖 **Why Recommend**  
+> *Impeccable is a Rust-based design tool for AI coding agents, enabling users to enhance their projects by eliminating design flaws and improving usability. Key features include commands for design refinement (`bolder`, `quieter`, `critique`, `audit`), a slop detector with 63 rules, and live mode for real-time edits in the browser. It supports various coding tools like Claude Code and GitHub Copilot. Installation is straightforward with `npx impeccable install`, requiring no account. Comprehensive documentation is available at impeccable.style/docs.*
+
+- ⭐ 128202 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-19
+
+![impeccable](2026/12-19/2026-12-19_daily-top_impeccable.png)
+
+### 8. [opencode](https://github.com/anomalyco/opencode)
+
+> 🤖 **Why Recommend**  
+> *OpenCode is an open-source AI coding agent built in Rust, designed to enhance development efficiency. It boasts two primary agents: a full-access "build" agent for development tasks and a "plan" agent that enables safe code exploration. Users can interact with OpenCode via a desktop app available on multiple platforms and install it easily using various package managers. With extensive documentation and community support on Discord, OpenCode aims to streamline coding workflows and foster collaboration among developers.*
+
+- ⭐ 234288 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-19
+
+![opencode](2026/12-19/2026-12-19_daily-top_opencode.png)
+
+### 9. [magpie](https://github.com/yetone/magpie)
+
+> 🤖 **Why Recommend**  
+> *Magpie is a powerful Go-based tool that consolidates various AI models and subscription plans—such as Claude, ChatGPT, and Copilot—into a single interface, enabling seamless access across multiple agents. Key features include a dynamic model selection, automatic failover between subscriptions when quotas are exhausted, and advanced privacy masking to protect sensitive information. It supports macOS, Windows, and Linux, and operates through a local gateway. Magpie also offers plugin capabilities, usage tracking, and a community for support, making it ideal for users managing multiple AI services.*
+
+- ⭐ 50269 stars
+- 💻 Go
+- 📅 Updated: 2026-12-19
+
+![magpie](2026/12-19/2026-12-19_daily-top_magpie.png)
+
+### 10. [trivy](https://github.com/aquasecurity/trivy)
+
+> 🤖 **Why Recommend**  
+> *Trivy is a powerful open-source security scanner designed to identify vulnerabilities, misconfigurations, and secrets across various targets, including container images, Kubernetes, and code repositories. With support for a wide range of programming languages and platforms, Trivy scans for OS packages, known vulnerabilities (CVEs), infrastructure as code issues, and sensitive information. It integrates seamlessly with popular tools like GitHub Actions and Kubernetes operators, making it an essential tool for enhancing security in development workflows. With over 41,000 stars, Trivy continues to be a leading choice for developers seeking robust security solutions.*
+
+- ⭐ 41136 stars
+- 💻 Go
+- 📅 Updated: 2026-12-19
+
+![trivy](2026/12-19/2026-12-19_daily-top_trivy.png)
 
 ---
 
@@ -140,4 +140,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-18 04:55:24 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-19 04:46:02 UTC
