@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-19
+# 📊 🌟 GitHub Trending Daily - 2026-12-22
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **1330506** ⭐ | **194803** 🍴
+**10** 个项目 | **665984** ⭐ | **72295** 🍴
 
-**热门语言:** `TypeScript` (4) · `Rust` (2) · `JavaScript` (2)
+**热门语言:** `TypeScript` (4) · `Rust` (3) · `JavaScript` (2)
 
-**更新时间:** 2026-12-19 04:46 UTC
+**更新时间:** 2026-12-22 06:18 UTC
 
 **分类分布:**
 
@@ -18,115 +18,116 @@
 
 ## 🌟 每日 Top 10 精选
 
-### 1. [orca](https://github.com/stablyai/orca)
+### 1. [cinetic](https://github.com/Leonxlnx/cinetic)
 
 > 🤖 **推荐理由**  
-> *Orca is an open-source platform that enables users to manage a fleet of AI bots, such as Claude Code and Codex, across desktop, mobile, and remote environments. Key features include seamless integration with tools like Slack and GitHub, orchestrating tasks via multiple agents, and a mobile app for on-the-go monitoring. Users can review AI outputs, automate workflows, and leverage parallel worktrees for multitasking. With support for various CLI agents and a rich plugin ecosystem, Orca enhances productivity and collaboration in software development.*
+> *Cinetic is a TypeScript-based project enabling cinematic launch films and motion design through coding. With over 9,300 stars, it offers Cinetic Studio, a tool that allows users to create films by providing briefs for launch events, demos, or updates. The studio automates script writing, animation, and music integration while also allowing for code modifications. Key features include local rendering capabilities, integration with Codex and Claude Code plugins, and a variety of compositing effects. Users can experiment with edits, pacing, and sound to create personalized motion designs.*
 
-- ⭐ 194840 stars
+- ⭐ 9345 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-19
+- 📅 Updated: 2026-12-22
 
-![orca](2026/12-19/2026-12-19_daily-top_orca.png)
+![cinetic](2026/12-22/2026-12-22_daily-top_cinetic.png)
 
-### 2. [rea](https://github.com/morluto/rea)
+### 2. [OpenHack](https://github.com/openhackai/OpenHack)
 
 > 🤖 **推荐理由**  
-> *REA is a powerful tool for reverse engineering applications, games, and websites, enabling users to inspect features down to the binary level. With a seamless integration of tools like Hopper and Ghidra, REA allows users to analyze native binaries, JavaScript, Electron apps, and more. Key features include an AI agent that can explain functionality, provide evidence, and assist in rebuilding features for new projects. The project boasts 504,089 stars on GitHub and is supported by a vibrant community on Discord, offering extensive documentation and practical examples for users.*
+> *The #1 Open Source Pentest Harness. popular project, actively maintained, recently updated*
 
-- ⭐ 504089 stars
+- ⭐ 4339 stars
+- 🍴 696 forks
 - 💻 TypeScript
-- 📅 Updated: 2026-12-19
+- 📅 Updated: 2026-12-22
 
-![rea](2026/12-19/2026-12-19_daily-top_rea.png)
+![OpenHack](2026/12-22/2026-12-22_daily-top_OpenHack.png)
 
-### 3. [plugins](https://github.com/openai/plugins)
-
-> 🤖 **推荐理由**  
-> *The "plugins" repository is a curated collection of OpenAI Codex plugin examples, featuring various implementations for enhanced development workflows. Each plugin includes a manifest and optional components like agents and commands. Key highlights include plugins for Figma (design integration), Notion (knowledge management), iOS and macOS app development, web app deployment, and Expo for React Native. The marketplace supports API key users, offering a rich ecosystem for developers to leverage Codex capabilities across diverse applications in JavaScript.*
-
-- ⭐ 12067 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-19
-
-![plugins](2026/12-19/2026-12-19_daily-top_plugins.png)
-
-### 4. [cinetic](https://github.com/Leonxlnx/cinetic)
+### 3. [anarlog](https://github.com/fastrepl/anarlog)
 
 > 🤖 **推荐理由**  
-> *Cinetic is a TypeScript-based project that empowers coding agents to create cinematic launch films and motion designs directly from code. With Cinetic Studio, users can script, animate, and export films for various purposes, including product updates and feature demos. Key features include customizable scripts, animated artwork, music integration, and editable source files. The project boasts a vibrant community with 4,199 stars on GitHub, and offers tools for local rendering and collaborative editing, making it a versatile solution for motion design in coding.*
+> *Anarlog is an open-source, local-first AI notepad designed for private meetings, focusing on user privacy. Unlike traditional options, it captures audio directly from your device without requiring a bot, storing notes in a local SQLite database. Key features include on-device transcription, a choice of AI models, and the ability to bring your own API for summaries. Users benefit from optional encrypted CloudSync, with no account required for local functionality. Built in Rust with a native UI, Anarlog prioritizes data control and security while providing a responsive user experience.*
 
-- ⭐ 4199 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-19
-
-![cinetic](2026/12-19/2026-12-19_daily-top_cinetic.png)
-
-### 5. [taste-skill](https://github.com/Leonxlnx/taste-skill)
-
-> 🤖 **推荐理由**  
-> *Taste Skill is an advanced JavaScript toolkit for creating visually appealing websites, portfolios, and dashboards. With over 131,000 stars, it empowers coding agents to design with taste by selecting layouts, generating copy, and checking results in real browsers. Key features include image and font inspections, layout previews, automated color studies, and typography checks. It supports various platforms and integrates seamlessly with existing stacks. The toolkit also includes tools for interaction testing, character animations, and comprehensive design reviews. Visit tasteskill.dev for more.*
-
-- ⭐ 131071 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-19
-
-![taste-skill](2026/12-19/2026-12-19_daily-top_taste-skill.png)
-
-### 6. [AiToEarn](https://github.com/yikart/AiToEarn)
-
-> 🤖 **推荐理由**  
-> *AiToEarn is an open-source AI content marketing agent designed to help creators, brands, and businesses monetize content across major platforms, including TikTok, YouTube, and WeChat. With over 30,000 stars on GitHub, it offers four core capabilities: Monetize (result-oriented payment models), Publish (automated multi-platform content distribution), Engage (automated interactions), and Create (streamlined content generation). The platform supports both Chinese and international deployments, making it a versatile tool for content monetization and engagement.*
-
-- ⭐ 30345 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-19
-
-![AiToEarn](2026/12-19/2026-12-19_daily-top_AiToEarn.png)
-
-### 7. [impeccable](https://github.com/pbakaus/impeccable)
-
-> 🤖 **推荐理由**  
-> *Impeccable is a Rust-based design tool for AI coding agents, enabling users to enhance their projects by eliminating design flaws and improving usability. Key features include commands for design refinement (`bolder`, `quieter`, `critique`, `audit`), a slop detector with 63 rules, and live mode for real-time edits in the browser. It supports various coding tools like Claude Code and GitHub Copilot. Installation is straightforward with `npx impeccable install`, requiring no account. Comprehensive documentation is available at impeccable.style/docs.*
-
-- ⭐ 128202 stars
+- ⭐ 12750 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-19
+- 📅 Updated: 2026-12-22
 
-![impeccable](2026/12-19/2026-12-19_daily-top_impeccable.png)
+![anarlog](2026/12-22/2026-12-22_daily-top_anarlog.png)
 
-### 8. [opencode](https://github.com/anomalyco/opencode)
+### 4. [immich](https://github.com/immich-app/immich)
 
 > 🤖 **推荐理由**  
-> *OpenCode is an open-source AI coding agent built in Rust, designed to enhance development efficiency. It boasts two primary agents: a full-access "build" agent for development tasks and a "plan" agent that enables safe code exploration. Users can interact with OpenCode via a desktop app available on multiple platforms and install it easily using various package managers. With extensive documentation and community support on Discord, OpenCode aims to streamline coding workflows and foster collaboration among developers.*
+> *Immich is a high-performance, self-hosted photo and video management solution built with TypeScript, boasting over 123,000 stars on GitHub. Key features include multi-user support, auto backup, album sharing, advanced search capabilities, and support for raw formats and metadata viewing. Immich ensures efficient asset management by preventing duplicates and allowing selective backups. It offers a user-friendly mobile and web interface, with functionalities like facial recognition, public sharing, and offline support. Comprehensive documentation and a demo are available at immich.app.*
 
-- ⭐ 234288 stars
+- ⭐ 123478 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-22
+
+![immich](2026/12-22/2026-12-22_daily-top_immich.png)
+
+### 5. [ECC](https://github.com/affaan-m/ECC)
+
+> 🤖 **推荐理由**  
+> *ECC is an advanced performance optimization system designed for code generation agents like Claude Code and Codex, boasting over 326,000 stars on GitHub. It includes 72 specialized agents, 329 reusable skills, and 99 command shims to streamline workflows across planning, testing, implementation, and review. Key features include continuous learning, security scanning via AgentShield, and a memory vault for context management. ECC supports various platforms through native plugins and offers a guided installation process, making it an essential tool for developers seeking to enhance productivity and code quality.*
+
+- ⭐ 326426 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-22
+
+![ECC](2026/12-22/2026-12-22_daily-top_ECC.png)
+
+### 6. [knolo-core](https://github.com/HiveForensics-AI/knolo-core)
+
+> 🤖 **推荐理由**  
+> *Knolo-core is an open framework enabling AI agents to share knowledge through portable, verifiable Knowledge Images. Key features include local-first, deterministic operation without the need for a vector database, and integrity verification via digests. The latest version, 6.2.0, introduces KAR for evidence retrieval, verifiable composition, and Knolo Cortex for traceable evidence. The architecture supports modularity, allowing separate handling of storage, verification, and agent execution. Knolo is suited for enterprise knowledge systems and AI infrastructure requiring trust and portability.*
+
+- ⭐ 1262 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-22
+
+![knolo-core](2026/12-22/2026-12-22_daily-top_knolo-core.png)
+
+### 7. [ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+
+> 🤖 **推荐理由**  
+> *AG-UI is an open, event-based protocol that connects AI agents with user-facing applications, enabling seamless interaction across web, mobile, and terminal environments. With over 23,000 stars on GitHub, it features bi-directional event streaming, allowing agents to emit typed events that clients can render regardless of the framework. Key highlights include support for streaming chat, generative UI, shared state, and human-in-the-loop interactions. AG-UI is backed by a stable specification and offers SDKs for TypeScript, Python, and .NET, making it highly integrative with popular frameworks like LangChain and Microsoft Agent Framework.*
+
+- ⭐ 23704 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-22
+
+![ag-ui](2026/12-22/2026-12-22_daily-top_ag-ui.png)
+
+### 8. [jcode](https://github.com/1jehuang/jcode)
+
+> 🤖 **推荐理由**  
+> *jcode is a high-performance coding agent harness built in Rust, designed for heavy multi-agent development workflows. With 23,523 stars on GitHub, it enables parallel agent execution with a shared background process, facilitating seamless collaboration. Key features include swarm management for automatic conflict resolution, customizability through self-development, and support for various OAuth providers like OpenAI Codex. jcode optimizes resource usage, significantly reducing memory per session. Its intuitive installation and extensive documentation make it accessible for developers aiming to enhance their coding efficiency.*
+
+- ⭐ 23523 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-19
+- 📅 Updated: 2026-12-22
 
-![opencode](2026/12-19/2026-12-19_daily-top_opencode.png)
+![jcode](2026/12-22/2026-12-22_daily-top_jcode.png)
 
-### 9. [magpie](https://github.com/yetone/magpie)
-
-> 🤖 **推荐理由**  
-> *Magpie is a powerful Go-based tool that consolidates various AI models and subscription plans—such as Claude, ChatGPT, and Copilot—into a single interface, enabling seamless access across multiple agents. Key features include a dynamic model selection, automatic failover between subscriptions when quotas are exhausted, and advanced privacy masking to protect sensitive information. It supports macOS, Windows, and Linux, and operates through a local gateway. Magpie also offers plugin capabilities, usage tracking, and a community for support, making it ideal for users managing multiple AI services.*
-
-- ⭐ 50269 stars
-- 💻 Go
-- 📅 Updated: 2026-12-19
-
-![magpie](2026/12-19/2026-12-19_daily-top_magpie.png)
-
-### 10. [trivy](https://github.com/aquasecurity/trivy)
+### 9. [impeccable](https://github.com/pbakaus/impeccable)
 
 > 🤖 **推荐理由**  
-> *Trivy is a powerful open-source security scanner designed to identify vulnerabilities, misconfigurations, and secrets across various targets, including container images, Kubernetes, and code repositories. With support for a wide range of programming languages and platforms, Trivy scans for OS packages, known vulnerabilities (CVEs), infrastructure as code issues, and sensitive information. It integrates seamlessly with popular tools like GitHub Actions and Kubernetes operators, making it an essential tool for enhancing security in development workflows. With over 41,000 stars, Trivy continues to be a leading choice for developers seeking robust security solutions.*
+> *Impeccable is a Rust-based design vocabulary tool for AI coding agents, streamlining the development process by enhancing design quality and usability. With over 129,000 stars, it effectively removes design flaws, generates new components, and audits projects through commands like `/impeccable critique` and `/impeccable audit`. It integrates seamlessly with various coding platforms, requires no account, and provides a live mode for real-time iteration. Core features include slop detection, usability scoring, and accessibility checks, making it invaluable for developers aiming for polished, user-friendly interfaces.*
 
-- ⭐ 41136 stars
-- 💻 Go
-- 📅 Updated: 2026-12-19
+- ⭐ 129387 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-22
 
-![trivy](2026/12-19/2026-12-19_daily-top_trivy.png)
+![impeccable](2026/12-22/2026-12-22_daily-top_impeccable.png)
+
+### 10. [3FS](https://github.com/deepseek-ai/3FS)
+
+> 🤖 **推荐理由**  
+> *3FS (Fire-Flyer File System) is a high-performance distributed file system tailored for AI training and inference workloads, boasting over 11,000 stars on GitHub. Key features include a disaggregated architecture for optimal SSD and network utilization, strong consistency via Chain Replication, and user-friendly file interfaces. It supports diverse workloads such as data preparation, dataloaders for random access, high-throughput checkpointing, and a KVCache for efficient inference. With robust performance metrics, 3FS simplifies distributed application development while enhancing storage efficiency.*
+
+- ⭐ 11770 stars
+- 💻 C++
+- 📅 Updated: 2026-12-22
+
+![3FS](2026/12-22/2026-12-22_daily-top_3FS.png)
 
 ---
 
@@ -140,4 +141,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-19 04:46:02 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-22 06:18:57 UTC
