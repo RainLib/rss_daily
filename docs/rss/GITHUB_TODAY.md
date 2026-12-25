@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-24
+# 📊 🌟 GitHub Trending Daily - 2026-12-25
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **1007942** ⭐ | **127662** 🍴
+**10** Projects | **1002083** ⭐ | **112458** 🍴
 
-**Top Languages:** `Rust` (4) · `JavaScript` (3) · `C++` (1)
+**Top Languages:** `TypeScript` (5) · `JavaScript` (3) · `Rust` (1)
 
-**Updated:** 2026-12-24 05:44 UTC
+**Updated:** 2026-12-25 05:33 UTC
 
 **Categories:**
 
@@ -18,115 +18,116 @@
 
 ## 🌟 Daily Top 10
 
-### 1. [Argus](https://github.com/Ray-lea/Argus)
+### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **Why Recommend**  
-> *Argus is a modern task manager for Windows, developed in Rust using the GPUI Kit. It boasts a fast, user-friendly interface with features like comprehensive process management, performance monitoring, historical data analysis, and file handling. Key highlights include real-time CPU temperature and health metrics, customizable process rules, and network connection insights. Argus supports multiple languages, provides a rich graphical display, and allows users to replace the system task manager. It prioritizes privacy, operating without telemetry or automatic crash reporting.*
+> *Orca is an open-source platform enabling users to run a fleet of bots with their own subscriptions, such as Claude Code and Codex, across desktop, mobile, and remote environments. Key features include Slack integration for bug fixes, chat and terminal functionality, agent orchestration, mobile app notifications, GitHub and Jira support, and CLI capabilities. Users can review AI outputs, manage parallel workspaces, and leverage community plugins for customization. With a focus on flexibility and collaboration, Orca streamlines bot management and task automation for developers.*
 
-- ⭐ 34994 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-24
-
-![Argus](2026/12-24/2026-12-24_daily-top_Argus.png)
-
-### 2. [ECC](https://github.com/affaan-m/ECC)
-
-> 🤖 **Why Recommend**  
-> *ECC is an advanced agent harness performance optimization system designed for coding environments, featuring 72 specialized agents, 329 skills, and 99 commands for seamless project management. It enhances workflows through automated planning, testing, implementation, code review, and continuous learning. Key services include AgentShield for security scanning and memory management for context retention. ECC supports multiple platforms like Claude Code, Codex, and Cursor, offering a guided setup and extensive customization options for developers, ensuring efficient and secure coding practices.*
-
-- ⭐ 327567 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-24
-
-![ECC](2026/12-24/2026-12-24_daily-top_ECC.png)
-
-### 3. [RuView](https://github.com/ruvnet/RuView)
-
-> 🤖 **Why Recommend**  
-> *RuView is an innovative platform that transforms commodity WiFi signals into real-time spatial intelligence, enabling presence detection, vital sign monitoring, and movement tracking without cameras or wearables. Key features include detection of breathing and heart rates, activity recognition, and through-wall sensing using low-cost ESP32 sensors. RuView integrates seamlessly with major smart home ecosystems like Home Assistant, Apple Home, and Google Home. Its edge computing design ensures privacy and low latency, making it suitable for various applications in healthcare, retail, and smart living environments.*
-
-- ⭐ 110172 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-24
-
-![RuView](2026/12-24/2026-12-24_daily-top_RuView.png)
-
-### 4. [anarlog](https://github.com/fastrepl/anarlog)
-
-> 🤖 **Why Recommend**  
-> *anarlog is an open-source, local-first AI notepad designed for private meetings, allowing users to capture audio directly from their devices without a bot intervention. It features on-device transcription, local SQLite storage for notes, and supports Bring Your Own Key (BYOK) for AI integration. Users can choose between local models or Anarlog's cloud services. Key highlights include live transcription on supported devices, an MIT license for community use, and various installation options across platforms. Anarlog prioritizes user privacy and data security, making it a robust alternative to existing solutions like Granola and Otter.*
-
-- ⭐ 13847 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-24
-
-![anarlog](2026/12-24/2026-12-24_daily-top_anarlog.png)
-
-### 5. [pi](https://github.com/earendil-works/pi)
-
-> 🤖 **Why Recommend**  
-> *Pi is an extensible AI agent toolkit designed to streamline workflows with customizable extensions, skills, and prompt templates. It offers a unified API for multiple LLM providers (OpenAI, Anthropic, Google, etc.) and supports interactive usage via a command-line interface (CLI) or terminal user interface (TUI). Key features include automation in JSON mode, RPC control, and a TypeScript SDK for app development. With a focus on user customization, Pi allows users to bundle and share their configurations as npm packages, promoting community contributions and real-world integration.*
-
-- ⭐ 129065 stars
+- ⭐ 211518 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-24
+- 📅 Updated: 2026-12-25
 
-![pi](2026/12-24/2026-12-24_daily-top_pi.png)
+![orca](2026/12-25/2026-12-25_daily-top_orca.png)
 
-### 6. [3FS](https://github.com/deepseek-ai/3FS)
+### 2. [Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
 
 > 🤖 **Why Recommend**  
-> *3FS (Fire-Flyer File System) is a high-performance distributed file system tailored for AI training and inference workloads. With over 12,500 stars on GitHub, it features a disaggregated architecture that maximizes SSD throughput and network bandwidth while ensuring strong consistency through Chain Replication with Apportioned Queries (CRAQ). Key services include high-performance I/O interfaces (FUSE, USRBIO), efficient data preparation, dataloaders, parallel checkpointing, and a KVCache client for inference optimization. It simplifies development with familiar file interfaces and robust documentation.*
+> *Rxinns-video-museum is a curated repository for "lost videos" that have become internet memes but are hard to find. Launched on May 20, 2021, it aims to preserve content that meets specific criteria, avoiding legal or political issues. Users can explore videos via a web interface, with GitHub Actions automating directory updates. Due to size limitations, videos are stored in split archives. Contributions are welcome through issues or pull requests. The project has garnered 4,550 stars, celebrating the quirky era of internet culture.*
 
-- ⭐ 12596 stars
-- 💻 C++
-- 📅 Updated: 2026-12-24
+- ⭐ 4550 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-25
 
-![3FS](2026/12-24/2026-12-24_daily-top_3FS.png)
+![Rxinns-video-museum](2026/12-25/2026-12-25_daily-top_Rxinns-video-museum.png)
+
+### 3. [t3code](https://github.com/pingdotgg/t3code)
+
+> 🤖 **Why Recommend**  
+> *T3 Code is an open-source control plane for coding agents, allowing seamless interaction with tools like Claude Code and Codex from any device. It features a unified interface for managing multiple agents, enabling users to shift tasks between models mid-thread. Accessible via desktop, web, and mobile apps, T3 Code supports remote operation over local networks or Tailscale. Key functionalities include built-in Git support, fast performance, and an MIT-licensed open-source framework, empowering users to customize and fork the project as needed.*
+
+- ⭐ 111243 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-25
+
+![t3code](2026/12-25/2026-12-25_daily-top_t3code.png)
+
+### 4. [demolab](https://github.com/google-gemini/demolab)
+
+> 🤖 **Why Recommend**  
+> *Demolab is a JavaScript library featuring innovative skills from the Gemini team, designed to enhance coding agents' capabilities. Key skills include `deep-research` for multi-agent investigations, `gemini-frontend-design` for crafting tailored web interfaces, `nano-banana-parallax` for creating immersive parallax storytelling sites, and `research-visuals` for generating informative visuals. The repository has garnered over 9,500 stars, offering easy installation through various CLI tools. Ideal for developers seeking to leverage AI-driven design and research efficiencies.*
+
+- ⭐ 9568 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-25
+
+![demolab](2026/12-25/2026-12-25_daily-top_demolab.png)
+
+### 5. [ECC](https://github.com/affaan-m/ECC)
+
+> 🤖 **Why Recommend**  
+> *ECC is an agent harness performance optimization system designed for coding environments like Claude Code and Codex. It features 72 specialized agents, 329 skills, and 99 command shims that facilitate planning, testing, implementation, and review processes. ECC supports memory persistence, continuous learning, and security scanning via AgentShield. The system offers guided setup for various platforms, ensuring efficient project management and coding standards. ECC is open-source and available under the MIT license, with a strong community and support for multiple languages.*
+
+- ⭐ 328288 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-25
+
+![ECC](2026/12-25/2026-12-25_daily-top_ECC.png)
+
+### 6. [impeccable](https://github.com/pbakaus/impeccable)
+
+> 🤖 **Why Recommend**  
+> *Impeccable is a design tool for coding agents, streamlining the development of polished AI-generated interfaces. Key features include commands for design enhancement (`bolder`, `quieter`), UX critique (`critique`), and technical audits (`audit`), ensuring high quality before shipping. It integrates seamlessly with various coding tools, requiring no account setup. Impeccable's live mode allows real-time iteration on existing interfaces. With 24 commands for design management and a robust slop detection mechanism, it enhances usability and accessibility across projects. Full documentation is available at impeccable.style/docs.*
+
+- ⭐ 130679 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-25
+
+![impeccable](2026/12-25/2026-12-25_daily-top_impeccable.png)
 
 ### 7. [open-code-review](https://github.com/alibaba/open-code-review)
 
 > 🤖 **Why Recommend**  
-> *OpenCodeReview is a robust AI-driven code review tool developed by Alibaba, designed for efficiency and security at scale. It features a hybrid architecture combining deterministic pipelines with an LLM agent to provide precise line-level feedback. The tool supports multi-language rulesets for vulnerabilities like NPE, thread-safety, XSS, and SQL injection. Users can perform in-depth reviews of Git diffs or entire files, leveraging models from OpenAI and Anthropic. With over 60,000 stars, it has been battle-tested and is suitable for various operating systems, making it a valuable asset for developers.*
+> *Open Code Review is a powerful AI-driven code review tool developed by Alibaba, designed for speed and security. It boasts a hybrid architecture combining deterministic pipelines with an LLM agent, enabling precise line-level feedback. Key features include a multi-language ruleset for identifying common vulnerabilities (e.g., NPE, XSS), compatibility with OpenAI and Anthropic models, and the ability to review entire files or specific diffs. It has been battle-tested at scale, supporting developers in identifying millions of code defects. Visit open-codereview.ai for more details.*
 
-- ⭐ 60497 stars
+- ⭐ 60936 stars
 - 💻 Go
-- 📅 Updated: 2026-12-24
+- 📅 Updated: 2026-12-25
 
-![open-code-review](2026/12-24/2026-12-24_daily-top_open-code-review.png)
+![open-code-review](2026/12-25/2026-12-25_daily-top_open-code-review.png)
 
-### 8. [archify](https://github.com/tt-a1i/archify)
-
-> 🤖 **Why Recommend**  
-> *Archify is an innovative tool that transforms ideas, documents, or codebases into interactive diagrams and one-page answers. It supports 10 diagram types, including architecture and workflow, and features Architecture Diagnosis for code analysis across multiple languages. Users can create standalone HTML visuals, offline edit, and export to various formats. Additionally, it provides guided story modes for presentations and PR walkthroughs, enhancing collaboration and understanding. With over 113,000 stars, Archify is a powerful, open-source solution for visualizing complex systems.*
-
-- ⭐ 113748 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-24
-
-![archify](2026/12-24/2026-12-24_daily-top_archify.png)
-
-### 9. [marketingskills](https://github.com/coreyhaines31/marketingskills)
+### 8. [sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
 
 > 🤖 **Why Recommend**  
-> *The Marketing Skills project provides a comprehensive suite of AI skills tailored for marketing tasks, including conversion optimization, copywriting, SEO, analytics, and growth engineering. Designed for technical marketers and founders, it supports Claude Code, OpenAI Codex, and more. Key features include a diverse range of skills for A/B testing, email automation, and event planning, along with integration options for various marketing tools. The library is open-source, MIT-licensed, and encourages community contributions. Explore hands-on training and agency services through related links.*
+> *A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.. popular project, actively maintained, recently updated*
 
-- ⭐ 68170 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-24
+- ⭐ 8464 stars
+- 🍴 760 forks
+- 💻 TypeScript
+- 📅 Updated: 2026-12-25
 
-![marketingskills](2026/12-24/2026-12-24_daily-top_marketingskills.png)
+![sandbox-runtime](2026/12-25/2026-12-25_daily-top_sandbox-runtime.png)
 
-### 10. [rustdesk](https://github.com/rustdesk/rustdesk)
+### 9. [pi](https://github.com/earendil-works/pi)
 
 > 🤖 **Why Recommend**  
-> *RustDesk is an open-source remote desktop application built in Rust, offering a self-hosted alternative to TeamViewer. It boasts features such as seamless out-of-the-box functionality, full control over data security, and customizable server options. Users can utilize the built-in rendezvous/relay server or set up their own. Key highlights include support for file transfers, audio, and video services, along with a user-friendly interface. RustDesk encourages community contributions and supports multiple languages, making it accessible to a global audience.*
+> *Pi is an extensible AI agent toolkit that provides a unified LLM API, an interactive CLI, and a terminal UI, enabling users to customize their AI workflows. Key features include customizable extensions, skills, and prompt templates, which can be bundled as Pi packages for sharing. Pi supports automation via print or JSON modes and offers RPC control. It features a durable conversation runtime and integrates with multiple AI providers like OpenAI and Google. Additionally, Pi emphasizes security through containerization and rigorous supply-chain management.*
 
-- ⭐ 137286 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-24
+- ⭐ 129502 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-25
 
-![rustdesk](2026/12-24/2026-12-24_daily-top_rustdesk.png)
+![pi](2026/12-25/2026-12-25_daily-top_pi.png)
+
+### 10. [aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
+
+> 🤖 **Why Recommend**  
+> *AI-DLC (AI-Driven Life Cycle) transforms AI coding assistants into structured, verifiable workflows across multiple platforms, including Claude Code and GitHub Copilot. Key features include a comprehensive audit trail of 145 events, human approval gates, and 11 workflow profiles for diverse tasks. It offers seamless integration for various harnesses, ensuring consistent project management. The project supports adaptive steering rules and enables efficient collaboration, backed by extensive documentation for installation and usage. With over 7,300 stars, it represents a significant advancement in AI-driven software delivery.*
+
+- ⭐ 7335 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-25
+
+![aidlc-workflows](2026/12-25/2026-12-25_daily-top_aidlc-workflows.png)
 
 ---
 
@@ -140,4 +141,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-24 05:44:17 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-25 05:33:05 UTC
