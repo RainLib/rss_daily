@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-25
+# 📊 🌟 GitHub Trending Daily - 2026-12-26
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **1002083** ⭐ | **112458** 🍴
+**10** Projects | **930550** ⭐ | **109918** 🍴
 
-**Top Languages:** `TypeScript` (5) · `JavaScript` (3) · `Rust` (1)
+**Top Languages:** `TypeScript` (5) · `JavaScript` (4) · `Go` (1)
 
-**Updated:** 2026-12-25 05:33 UTC
+**Updated:** 2026-12-26 05:29 UTC
 
 **Categories:**
 
@@ -21,113 +21,113 @@
 ### 1. [orca](https://github.com/stablyai/orca)
 
 > 🤖 **Why Recommend**  
-> *Orca is an open-source platform enabling users to run a fleet of bots with their own subscriptions, such as Claude Code and Codex, across desktop, mobile, and remote environments. Key features include Slack integration for bug fixes, chat and terminal functionality, agent orchestration, mobile app notifications, GitHub and Jira support, and CLI capabilities. Users can review AI outputs, manage parallel workspaces, and leverage community plugins for customization. With a focus on flexibility and collaboration, Orca streamlines bot management and task automation for developers.*
+> *Orca is an innovative platform enabling users to manage a fleet of bots via personal subscriptions (e.g., Claude Code, Codex) across desktop, mobile, and remote environments. With over 213K stars on GitHub, its core features include seamless integration with Slack, GitHub, and Linear for bug fixes, a dual Chat UI and CLI for agent interactions, and orchestration of tasks among multiple agents. The platform supports mobile notifications, Git integration, and parallel worktrees for enhanced productivity, making it a versatile tool for developers seeking efficient automation solutions.*
 
-- ⭐ 211518 stars
+- ⭐ 213783 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![orca](2026/12-25/2026-12-25_daily-top_orca.png)
+![orca](2026/12-26/2026-12-26_daily-top_orca.png)
 
 ### 2. [Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
 
 > 🤖 **Why Recommend**  
-> *Rxinns-video-museum is a curated repository for "lost videos" that have become internet memes but are hard to find. Launched on May 20, 2021, it aims to preserve content that meets specific criteria, avoiding legal or political issues. Users can explore videos via a web interface, with GitHub Actions automating directory updates. Due to size limitations, videos are stored in split archives. Contributions are welcome through issues or pull requests. The project has garnered 4,550 stars, celebrating the quirky era of internet culture.*
+> *Rxinns-video-museum is a curated repository of rare and nostalgic videos that have become internet legends but are hard to find. Created on May 20, 2021, it serves as a digital museum for content that meets specific criteria, excluding politically sensitive material. Users can access videos via a directory on the project's website, which dynamically updates through GitHub Actions. The project encourages community contributions and offers guidance for troubleshooting access issues. With 5,689 stars, it embodies a unique slice of internet culture.*
 
-- ⭐ 4550 stars
+- ⭐ 5689 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![Rxinns-video-museum](2026/12-25/2026-12-25_daily-top_Rxinns-video-museum.png)
+![Rxinns-video-museum](2026/12-26/2026-12-26_daily-top_Rxinns-video-museum.png)
 
 ### 3. [t3code](https://github.com/pingdotgg/t3code)
 
 > 🤖 **Why Recommend**  
-> *T3 Code is an open-source control plane for coding agents, allowing seamless interaction with tools like Claude Code and Codex from any device. It features a unified interface for managing multiple agents, enabling users to shift tasks between models mid-thread. Accessible via desktop, web, and mobile apps, T3 Code supports remote operation over local networks or Tailscale. Key functionalities include built-in Git support, fast performance, and an MIT-licensed open-source framework, empowering users to customize and fork the project as needed.*
+> *T3 Code is an open-source control plane for coding agents, allowing seamless management of tools like Claude Code and Codex from any device. With 112,474 stars on GitHub, it offers a unified interface for multiple agents, enabling users to switch models mid-task. Key features include remote access, built-in Git support, and compatibility with desktop, web, and mobile platforms (iOS/Android). T3 Code prioritizes performance and user control, ensuring no resold tokens while providing a robust development experience. The project is MIT licensed, encouraging customization and contributions.*
 
-- ⭐ 111243 stars
+- ⭐ 112474 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![t3code](2026/12-25/2026-12-25_daily-top_t3code.png)
+![t3code](2026/12-26/2026-12-26_daily-top_t3code.png)
 
-### 4. [demolab](https://github.com/google-gemini/demolab)
+### 4. [ECC](https://github.com/affaan-m/ECC)
 
 > 🤖 **Why Recommend**  
-> *Demolab is a JavaScript library featuring innovative skills from the Gemini team, designed to enhance coding agents' capabilities. Key skills include `deep-research` for multi-agent investigations, `gemini-frontend-design` for crafting tailored web interfaces, `nano-banana-parallax` for creating immersive parallax storytelling sites, and `research-visuals` for generating informative visuals. The repository has garnered over 9,500 stars, offering easy installation through various CLI tools. Ideal for developers seeking to leverage AI-driven design and research efficiencies.*
+> *ECC is a performance optimization system for coding agents, integrating skills, instincts, memory, and security. Key features include 72 specialized agents, 329 skills for various workflows (like TDD and security review), and 99 command shims for convenient access. It offers innovative memory management and continuous learning capabilities, enabling agents to enhance their performance over time. ECC supports multiple platforms, including Claude Code, Codex, and Kimi Code, and provides tools like AgentShield for security scanning. The project is open-source and actively maintained, with a strong community backing.*
 
-- ⭐ 9568 stars
+- ⭐ 329083 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![demolab](2026/12-25/2026-12-25_daily-top_demolab.png)
+![ECC](2026/12-26/2026-12-26_daily-top_ECC.png)
 
-### 5. [ECC](https://github.com/affaan-m/ECC)
+### 5. [demolab](https://github.com/google-gemini/demolab)
 
 > 🤖 **Why Recommend**  
-> *ECC is an agent harness performance optimization system designed for coding environments like Claude Code and Codex. It features 72 specialized agents, 329 skills, and 99 command shims that facilitate planning, testing, implementation, and review processes. ECC supports memory persistence, continuous learning, and security scanning via AgentShield. The system offers guided setup for various platforms, ensuring efficient project management and coding standards. ECC is open-source and available under the MIT license, with a strong community and support for multiple languages.*
+> *Gemini DemoLab is a robust library of creative and experimental agent skills designed by the Gemini team, facilitating the development of standout apps and interactive demos. Key features include `deep-research`, which orchestrates multi-agent inquiries for complex topics, and `gemini-frontend-design`, optimizing frontend designs with a 67% user preference over traditional methods. Other notable skills include `nano-banana-parallax` for immersive storytelling websites and `research-visuals`, enhancing research outputs with dynamic visual representations. Install via various skill CLIs for easy integration into your projects.*
 
-- ⭐ 328288 stars
+- ⭐ 10308 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![ECC](2026/12-25/2026-12-25_daily-top_ECC.png)
+![demolab](2026/12-26/2026-12-26_daily-top_demolab.png)
 
-### 6. [impeccable](https://github.com/pbakaus/impeccable)
-
-> 🤖 **Why Recommend**  
-> *Impeccable is a design tool for coding agents, streamlining the development of polished AI-generated interfaces. Key features include commands for design enhancement (`bolder`, `quieter`), UX critique (`critique`), and technical audits (`audit`), ensuring high quality before shipping. It integrates seamlessly with various coding tools, requiring no account setup. Impeccable's live mode allows real-time iteration on existing interfaces. With 24 commands for design management and a robust slop detection mechanism, it enhances usability and accessibility across projects. Full documentation is available at impeccable.style/docs.*
-
-- ⭐ 130679 stars
-- 💻 Rust
-- 📅 Updated: 2026-12-25
-
-![impeccable](2026/12-25/2026-12-25_daily-top_impeccable.png)
-
-### 7. [open-code-review](https://github.com/alibaba/open-code-review)
+### 6. [open-code-review](https://github.com/alibaba/open-code-review)
 
 > 🤖 **Why Recommend**  
-> *Open Code Review is a powerful AI-driven code review tool developed by Alibaba, designed for speed and security. It boasts a hybrid architecture combining deterministic pipelines with an LLM agent, enabling precise line-level feedback. Key features include a multi-language ruleset for identifying common vulnerabilities (e.g., NPE, XSS), compatibility with OpenAI and Anthropic models, and the ability to review entire files or specific diffs. It has been battle-tested at scale, supporting developers in identifying millions of code defects. Visit open-codereview.ai for more details.*
+> *Open Code Review is a powerful AI-driven code review tool developed by Alibaba, featuring a hybrid architecture that combines deterministic pipelines with an LLM agent. This tool offers precise line-level comments, supports a multi-language ruleset to identify issues like NPE and XSS, and is compatible with OpenAI and Anthropic models. It efficiently reads Git diffs and conducts in-depth reviews, ensuring no critical changes are overlooked. With over 61,000 stars, it has proven effective at scale, making it an essential asset for developers aiming to enhance code quality and security.*
 
-- ⭐ 60936 stars
+- ⭐ 61345 stars
 - 💻 Go
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![open-code-review](2026/12-25/2026-12-25_daily-top_open-code-review.png)
+![open-code-review](2026/12-26/2026-12-26_daily-top_open-code-review.png)
 
-### 8. [sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+### 7. [pi](https://github.com/earendil-works/pi)
+
+> 🤖 **Why Recommend**  
+> *Pi is a versatile AI agent toolkit that offers a unified LLM API, an agent loop, and a command-line interface (CLI) for coding agents. With 129,732 stars on GitHub, Pi allows extensive customization through extensions, skills, and prompt templates, enabling users to adapt it to their workflows seamlessly. Core features include interactive usage, automation in print/JSON mode, and RPC control. It supports building applications via the TypeScript SDK and integrates with various AI providers. Pi prioritizes user permissions and offers containerization options for enhanced security.*
+
+- ⭐ 129732 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-26
+
+![pi](2026/12-26/2026-12-26_daily-top_pi.png)
+
+### 8. [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+
+> 🤖 **Why Recommend**  
+> *Lemo-Opuscar is a powerful JavaScript toolbox offering 99 film styles for creating unique, code-generated videos without video models. Users can select styles, customize them, and generate films using a single sentence prompt. Each style includes a demo film, style prompts, and the ability to adapt existing styles or create new ones. Features include a robust gallery, installation via terminal, and support for various coding agents. With a focus on visual storytelling, Lemo-Opuscar empowers creators to produce professional-quality films through code.*
+
+- ⭐ 33363 stars
+- 💻 JavaScript
+- 📅 Updated: 2026-12-26
+
+![lemo-opuscar](2026/12-26/2026-12-26_daily-top_lemo-opuscar.png)
+
+### 9. [sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
 
 > 🤖 **Why Recommend**  
 > *A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.. popular project, actively maintained, recently updated*
 
-- ⭐ 8464 stars
-- 🍴 760 forks
+- ⭐ 8597 stars
+- 🍴 767 forks
 - 💻 TypeScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![sandbox-runtime](2026/12-25/2026-12-25_daily-top_sandbox-runtime.png)
+![sandbox-runtime](2026/12-26/2026-12-26_daily-top_sandbox-runtime.png)
 
-### 9. [pi](https://github.com/earendil-works/pi)
+### 10. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **Why Recommend**  
-> *Pi is an extensible AI agent toolkit that provides a unified LLM API, an interactive CLI, and a terminal UI, enabling users to customize their AI workflows. Key features include customizable extensions, skills, and prompt templates, which can be bundled as Pi packages for sharing. Pi supports automation via print or JSON modes and offers RPC control. It features a durable conversation runtime and integrates with multiple AI providers like OpenAI and Google. Additionally, Pi emphasizes security through containerization and rigorous supply-chain management.*
+> *OpenUI is a full-stack, framework-agnostic Generative UI framework that leverages OpenUI Lang, a compact language designed for structured and streaming UI generation. It supports major frameworks like React, Vue, and Angular, and enables the creation of native interactive messages for platforms such as Slack and Microsoft Teams. Key features include built-in component libraries, prompt generation from component definitions, and a streaming renderer for progressive UI updates. With 26,176 stars on GitHub, OpenUI aims to optimize token efficiency by using 67% fewer tokens than JSON, making it an innovative choice for developers building interactive applications.*
 
-- ⭐ 129502 stars
+- ⭐ 26176 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-25
+- 📅 Updated: 2026-12-26
 
-![pi](2026/12-25/2026-12-25_daily-top_pi.png)
-
-### 10. [aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
-
-> 🤖 **Why Recommend**  
-> *AI-DLC (AI-Driven Life Cycle) transforms AI coding assistants into structured, verifiable workflows across multiple platforms, including Claude Code and GitHub Copilot. Key features include a comprehensive audit trail of 145 events, human approval gates, and 11 workflow profiles for diverse tasks. It offers seamless integration for various harnesses, ensuring consistent project management. The project supports adaptive steering rules and enables efficient collaboration, backed by extensive documentation for installation and usage. With over 7,300 stars, it represents a significant advancement in AI-driven software delivery.*
-
-- ⭐ 7335 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-25
-
-![aidlc-workflows](2026/12-25/2026-12-25_daily-top_aidlc-workflows.png)
+![openui](2026/12-26/2026-12-26_daily-top_openui.png)
 
 ---
 
@@ -141,4 +141,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-25 05:33:05 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-26 05:29:46 UTC
