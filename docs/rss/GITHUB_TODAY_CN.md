@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-27
+# 📊 🌟 GitHub Trending Daily - 2026-12-28
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **826146** ⭐ | **108325** 🍴
+**10** 个项目 | **1105778** ⭐ | **196810** 🍴
 
-**热门语言:** `TypeScript` (3) · `Go` (3) · `JavaScript` (3)
+**热门语言:** `TypeScript` (4) · `JavaScript` (3) · `Rust` (1)
 
-**更新时间:** 2026-12-27 05:17 UTC
+**更新时间:** 2026-12-28 05:48 UTC
 
 **分类分布:**
 
@@ -18,115 +18,115 @@
 
 ## 🌟 每日 Top 10 精选
 
-### 1. [orca](https://github.com/stablyai/orca)
+### 1. [everything](https://github.com/HeyPuter/everything)
 
 > 🤖 **推荐理由**  
-> *Orca is an open-source platform that enables users to run a fleet of bots using their own subscriptions, like Claude Code and Codex, across desktop, mobile, and remote environments. Key features include bot orchestration for task management, seamless chat and terminal integration, mobile app support for on-the-go management, and robust Git integration for code reviews and pull requests. Users can create isolated work environments, utilize plugins, and automate workflows, making Orca a versatile tool for developers and teams seeking enhanced productivity and collaboration.*
+> *The Everything Project aims to rebuild and open-source the world's software from scratch, offering free alternatives to popular proprietary applications. With over 15,000 stars on GitHub, it features a mono-repository of applications across various categories, including Office (e.g., Spreadsheet, Documents), Collaboration (e.g., Meetings, Teamchat), Creative Tools (e.g., Photo Studio, Video Studio), and more. The project includes dedicated tools for Engineering, Productivity, Finance, and Games, promoting a comprehensive ecosystem for users seeking open-source solutions.*
 
-- ⭐ 215576 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-27
-
-![orca](2026/12-27/2026-12-27_daily-top_orca.png)
-
-### 2. [t3code](https://github.com/pingdotgg/t3code)
-
-> 🤖 **推荐理由**  
-> *T3 Code is an open-source control plane for coding agents, enabling seamless management of platforms like Claude Code and Codex from any device. With a unified interface, users can initiate coding tasks on desktop and approve them via mobile. Key features include support for multiple agents, remote operation over various networks, integrated Git functionalities for version control, and high performance. Available on desktop, iOS, and Android, T3 Code prioritizes user control without reselling tokens. The project is licensed under MIT, encouraging community contributions and customizations.*
-
-- ⭐ 113491 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-27
-
-![t3code](2026/12-27/2026-12-27_daily-top_t3code.png)
-
-### 3. [ARTEX](https://github.com/BaaRai/ARTEX)
-
-> 🤖 **推荐理由**  
-> *ARTEX is a self-hosted AI-driven penetration testing system that autonomously conducts security assessments while maintaining a detailed audit trail. Key features include a dual-graph architecture linking exploration and asset graphs, evidence-backed findings tied to captured traffic, and a planner-worker model for efficient goal execution. It supports multi-agent operations with human-in-the-loop controls, customizable scope gates, and integrates various LLMs for enhanced analysis. ARTEX is designed for secure, controlled testing of authorized systems, ensuring compliance with legal and ethical guidelines.*
-
-- ⭐ 54091 stars
-- 💻 Go
-- 📅 Updated: 2026-12-27
-
-![ARTEX](2026/12-27/2026-12-27_daily-top_ARTEX.png)
-
-### 4. [openui](https://github.com/thesysdev/openui)
-
-> 🤖 **推荐理由**  
-> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for efficient model-generated user interfaces. Key features include OpenUI Lang, a compact streaming language that reduces token usage by up to 67% compared to JSON, and built-in component libraries for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose. It supports native interactive messages for popular chat platforms like Slack and Microsoft Teams. With tools for prompt generation, streaming rendering, and a rich set of packages, OpenUI enables rapid development of dynamic applications and chatbots.*
-
-- ⭐ 26941 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-27
-
-![openui](2026/12-27/2026-12-27_daily-top_openui.png)
-
-### 5. [Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
-
-> 🤖 **推荐理由**  
-> *Rxinns-video-museum is a unique GitHub repository dedicated to preserving obscure and "lost" videos that have gained internet fame but are hard to find. The collection adheres to specific criteria, including cultural significance and legal compliance. Users can easily access the videos through a web interface, with GitHub Actions ensuring the directory is updated in real-time. Note that large files are managed via split archives due to GitHub's restrictions. Contributions are welcome, and support is available through various channels.*
-
-- ⭐ 6417 stars
+- ⭐ 15079 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-27
+- 📅 Updated: 2026-12-28
 
-![Rxinns-video-museum](2026/12-27/2026-12-27_daily-top_Rxinns-video-museum.png)
+![everything](2026/12-28/2026-12-28_daily-top_everything.png)
 
-### 6. [ECC](https://github.com/affaan-m/ECC)
+### 2. [agent-wechat](https://github.com/thisnick/agent-wechat)
 
 > 🤖 **推荐理由**  
-> *ECC is an advanced performance optimization system designed for coding agents like Claude Code, Codex, and Cursor. It offers 72 specialized agents, 329 reusable skills, and 99 command shims to streamline workflows across various programming tasks. Key features include TDD guidance, security reviews, and automated memory management. The platform supports continuous learning and integrates seamlessly with GitHub for private repository management through its Pro version. ECC prioritizes security with built-in scanning via AgentShield, ensuring a secure coding environment.*
+> *Agent WeChat is an open-source alternative to the official WeChat client, built in Rust. It provides a comprehensive WeChat experience on desktop, CLI, and through HTTP APIs, allowing users to manage DMs, groups, media, and calls without the official app. Key features include direct communication with WeChat servers, full API and CLI access, automation capabilities via OpenClaw AI integration, and compatibility with official Linux profiles. The project also supports rich content interactions and flexible deployment options, making it a powerful tool for developers and users alike.*
 
-- ⭐ 329861 stars
+- ⭐ 2583 stars
+- 💻 Rust
+- 📅 Updated: 2026-12-28
+
+![agent-wechat](2026/12-28/2026-12-28_daily-top_agent-wechat.png)
+
+### 3. [rea](https://github.com/morluto/rea)
+
+> 🤖 **推荐理由**  
+> *REA (Reverse Engineer Anything) is a powerful TypeScript tool designed for deep software analysis, allowing users to investigate app behaviors and native binaries. With REA, you can query your coding agent about applications, games, or websites, obtaining insights into how features work at the binary level, supported by evidence like functions and module relationships. Key features include local software inspection, CLI analysis, and compatibility with various analysis tools (e.g., Hopper, Ghidra). Engage with the community on Discord and explore case studies that demonstrate REA's capabilities.*
+
+- ⭐ 513009 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-28
+
+![rea](2026/12-28/2026-12-28_daily-top_rea.png)
+
+### 4. [ECC](https://github.com/affaan-m/ECC)
+
+> 🤖 **推荐理由**  
+> *ECC is an advanced performance optimization system for coding agents, boasting 330,561 stars on GitHub. It features 72 specialized agents, 329 reusable skills, and 99 command shims, enabling efficient code planning, testing, implementation, and review. ECC integrates seamlessly with Claude Code, Codex, and other platforms, offering memory persistence, continuous learning, and security auditing via AgentShield. Key services include a guided installation process, project-local configuration, and support for various programming environments, all aimed at enhancing developer productivity and code quality.*
+
+- ⭐ 330561 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-27
+- 📅 Updated: 2026-12-28
 
-![ECC](2026/12-27/2026-12-27_daily-top_ECC.png)
+![ECC](2026/12-28/2026-12-28_daily-top_ECC.png)
 
-### 7. [demolab](https://github.com/google-gemini/demolab)
+### 5. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **推荐理由**  
-> *Gemini DemoLab is a JavaScript library featuring innovative skills designed by the Gemini team for building standout apps and interactive demos. Core skills include `deep-research` for multi-agent investigations, `gemini-frontend-design` for polished web interfaces, `nano-banana-parallax` for 2.5D storytelling websites, and `research-visuals` for creating engaging visual content. With over 10,877 stars, this repository enhances agent capabilities while ensuring high-quality output through extensive testing and user evaluations, making it an essential tool for developers and designers.*
+> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for efficient structured UI generation using OpenUI Lang, which reduces token usage by up to 67% compared to JSON. Core features include a streaming renderer, built-in component libraries for various frameworks (React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose), and support for interactive chat messages across platforms like Slack and Microsoft Teams. It offers tools for prompt generation, rapid app scaffolding, and extensive documentation, fostering a collaborative community for developers.*
 
-- ⭐ 10877 stars
+- ⭐ 27481 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-28
+
+![openui](2026/12-28/2026-12-28_daily-top_openui.png)
+
+### 6. [or-tools](https://github.com/google/or-tools)
+
+> 🤖 **推荐理由**  
+> *OR-Tools is Google's open-source suite for combinatorial optimization, designed for efficiency and portability. With over 16,000 stars on GitHub, it features advanced solvers for constraint programming (CP* and CP-SAT), linear programming (Glop and PDLP), and various algorithms for problems like bin packing, the Traveling Salesman Problem, and graph analysis. It supports multiple programming languages, including C++, Python, C#, and Java. Comprehensive documentation and a range of examples facilitate quick onboarding and effective utilization.*
+
+- ⭐ 16111 stars
+- 💻 C++
+- 📅 Updated: 2026-12-28
+
+![or-tools](2026/12-28/2026-12-28_daily-top_or-tools.png)
+
+### 7. [hyperframes](https://github.com/heygen-com/hyperframes)
+
+> 🤖 **推荐理由**  
+> *HyperFrames is an open-source AI video editor developed by HeyGen, enabling users to create, edit, and remake videos using HTML and TypeScript. With over 115,000 stars on GitHub, it offers a browser-based studio and desktop app for seamless video editing. Core features include script-based editing, automated captioning, and integration with AI coding agents like Claude Code and Codex. HyperFrames supports deterministic MP4 rendering from HTML compositions, making it ideal for motion graphics, tutorials, and social media content. The project is community-driven and licensed under Apache 2.0.*
+
+- ⭐ 115141 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-28
+
+![hyperframes](2026/12-28/2026-12-28_daily-top_hyperframes.png)
+
+### 8. [open-code-review](https://github.com/alibaba/open-code-review)
+
+> 🤖 **推荐理由**  
+> *Open Code Review is a robust AI-driven code review tool designed for efficiency and accuracy, originally developed for Alibaba's internal use. It features a hybrid architecture combining deterministic pipelines with an LLM Agent, providing precise line-level comments across multiple programming languages. Key highlights include a built-in multi-language ruleset for common vulnerabilities, extensive support for various AI agents, and the ability to analyze both diffs and entire files. This tool is open-source, battle-tested, and suitable for large-scale development, enhancing code quality while reducing review time.*
+
+- ⭐ 62167 stars
+- 💻 Go
+- 📅 Updated: 2026-12-28
+
+![open-code-review](2026/12-28/2026-12-28_daily-top_open-code-review.png)
+
+### 9. [demolab](https://github.com/google-gemini/demolab)
+
+> 🤖 **推荐理由**  
+> *Gemini DemoLab is a JavaScript library featuring creative and experimental agent skills developed by the Gemini team to enhance app and web interface design. Key skills include `deep-research`, which facilitates multi-agent research and synthesis of complex topics; `gemini-frontend-design`, optimizing frontend aesthetics; `nano-banana-parallax`, for scroll-driven storytelling websites; and `research-visuals`, generating visual aids for research outputs. The repository offers easy installation across various platforms, making it a valuable tool for developers seeking advanced AI capabilities.*
+
+- ⭐ 11442 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-27
+- 📅 Updated: 2026-12-28
 
-![demolab](2026/12-27/2026-12-27_daily-top_demolab.png)
+![demolab](2026/12-28/2026-12-28_daily-top_demolab.png)
 
-### 8. [arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
-
-> 🤖 **推荐理由**  
-> *Arman VPN is an unofficial, open-source VPN client for Android, Windows, macOS, and Linux, designed to work with Mozilla accounts. It offers 50 GB of free data monthly, leveraging Mozilla's servers for fast, secure connections via HTTP/1.1, HTTP/2, and HTTP/3. Key features include cross-platform support, a user-friendly interface, smart routing (split tunneling), encrypted DNS, and advanced connection options. The project emphasizes security and community involvement, with automatic updates and support for multiple languages. A web panel and Docker integration further enhance its usability.*
-
-- ⭐ 2828 stars
-- 💻 Go
-- 📅 Updated: 2026-12-27
-
-![arman-vpn-client](2026/12-27/2026-12-27_daily-top_arman-vpn-client.png)
-
-### 9. [open-code-review](https://github.com/alibaba/open-code-review)
+### 10. [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
 
 > 🤖 **推荐理由**  
-> *Open Code Review is a hybrid AI-powered code review tool developed by Alibaba, designed for efficiency and security at scale. It combines deterministic pipelines with a large language model (LLM) agent to provide precise line-level comments and built-in multi-language rulesets for issues like null pointer exceptions and SQL injection. With support for various agents and platforms, it offers features such as detailed review comments, full file scans, and effective benchmarking. Open Code Review is open-source and has been validated through extensive use, making it a reliable choice for developers.*
+> *The **ai-pose-gallery-zh** project is an open-source AI Character Reference Workbench and ComfyUI plugin, featuring a comprehensive gallery with 1,000 original character sheets and extensive databases for poses, costumes, and portraits. It includes 7,162 reference data entries, supports tri-lingual interfaces (Chinese, English, Thai), and offers features like a dual-mode AI character synthesis studio, a zero-install Remote MCP service for easy access, and integration with multiple AI image generation protocols. The project emphasizes legal and ethical use for artistic creation and learning.*
 
-- ⭐ 61970 stars
-- 💻 Go
-- 📅 Updated: 2026-12-27
+- ⭐ 12204 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-28
 
-![open-code-review](2026/12-27/2026-12-27_daily-top_open-code-review.png)
-
-### 10. [echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
-
-> 🤖 **推荐理由**  
-> *The echo-dot-assist project transforms Amazon Echo devices into local Home Assistant voice satellites, retaining microphone processing and wake word functionality while replacing Alexa with a lightweight C daemon named `hassmic`. Key features include multiroom music support via Music Assistant, Bluetooth speaker capabilities, and full integration with Home Assistant for local control without cloud dependency. The project supports various Echo models and allows for customized wake words, sound detection, and automation interactions, all managed through a user-friendly settings interface.*
-
-- ⭐ 4094 stars
-- 💻 C
-- 📅 Updated: 2026-12-27
-
-![echo-dot-assist](2026/12-27/2026-12-27_daily-top_echo-dot-assist.png)
+![ai-pose-gallery-zh](2026/12-28/2026-12-28_daily-top_ai-pose-gallery-zh.png)
 
 ---
 
@@ -140,4 +140,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-27 05:17:07 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-28 05:48:37 UTC
