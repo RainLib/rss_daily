@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-28
+# 📊 🌟 GitHub Trending Daily - 2026-12-29
 
 > > 📅 Daily Picks of GitHub Trending Repositories | Powered by Smart Algorithms
 
 ## 📋 Overview
 
-**10** Projects | **1105778** ⭐ | **196810** 🍴
+**10** Projects | **335645** ⭐ | **54909** 🍴
 
-**Top Languages:** `TypeScript` (4) · `JavaScript` (3) · `Rust` (1)
+**Top Languages:** `TypeScript` (5) · `JavaScript` (2) · `Rust` (1)
 
-**Updated:** 2026-12-28 05:48 UTC
+**Updated:** 2026-12-29 06:47 UTC
 
 **Categories:**
 
@@ -21,112 +21,112 @@
 ### 1. [everything](https://github.com/HeyPuter/everything)
 
 > 🤖 **Why Recommend**  
-> *The Everything Project aims to rebuild and open-source the world's software from scratch, offering free alternatives to popular proprietary applications. With over 15,000 stars on GitHub, it features a mono-repository of applications across various categories, including Office (e.g., Spreadsheet, Documents), Collaboration (e.g., Meetings, Teamchat), Creative Tools (e.g., Photo Studio, Video Studio), and more. The project includes dedicated tools for Engineering, Productivity, Finance, and Games, promoting a comprehensive ecosystem for users seeking open-source solutions.*
+> *The Everything Project aims to rebuild and open-source the world's software from scratch, offering free alternatives to popular proprietary applications. With over 16,000 stars on GitHub, it features a mono-repository that includes tools across various domains: Office (e.g., Spreadsheet, Documents), Collaboration (e.g., Meetings, Teamchat), Creative Tools (e.g., Photo Studio, Video Studio), Engineering (e.g., CAD, Parametric), and more. Each application serves as an alternative to well-known software, fostering accessibility and innovation in the software landscape.*
 
-- ⭐ 15079 stars
+- ⭐ 16202 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![everything](2026/12-28/2026-12-28_daily-top_everything.png)
+![everything](2026/12-29/2026-12-29_daily-top_everything.png)
 
-### 2. [agent-wechat](https://github.com/thisnick/agent-wechat)
+### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
 
 > 🤖 **Why Recommend**  
-> *Agent WeChat is an open-source alternative to the official WeChat client, built in Rust. It provides a comprehensive WeChat experience on desktop, CLI, and through HTTP APIs, allowing users to manage DMs, groups, media, and calls without the official app. Key features include direct communication with WeChat servers, full API and CLI access, automation capabilities via OpenClaw AI integration, and compatibility with official Linux profiles. The project also supports rich content interactions and flexible deployment options, making it a powerful tool for developers and users alike.*
+> *ARTEX is a self-hosted, AI-driven penetration testing system designed for autonomy and evidence-backed findings. Key features include dual-graph architecture for tracking exploration progress and asset knowledge, a recording MITM proxy for capturing traffic, and multi-agent capabilities for task execution. It supports human-in-the-loop approvals, budget controls, and scope restrictions to ensure security. ARTEX is model-agnostic, allowing integration with various LLMs, and is licensed under AGPL-3.0, promoting community collaboration and transparency.*
 
-- ⭐ 2583 stars
+- ⭐ 56855 stars
+- 💻 Go
+- 📅 Updated: 2026-12-29
+
+![ARTEX](2026/12-29/2026-12-29_daily-top_ARTEX.png)
+
+### 3. [lusor](https://github.com/lusor-ai/lusor)
+
+> 🤖 **Why Recommend**  
+> *Lusor is an open-source project that enables cloud-based automation on real iPhones and Android devices, allowing users to deploy agents at scale. Key features include deterministic scripting with `phone.*` functions, the ability to interact with apps using AI agents (like Claude and ChatGPT), and seamless integration with the Lusor MCP server. Users can run automation locally or on hosted cloud phones, access a variety of Kits for specific tasks, and utilize advanced capabilities like SMS handling and real-time video streaming. With over 2,800 stars, it streamlines mobile app testing and automation.*
+
+- ⭐ 2824 stars
+- 💻 TypeScript
+- 📅 Updated: 2026-12-29
+
+![lusor](2026/12-29/2026-12-29_daily-top_lusor.png)
+
+### 4. [agent-wechat](https://github.com/thisnick/agent-wechat)
+
+> 🤖 **Why Recommend**  
+> *Agent WeChat is an open-source alternative to the official WeChat client, developed in Rust, enabling desktop, CLI, and API access without running the official app. Key features include full support for messaging, media sharing, voice/video calls, and automation through a unified backend for CLI and HTTP API. It seamlessly integrates AI agents via the OpenClaw plugin. The project supports official Linux profiles, offers extensive customization through Rust and WebAssembly, and allows for offline access. With over 4,200 stars, it emphasizes privacy and automation for WeChat users.*
+
+- ⭐ 4254 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![agent-wechat](2026/12-28/2026-12-28_daily-top_agent-wechat.png)
+![agent-wechat](2026/12-29/2026-12-29_daily-top_agent-wechat.png)
 
-### 3. [rea](https://github.com/morluto/rea)
+### 5. [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
 
 > 🤖 **Why Recommend**  
-> *REA (Reverse Engineer Anything) is a powerful TypeScript tool designed for deep software analysis, allowing users to investigate app behaviors and native binaries. With REA, you can query your coding agent about applications, games, or websites, obtaining insights into how features work at the binary level, supported by evidence like functions and module relationships. Key features include local software inspection, CLI analysis, and compatibility with various analysis tools (e.g., Hopper, Ghidra). Engage with the community on Discord and explore case studies that demonstrate REA's capabilities.*
+> *The **ai-pose-gallery-zh** project is an open-source AI character reference workbench and ComfyUI plugin featuring a comprehensive 4-in-1 gallery with over 7,160 reference images, including 1,000 original character sheets, 1,439 pose references, 3,224 costume designs, and 1,499 portraits. Key functionalities include a dual-mode AI character synthesis studio, a remote MCP service for easy access without installation, multi-language support (Chinese, English, Thai), and a native ComfyUI plugin for seamless integration. Ideal for artists and creators, it emphasizes legal and ethical usage for educational purposes.*
 
-- ⭐ 513009 stars
+- ⭐ 12832 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![rea](2026/12-28/2026-12-28_daily-top_rea.png)
+![ai-pose-gallery-zh](2026/12-29/2026-12-29_daily-top_ai-pose-gallery-zh.png)
 
-### 4. [ECC](https://github.com/affaan-m/ECC)
-
-> 🤖 **Why Recommend**  
-> *ECC is an advanced performance optimization system for coding agents, boasting 330,561 stars on GitHub. It features 72 specialized agents, 329 reusable skills, and 99 command shims, enabling efficient code planning, testing, implementation, and review. ECC integrates seamlessly with Claude Code, Codex, and other platforms, offering memory persistence, continuous learning, and security auditing via AgentShield. Key services include a guided installation process, project-local configuration, and support for various programming environments, all aimed at enhancing developer productivity and code quality.*
-
-- ⭐ 330561 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-28
-
-![ECC](2026/12-28/2026-12-28_daily-top_ECC.png)
-
-### 5. [openui](https://github.com/thesysdev/openui)
+### 6. [openui](https://github.com/thesysdev/openui)
 
 > 🤖 **Why Recommend**  
-> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for efficient structured UI generation using OpenUI Lang, which reduces token usage by up to 67% compared to JSON. Core features include a streaming renderer, built-in component libraries for various frameworks (React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose), and support for interactive chat messages across platforms like Slack and Microsoft Teams. It offers tools for prompt generation, rapid app scaffolding, and extensive documentation, fostering a collaborative community for developers.*
+> *OpenUI is a full-stack, framework-agnostic Generative UI framework designed for efficient model-generated interfaces. Key features include OpenUI Lang, a compact streaming language for UI generation, built-in component libraries, and support for various frameworks like React, Vue, Svelte, and Angular. It enables real-time UI updates and native chat messages for platforms like Slack and Microsoft Teams. With up to 67% fewer tokens than JSON and a robust CLI for app scaffolding, OpenUI simplifies creating interactive applications while maintaining structured output.*
 
-- ⭐ 27481 stars
+- ⭐ 28217 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![openui](2026/12-28/2026-12-28_daily-top_openui.png)
-
-### 6. [or-tools](https://github.com/google/or-tools)
-
-> 🤖 **Why Recommend**  
-> *OR-Tools is Google's open-source suite for combinatorial optimization, designed for efficiency and portability. With over 16,000 stars on GitHub, it features advanced solvers for constraint programming (CP* and CP-SAT), linear programming (Glop and PDLP), and various algorithms for problems like bin packing, the Traveling Salesman Problem, and graph analysis. It supports multiple programming languages, including C++, Python, C#, and Java. Comprehensive documentation and a range of examples facilitate quick onboarding and effective utilization.*
-
-- ⭐ 16111 stars
-- 💻 C++
-- 📅 Updated: 2026-12-28
-
-![or-tools](2026/12-28/2026-12-28_daily-top_or-tools.png)
+![openui](2026/12-29/2026-12-29_daily-top_openui.png)
 
 ### 7. [hyperframes](https://github.com/heygen-com/hyperframes)
 
 > 🤖 **Why Recommend**  
-> *HyperFrames is an open-source AI video editor developed by HeyGen, enabling users to create, edit, and remake videos using HTML and TypeScript. With over 115,000 stars on GitHub, it offers a browser-based studio and desktop app for seamless video editing. Core features include script-based editing, automated captioning, and integration with AI coding agents like Claude Code and Codex. HyperFrames supports deterministic MP4 rendering from HTML compositions, making it ideal for motion graphics, tutorials, and social media content. The project is community-driven and licensed under Apache 2.0.*
+> *HyperFrames is an open-source AI video editor developed by HeyGen, enabling users to create, edit, and remake videos using HTML, CSS, and JavaScript. With a user-friendly interface, it offers features like script-based editing, animated captions, and the ability to incorporate your footage. The platform supports integration with AI coding agents such as Claude Code and Codex. Key services include the browser-based HyperFrames Studio, desktop applications for Mac, Windows, and Linux, and a comprehensive catalog of reusable components. HyperFrames is built for both novice users and developers, making video production accessible and efficient.*
 
-- ⭐ 115141 stars
+- ⭐ 115849 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![hyperframes](2026/12-28/2026-12-28_daily-top_hyperframes.png)
+![hyperframes](2026/12-29/2026-12-29_daily-top_hyperframes.png)
 
-### 8. [open-code-review](https://github.com/alibaba/open-code-review)
+### 8. [or-tools](https://github.com/google/or-tools)
 
 > 🤖 **Why Recommend**  
-> *Open Code Review is a robust AI-driven code review tool designed for efficiency and accuracy, originally developed for Alibaba's internal use. It features a hybrid architecture combining deterministic pipelines with an LLM Agent, providing precise line-level comments across multiple programming languages. Key highlights include a built-in multi-language ruleset for common vulnerabilities, extensive support for various AI agents, and the ability to analyze both diffs and entire files. This tool is open-source, battle-tested, and suitable for large-scale development, enhancing code quality while reducing review time.*
+> *OR-Tools is Google's open-source suite for combinatorial optimization, designed for efficiency and portability. It features two constraint programming solvers (CP* and CP-SAT), linear programming solvers (Glop and PDLP), and wrappers for mixed integer solvers. Key algorithms include bin packing, set covering, the Traveling Salesman Problem, and vehicle routing. Available in C++ with wrappers for Python, C#, and Java, OR-Tools supports CMake and Bazel for installation. Comprehensive documentation and examples are provided to facilitate user learning and implementation.*
 
-- ⭐ 62167 stars
-- 💻 Go
-- 📅 Updated: 2026-12-28
+- ⭐ 16701 stars
+- 💻 C++
+- 📅 Updated: 2026-12-29
 
-![open-code-review](2026/12-28/2026-12-28_daily-top_open-code-review.png)
+![or-tools](2026/12-29/2026-12-29_daily-top_or-tools.png)
 
 ### 9. [demolab](https://github.com/google-gemini/demolab)
 
 > 🤖 **Why Recommend**  
-> *Gemini DemoLab is a JavaScript library featuring creative and experimental agent skills developed by the Gemini team to enhance app and web interface design. Key skills include `deep-research`, which facilitates multi-agent research and synthesis of complex topics; `gemini-frontend-design`, optimizing frontend aesthetics; `nano-banana-parallax`, for scroll-driven storytelling websites; and `research-visuals`, generating visual aids for research outputs. The repository offers easy installation across various platforms, making it a valuable tool for developers seeking advanced AI capabilities.*
+> *Gemini DemoLab is a JavaScript library featuring innovative skills designed to enhance coding agents' capabilities. Key skills include `deep-research` for multi-agent investigation, `gemini-frontend-design` for tailored web interface creation, `nano-banana-parallax` for immersive storytelling websites, and `research-visuals` for generating informative visuals. With over 11,700 stars, DemoLab excels in delivering high-quality outputs, significantly preferred in user evaluations. Installation is straightforward via various CLI tools, making it accessible for developers seeking to create standout applications and interactive demos.*
 
-- ⭐ 11442 stars
+- ⭐ 11722 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![demolab](2026/12-28/2026-12-28_daily-top_demolab.png)
+![demolab](2026/12-29/2026-12-29_daily-top_demolab.png)
 
-### 10. [ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
+### 10. [freellmapi](https://github.com/tashfeenahmed/freellmapi)
 
 > 🤖 **Why Recommend**  
-> *The **ai-pose-gallery-zh** project is an open-source AI Character Reference Workbench and ComfyUI plugin, featuring a comprehensive gallery with 1,000 original character sheets and extensive databases for poses, costumes, and portraits. It includes 7,162 reference data entries, supports tri-lingual interfaces (Chinese, English, Thai), and offers features like a dual-mode AI character synthesis studio, a zero-install Remote MCP service for easy access, and integration with multiple AI image generation protocols. The project emphasizes legal and ethical use for artistic creation and learning.*
+> *FreeLLMAPI is an innovative API that consolidates 87 free LLM providers and 1,313 model endpoints, facilitating access to 10.1 billion tokens monthly through a single OpenAI-compatible endpoint. Key features include smart routing, automatic failover, per-key rate tracking, and encrypted API keys. Users can leverage diverse model capabilities, including chat, embeddings, image, and audio generation. The platform also supports a self-updating model catalog and offers a user-friendly dashboard for managing provider keys and analytics, making it an efficient tool for personal experimentation.*
 
-- ⭐ 12204 stars
+- ⭐ 70189 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-28
+- 📅 Updated: 2026-12-29
 
-![ai-pose-gallery-zh](2026/12-28/2026-12-28_daily-top_ai-pose-gallery-zh.png)
+![freellmapi](2026/12-29/2026-12-29_daily-top_freellmapi.png)
 
 ---
 
@@ -140,4 +140,4 @@ Subscribe via RSS to get daily trending updates:
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-28 05:48:37 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-29 06:47:17 UTC
