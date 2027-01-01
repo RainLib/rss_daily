@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2026-12-31
+# 📊 🌟 GitHub Trending Daily - 2027-01-01
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **1126392** ⭐ | **193517** 🍴
+**10** 个项目 | **1313812** ⭐ | **193519** 🍴
 
-**热门语言:** `TypeScript` (4) · `JavaScript` (2) · `Rust` (2)
+**热门语言:** `JavaScript` (4) · `TypeScript` (3) · `Rust` (2)
 
-**更新时间:** 2026-12-31 05:53 UTC
+**更新时间:** 2027-01-01 06:15 UTC
 
 **分类分布:**
 
@@ -21,113 +21,113 @@
 ### 1. [plugins](https://github.com/cursor/plugins)
 
 > 🤖 **推荐理由**  
-> *The "plugins" GitHub project hosts official Cursor plugins for various developer tools, frameworks, and SaaS products, facilitating enhanced automation and integration. With over 33,000 stars, it includes standalone directories for each plugin, featuring a `.cursor-plugin/plugin.json` manifest. Key plugins provide functionalities like skill mapping, CI workflows, and productivity tools for Google services (Gmail, Drive, Calendar) and integrations with platforms such as GitHub, Salesforce, and Zoom. The project supports seamless plugin development and management, enhancing developer productivity through a robust marketplace framework.*
+> *The "plugins" project on GitHub offers a collection of official Cursor plugins designed for various developer tools, frameworks, and SaaS applications, totaling over 34,000 stars. Each plugin includes a unique manifest for individual functionality, spanning categories like Developer Tools, Productivity, and Integrations. Key highlights include tools for CI/CD workflows, real-time document management, and extensive integrations with popular platforms such as Google Workspace, Salesforce, and GitHub. The repository also supports auto-merging for new plugins, streamlining contributions while ensuring quality control.*
 
-- ⭐ 33155 stars
+- ⭐ 34025 stars
 - 💻 TypeScript
-- 📅 Updated: 2026-12-31
+- 📅 Updated: 2027-01-01
 
-![plugins](2026/12-31/2026-12-31_daily-top_plugins.png)
+![plugins](2027/01-01/2027-01-01_daily-top_plugins.png)
 
-### 2. [ARTEX](https://github.com/BaaRai/ARTEX)
-
-> 🤖 **推荐理由**  
-> *ARTEX is an AI-driven, self-hosted penetration testing system that operates autonomously with a dual-graph architecture, linking asset and exploration data. Key features include real-time evidence capture via a MITM proxy, human-in-the-loop approvals, and robust task management with multi-agent collaboration. It supports various LLMs for enhanced testing capabilities, ensuring findings are evidence-backed and verifiable. With a strong focus on security, ARTEX incorporates approval gates, budget controls, and DNS enrichment, making it a powerful tool for offensive security professionals.*
-
-- ⭐ 60097 stars
-- 💻 Go
-- 📅 Updated: 2026-12-31
-
-![ARTEX](2026/12-31/2026-12-31_daily-top_ARTEX.png)
-
-### 3. [everything](https://github.com/HeyPuter/everything)
-
-> 🤖 **推荐理由**  
-> *The Everything Project aims to rebuild and open-source the world’s software from scratch, offering free alternatives to popular proprietary applications. With over 18,900 stars on GitHub, it features a mono-repository containing diverse tools across categories like Office (e.g., Spreadsheet, Documents), Collaboration (e.g., Meetings, Teamchat), Creative Tools (e.g., Photo Studio, Video Studio), and more. Built with JavaScript, it emphasizes accessibility and community contributions, striving to democratize software development and usability for everyone.*
-
-- ⭐ 18947 stars
-- 💻 JavaScript
-- 📅 Updated: 2026-12-31
-
-![everything](2026/12-31/2026-12-31_daily-top_everything.png)
-
-### 4. [rea](https://github.com/morluto/rea)
-
-> 🤖 **推荐理由**  
-> *REA (Reverse Engineer Anything) is a powerful tool for analyzing software, enabling users to inspect app behavior and native binaries. With a focus on understanding features at the binary level, REA allows coding agents to investigate software locally, providing evidence such as functions and module relationships. It supports various targets, including native binaries, JavaScript apps, and Android applications. Key features include a command-line interface for direct analysis, practice environments, and support for tools like Hopper and Ghidra. Join the community on Discord for assistance and collaboration.*
-
-- ⭐ 517499 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-31
-
-![rea](2026/12-31/2026-12-31_daily-top_rea.png)
-
-### 5. [raea](https://github.com/shinyobjectz/raea)
-
-> 🤖 **推荐理由**  
-> *raea is a powerful Render Anything Engine that enables users to create videos, motion graphics, 3D content, and games using TypeScript, Solid, and Three.js, all rendered on their own GPU across macOS, Linux, and Windows. Key features include AI-driven editing, real-time collaboration, and fast rendering of multiple versions from a single cut. It supports ray tracing for realistic lighting and shadows, and integrates seamlessly with AI agents like Claude Code and Codex. With a user-friendly command-line interface, raea empowers creators to produce high-quality content efficiently.*
-
-- ⭐ 8836 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-31
-
-![raea](2026/12-31/2026-12-31_daily-top_raea.png)
-
-### 6. [t3code](https://github.com/pingdotgg/t3code)
-
-> 🤖 **推荐理由**  
-> *T3 Code is an open-source control plane for coding agents like Claude Code and Codex, enabling seamless interaction from any device. With a unified interface, users can initiate coding threads on their desktop and manage them via mobile apps for iOS and Android. The project supports existing agent subscriptions and offers a command-line interface for quick setup. Key features include remote access, documentation for user guides, and a community-driven approach for contributions. T3 Code is free to download for macOS, Windows, and Linux.*
-
-- ⭐ 118697 stars
-- 💻 TypeScript
-- 📅 Updated: 2026-12-31
-
-![t3code](2026/12-31/2026-12-31_daily-top_t3code.png)
-
-### 7. [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+### 2. [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
 > 🤖 **推荐理由**  
 > *UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/W. popular project, actively maintained, recently updated*
 
-- ⭐ 6322 stars
-- 🍴 479 forks
+- ⭐ 8059 stars
+- 🍴 565 forks
 - 💻 Rust
-- 📅 Updated: 2026-12-31
+- 📅 Updated: 2027-01-01
 
-![nv-uefi-unlocker](2026/12-31/2026-12-31_daily-top_nv-uefi-unlocker.png)
+![nv-uefi-unlocker](2027/01-01/2027-01-01_daily-top_nv-uefi-unlocker.png)
 
-### 8. [impeccable](https://github.com/pbakaus/impeccable)
+### 3. [ARTEX](https://github.com/BaaRai/ARTEX)
 
 > 🤖 **推荐理由**  
-> *Impeccable is a Rust-based design tool for AI coding agents, aimed at enhancing the quality of shipped products. It removes design inconsistencies, creates new elements, and evaluates results through its `critique` and `audit` commands. Key features include a slop detector with 63 rules, 24 design commands for steering, reviewing, and finalizing designs, and live editing capabilities in development environments. Compatible with numerous coding tools like Codex, GitHub Copilot, and Replit Agent, it requires no account setup, making it easy to integrate into existing workflows. Comprehensive documentation is available at impeccable.style/docs.*
+> *ARTEX is a self-hosted AI-driven penetration testing platform that features a dual-graph architecture, allowing for autonomous multi-agent offensive security assessments. It includes a planner for goal decomposition, workers executing real tools, and maintains evidence-backed findings linked to assets and HTTP traffic. Key features include human-in-the-loop approvals, verified findings with captured traffic, a recording MITM proxy, and multi-provider worker configurations. Built on Go, ARTEX is model-agnostic and supports PostgreSQL, making it adaptable for various environments.*
 
-- ⭐ 134217 stars
+- ⭐ 61166 stars
+- 💻 Go
+- 📅 Updated: 2027-01-01
+
+![ARTEX](2027/01-01/2027-01-01_daily-top_ARTEX.png)
+
+### 4. [rea](https://github.com/morluto/rea)
+
+> 🤖 **推荐理由**  
+> *REA (Reverse Engineer Anything) is a powerful TypeScript tool designed for in-depth software analysis, enabling users to reverse engineer applications, games, and websites to understand their behavior down to the binary level. With REA, users can interact with an AI coding agent to inspect software, retrieve evidence like function calls and module relationships, and recreate features for their projects. Key highlights include support for various platforms (native binaries, JavaScript, Android apps), a command-line interface, and community resources on Discord for collaboration and support.*
+
+- ⭐ 518568 stars
+- 💻 TypeScript
+- 📅 Updated: 2027-01-01
+
+![rea](2027/01-01/2027-01-01_daily-top_rea.png)
+
+### 5. [firecrawl](https://github.com/firecrawl/firecrawl)
+
+> 🤖 **推荐理由**  
+> *Firecrawl is an advanced knowledge infrastructure designed to enhance AI agents by connecting them to the web and to Alexandria, a comprehensive library of data sources. Key features include web scraping, real-time search capabilities, interactive page navigation, and autonomous data gathering through AI agents. Firecrawl offers three deployment options: Firecrawl Local for local use, Firecrawl Cloud for scalable solutions, and self-hosting for full control. The platform supports various integrations and SDKs, making it versatile for developers and AI applications.*
+
+- ⭐ 227551 stars
+- 💻 TypeScript
+- 📅 Updated: 2027-01-01
+
+![firecrawl](2027/01-01/2027-01-01_daily-top_firecrawl.png)
+
+### 6. [impeccable](https://github.com/pbakaus/impeccable)
+
+> 🤖 **推荐理由**  
+> *Impeccable is a Rust-based design tool for AI coding agents that enhances the quality of shipped code. With commands like `critique` for UX reviews and `audit` for technical checks, it ensures usability and accessibility. Key features include slop detection through 63 rules, live mode for real-time editing, and compatibility with various agents like Codex and GitHub Copilot. Users can install it easily without an account, and it generates context files to maintain design consistency. Comprehensive documentation is available at impeccable.style/docs.*
+
+- ⭐ 134760 stars
 - 💻 Rust
-- 📅 Updated: 2026-12-31
+- 📅 Updated: 2027-01-01
 
-![impeccable](2026/12-31/2026-12-31_daily-top_impeccable.png)
+![impeccable](2027/01-01/2027-01-01_daily-top_impeccable.png)
 
-### 9. [agent-wechat](https://github.com/thisnick/agent-wechat)
-
-> 🤖 **推荐理由**  
-> *Agent WeChat is a paused project with 5,806 stars, focused on enhancing the WeChat experience. Currently, development and support for issues and pull requests are halted. Users have reported account restrictions, so caution is advised for those using the last available version. The creator expresses gratitude to contributors and users for their support, which improved the project significantly. For updates on future projects, interested users can subscribe at thisnick.me/updates or follow the creator on X (@NicholaiYu).*
-
-- ⭐ 5806 stars
-- 💻 HTML
-- 📅 Updated: 2026-12-31
-
-![agent-wechat](2026/12-31/2026-12-31_daily-top_agent-wechat.png)
-
-### 10. [ponytail](https://github.com/DietrichGebert/ponytail)
+### 7. [marketingskills](https://github.com/coreyhaines31/marketingskills)
 
 > 🤖 **推荐理由**  
-> *Ponytail is a JavaScript project designed to optimize AI agent performance by mimicking the approach of a seasoned developer who prioritizes efficiency. With over 222,000 stars, it emphasizes minimal code writing, resulting in significant reductions in code length, cost, and time without sacrificing quality. Key features include `/ponytail-review` for code audits, `/ponytail-task-to-pr` for converting tasks into reviewed pull requests, and comprehensive code audits with `/ponytail-audit`. Ponytail helps developers produce effective, secure code while minimizing unnecessary complexity.*
+> *Marketingskills is a JavaScript library designed for AI agents, enhancing their capabilities in marketing tasks such as conversion optimization, copywriting, SEO, analytics, and growth engineering. With 70,428 stars, it supports platforms like Claude Code and OpenAI Codex. Key features include specialized skills for tasks like A/B testing, email automation, and social media content creation. Users can easily install skills via CLI or plugins, making it accessible for both technical marketers and founders. The project is open-source and encourages contributions.*
 
-- ⭐ 222816 stars
+- ⭐ 70428 stars
 - 💻 JavaScript
-- 📅 Updated: 2026-12-31
+- 📅 Updated: 2027-01-01
 
-![ponytail](2026/12-31/2026-12-31_daily-top_ponytail.png)
+![marketingskills](2027/01-01/2027-01-01_daily-top_marketingskills.png)
+
+### 8. [everything](https://github.com/HeyPuter/everything)
+
+> 🤖 **推荐理由**  
+> *The Everything project aims to rebuild and open-source the world’s software from scratch, offering free alternatives to proprietary tools. With over 19,000 stars on GitHub, it features a comprehensive suite of applications including Office tools (like Spreadsheet and Documents), collaboration software (Meetings and Teamchat), creative tools (Photo Studio and Video Studio), engineering applications (CAD and Building Design), and productivity solutions (Tasks and Projects). Built in JavaScript, it supports Node.js 22.12 or newer, fostering community contribution and innovation.*
+
+- ⭐ 19357 stars
+- 💻 JavaScript
+- 📅 Updated: 2027-01-01
+
+![everything](2027/01-01/2027-01-01_daily-top_everything.png)
+
+### 9. [taste-skill](https://github.com/Leonxlnx/taste-skill)
+
+> 🤖 **推荐理由**  
+> *Taste Skill (v2.6) enhances coding agents with design capabilities, enabling the creation of websites, portfolios, and dashboards through AI-driven art direction and layout selection. Users provide a brief and assets, and the skill generates layouts, copy, and browser checks, ensuring a polished final product. Key features include image inspection, type and color testing, and interactive demos. It supports multiple languages and requires Node 22+ for installation. With over 135,000 stars on GitHub, it’s a valuable tool for developers seeking effective design solutions without generic outputs.*
+
+- ⭐ 135989 stars
+- 💻 JavaScript
+- 📅 Updated: 2027-01-01
+
+![taste-skill](2027/01-01/2027-01-01_daily-top_taste-skill.png)
+
+### 10. [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
+
+> 🤖 **推荐理由**  
+> *dsh-our-free-model is a versatile local AI gateway enabling access to cutting-edge models like Kimi K3.1pro and DeepSeek V4.1 for free and unlimited use. Key features include a unified API for 170+ models, multi-account management, and intelligent decision-making for model selection. Users can deploy open-source dialogue, TTS, and video models effortlessly. Its local gateway supports OpenAI and Anthropic interfaces, offering automated routing and usage tracking. Ideal for developers and teams, it simplifies API integration and enhances productivity.*
+
+- ⭐ 103909 stars
+- 💻 JavaScript
+- 📅 Updated: 2027-01-01
+
+![dsh-our-free-model](2027/01-01/2027-01-01_daily-top_dsh-our-free-model.png)
 
 ---
 
@@ -141,4 +141,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2026-12-31 05:53:21 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2027-01-01 06:15:04 UTC
