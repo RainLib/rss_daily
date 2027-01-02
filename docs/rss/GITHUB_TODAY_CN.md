@@ -1,14 +1,14 @@
-# 📊 🌟 GitHub Trending Daily - 2027-01-01
+# 📊 🌟 GitHub Trending Daily - 2027-01-02
 
 > > 📅 每日精选 GitHub 热门仓库 | 基于智能算法推荐
 
 ## 📋 Overview
 
-**10** 个项目 | **1313812** ⭐ | **193519** 🍴
+**10** 个项目 | **792583** ⭐ | **75697** 🍴
 
-**热门语言:** `JavaScript` (4) · `TypeScript` (3) · `Rust` (2)
+**热门语言:** `TypeScript` (5) · `Rust` (3) · `JavaScript` (1)
 
-**更新时间:** 2027-01-01 06:15 UTC
+**更新时间:** 2027-01-02 05:43 UTC
 
 **分类分布:**
 
@@ -18,116 +18,117 @@
 
 ## 🌟 每日 Top 10 精选
 
-### 1. [plugins](https://github.com/cursor/plugins)
-
-> 🤖 **推荐理由**  
-> *The "plugins" project on GitHub offers a collection of official Cursor plugins designed for various developer tools, frameworks, and SaaS applications, totaling over 34,000 stars. Each plugin includes a unique manifest for individual functionality, spanning categories like Developer Tools, Productivity, and Integrations. Key highlights include tools for CI/CD workflows, real-time document management, and extensive integrations with popular platforms such as Google Workspace, Salesforce, and GitHub. The repository also supports auto-merging for new plugins, streamlining contributions while ensuring quality control.*
-
-- ⭐ 34025 stars
-- 💻 TypeScript
-- 📅 Updated: 2027-01-01
-
-![plugins](2027/01-01/2027-01-01_daily-top_plugins.png)
-
-### 2. [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
+### 1. [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
 > 🤖 **推荐理由**  
 > *UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/W. popular project, actively maintained, recently updated*
 
-- ⭐ 8059 stars
-- 🍴 565 forks
+- ⭐ 9937 stars
+- 🍴 661 forks
 - 💻 Rust
-- 📅 Updated: 2027-01-01
+- 📅 Updated: 2027-01-02
 
-![nv-uefi-unlocker](2027/01-01/2027-01-01_daily-top_nv-uefi-unlocker.png)
+![nv-uefi-unlocker](2027/01-02/2027-01-02_daily-top_nv-uefi-unlocker.png)
 
-### 3. [ARTEX](https://github.com/BaaRai/ARTEX)
+### 2. [raea](https://github.com/shinyobjectz/raea)
 
 > 🤖 **推荐理由**  
-> *ARTEX is a self-hosted AI-driven penetration testing platform that features a dual-graph architecture, allowing for autonomous multi-agent offensive security assessments. It includes a planner for goal decomposition, workers executing real tools, and maintains evidence-backed findings linked to assets and HTTP traffic. Key features include human-in-the-loop approvals, verified findings with captured traffic, a recording MITM proxy, and multi-provider worker configurations. Built on Go, ARTEX is model-agnostic and supports PostgreSQL, making it adaptable for various environments.*
+> *raea is the Render Anything Engine that empowers users to create videos, motion graphics, and games using TypeScript with Solid and Three.js, all rendered on local GPUs for macOS, Linux, and Windows. Key features include AI-driven editing, rapid rendering of multiple versions, real-time collaboration, and detailed scene checks. Users can easily modify scenes with simple commands, integrate audio, and leverage ray tracing for realistic visuals. It's free, requires no account, and supports integration with AI agents like Claude Code and Codex, making it ideal for dynamic content creation.*
 
-- ⭐ 61166 stars
+- ⭐ 10388 stars
+- 💻 TypeScript
+- 📅 Updated: 2027-01-02
+
+![raea](2027/01-02/2027-01-02_daily-top_raea.png)
+
+### 3. [firecrawl](https://github.com/firecrawl/firecrawl)
+
+> 🤖 **推荐理由**  
+> *Firecrawl is a powerful knowledge infrastructure designed to enhance AI agents by connecting them to the web and to Alexandria, a comprehensive data library. With over 228,000 stars on GitHub, Firecrawl offers three primary services: Firecrawl Local, a self-hosted solution; Firecrawl Cloud, a scalable online service; and Self-hosting for complete control. Key features include web scraping, search capabilities, data interaction, and autonomous data gathering through an intelligent agent. It supports various SDKs and integrates seamlessly with existing AI tools, ensuring efficient data retrieval and processing.*
+
+- ⭐ 228564 stars
+- 💻 TypeScript
+- 📅 Updated: 2027-01-02
+
+![firecrawl](2027/01-02/2027-01-02_daily-top_firecrawl.png)
+
+### 4. [ARTEX](https://github.com/BaaRai/ARTEX)
+
+> 🤖 **推荐理由**  
+> *Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.. popular project, actively maintained, recently updated*
+
+- ⭐ 62023 stars
+- 🍴 22410 forks
 - 💻 Go
-- 📅 Updated: 2027-01-01
+- 📅 Updated: 2027-01-02
 
-![ARTEX](2027/01-01/2027-01-01_daily-top_ARTEX.png)
+![ARTEX](2027/01-02/2027-01-02_daily-top_ARTEX.png)
 
-### 4. [rea](https://github.com/morluto/rea)
+### 5. [hyperframes](https://github.com/heygen-com/hyperframes)
 
 > 🤖 **推荐理由**  
-> *REA (Reverse Engineer Anything) is a powerful TypeScript tool designed for in-depth software analysis, enabling users to reverse engineer applications, games, and websites to understand their behavior down to the binary level. With REA, users can interact with an AI coding agent to inspect software, retrieve evidence like function calls and module relationships, and recreate features for their projects. Key highlights include support for various platforms (native binaries, JavaScript, Android apps), a command-line interface, and community resources on Discord for collaboration and support.*
+> *HyperFrames is an open-source AI video editor by HeyGen that enables users to create, edit, and remake videos using HTML, CSS, and JavaScript. It features a browser-based studio, a desktop app, and CLI integration, allowing seamless interaction with AI coding agents like Claude Code and Codex. Users can generate MP4 videos with deterministic outputs and utilize a rich catalog of components for transitions and overlays. With a free plan available, HyperFrames caters to both novice and professional creators, making video production intuitive and accessible.*
 
-- ⭐ 518568 stars
+- ⭐ 118360 stars
 - 💻 TypeScript
-- 📅 Updated: 2027-01-01
+- 📅 Updated: 2027-01-02
 
-![rea](2027/01-01/2027-01-01_daily-top_rea.png)
+![hyperframes](2027/01-02/2027-01-02_daily-top_hyperframes.png)
 
-### 5. [firecrawl](https://github.com/firecrawl/firecrawl)
+### 6. [plugins](https://github.com/cursor/plugins)
 
 > 🤖 **推荐理由**  
-> *Firecrawl is an advanced knowledge infrastructure designed to enhance AI agents by connecting them to the web and to Alexandria, a comprehensive library of data sources. Key features include web scraping, real-time search capabilities, interactive page navigation, and autonomous data gathering through AI agents. Firecrawl offers three deployment options: Firecrawl Local for local use, Firecrawl Cloud for scalable solutions, and self-hosting for full control. The platform supports various integrations and SDKs, making it versatile for developers and AI applications.*
+> *The "plugins" repository hosts official Cursor plugins for various developer tools and SaaS products, enabling enhanced productivity and automation. With over 34,500 stars, it includes standalone plugins like "Teaching" for skill mapping, "Grok Voice" for voice integration, and "Cursor SDK" for app development using TypeScript. The project also features numerous integrations for popular services such as Google Drive, GitHub, and Zoom, facilitating seamless workflows across multiple platforms. Each plugin has a dedicated directory with a manifest, ensuring easy management and scalability.*
 
-- ⭐ 227551 stars
+- ⭐ 34534 stars
 - 💻 TypeScript
-- 📅 Updated: 2027-01-01
+- 📅 Updated: 2027-01-02
 
-![firecrawl](2027/01-01/2027-01-01_daily-top_firecrawl.png)
+![plugins](2027/01-02/2027-01-02_daily-top_plugins.png)
 
-### 6. [impeccable](https://github.com/pbakaus/impeccable)
+### 7. [archify](https://github.com/tt-a1i/archify)
 
 > 🤖 **推荐理由**  
-> *Impeccable is a Rust-based design tool for AI coding agents that enhances the quality of shipped code. With commands like `critique` for UX reviews and `audit` for technical checks, it ensures usability and accessibility. Key features include slop detection through 63 rules, live mode for real-time editing, and compatibility with various agents like Codex and GitHub Copilot. Users can install it easily without an account, and it generates context files to maintain design consistency. Comprehensive documentation is available at impeccable.style/docs.*
+> *Archify transforms ideas, plans, or codebases into interactive diagrams or one-page answers, offering 10 diagram types, Architecture Diagnosis, and PR walkthroughs. Key features include offline editing with Direct Edit, a range of visual presets, and multi-language support for diagnosis. Integration with AI agents like Claude Code and Codex enhances functionality, enabling automated diagram generation from descriptions. Archify is open-source, facilitating customization and community contributions, and includes an intuitive online Mermaid converter for seamless diagram creation.*
 
-- ⭐ 134760 stars
+- ⭐ 116902 stars
+- 💻 JavaScript
+- 📅 Updated: 2027-01-02
+
+![archify](2027/01-02/2027-01-02_daily-top_archify.png)
+
+### 8. [shannon](https://github.com/KeygraphHQ/shannon)
+
+> 🤖 **推荐理由**  
+> *Shannon is an autonomous AI pentester for web applications and APIs, designed to identify and exploit vulnerabilities before they reach production. Key features include advanced code analysis, real exploit execution for verified vulnerabilities, seamless CI/CD integrations, and multi-format reporting (PDF, Markdown, SARIF). With support for various AI providers and a focus on OWASP standards, Shannon operates locally and securely, ensuring user data remains private. It empowers developers by shifting pentesting into the software development lifecycle, making security an ongoing priority.*
+
+- ⭐ 56546 stars
+- 💻 TypeScript
+- 📅 Updated: 2027-01-02
+
+![shannon](2027/01-02/2027-01-02_daily-top_shannon.png)
+
+### 9. [impeccable](https://github.com/pbakaus/impeccable)
+
+> 🤖 **推荐理由**  
+> *Impeccable is a design vocabulary for AI coding agents, streamlining the development process by enhancing design quality. It features 24 commands for steering, reviewing, and finishing UI elements, including `critique` for UX assessments and `audit` for performance checks. Compatible with various agents like GitHub Copilot and Codex, it requires no account and installs via `npx impeccable install`. The tool addresses design consistency and usability, detects slop, and facilitates real-time iteration with live mode. Comprehensive documentation is available at impeccable.style/docs.*
+
+- ⭐ 135189 stars
 - 💻 Rust
-- 📅 Updated: 2027-01-01
+- 📅 Updated: 2027-01-02
 
-![impeccable](2027/01-01/2027-01-01_daily-top_impeccable.png)
+![impeccable](2027/01-02/2027-01-02_daily-top_impeccable.png)
 
-### 7. [marketingskills](https://github.com/coreyhaines31/marketingskills)
-
-> 🤖 **推荐理由**  
-> *Marketingskills is a JavaScript library designed for AI agents, enhancing their capabilities in marketing tasks such as conversion optimization, copywriting, SEO, analytics, and growth engineering. With 70,428 stars, it supports platforms like Claude Code and OpenAI Codex. Key features include specialized skills for tasks like A/B testing, email automation, and social media content creation. Users can easily install skills via CLI or plugins, making it accessible for both technical marketers and founders. The project is open-source and encourages contributions.*
-
-- ⭐ 70428 stars
-- 💻 JavaScript
-- 📅 Updated: 2027-01-01
-
-![marketingskills](2027/01-01/2027-01-01_daily-top_marketingskills.png)
-
-### 8. [everything](https://github.com/HeyPuter/everything)
+### 10. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 
 > 🤖 **推荐理由**  
-> *The Everything project aims to rebuild and open-source the world’s software from scratch, offering free alternatives to proprietary tools. With over 19,000 stars on GitHub, it features a comprehensive suite of applications including Office tools (like Spreadsheet and Documents), collaboration software (Meetings and Teamchat), creative tools (Photo Studio and Video Studio), engineering applications (CAD and Building Design), and productivity solutions (Tasks and Projects). Built in JavaScript, it supports Node.js 22.12 or newer, fostering community contribution and innovation.*
+> *ffmpeg-skill is a powerful local video editing tool designed for AI agents, enabling users to specify changes via simple commands. Key features include automatic captioning, removal of filler words, and loudness adjustments—all executed in a single encode using FFmpeg without the need for cloud services or API keys. The tool supports various AI agents like Claude Code, Cursor, and Codex, and includes advanced functionalities like face detection, speech recognition, and detailed review options. With over 20,000 stars on GitHub, it streamlines video editing while ensuring privacy and efficiency.*
 
-- ⭐ 19357 stars
-- 💻 JavaScript
-- 📅 Updated: 2027-01-01
+- ⭐ 20140 stars
+- 💻 Rust
+- 📅 Updated: 2027-01-02
 
-![everything](2027/01-01/2027-01-01_daily-top_everything.png)
-
-### 9. [taste-skill](https://github.com/Leonxlnx/taste-skill)
-
-> 🤖 **推荐理由**  
-> *Taste Skill (v2.6) enhances coding agents with design capabilities, enabling the creation of websites, portfolios, and dashboards through AI-driven art direction and layout selection. Users provide a brief and assets, and the skill generates layouts, copy, and browser checks, ensuring a polished final product. Key features include image inspection, type and color testing, and interactive demos. It supports multiple languages and requires Node 22+ for installation. With over 135,000 stars on GitHub, it’s a valuable tool for developers seeking effective design solutions without generic outputs.*
-
-- ⭐ 135989 stars
-- 💻 JavaScript
-- 📅 Updated: 2027-01-01
-
-![taste-skill](2027/01-01/2027-01-01_daily-top_taste-skill.png)
-
-### 10. [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)
-
-> 🤖 **推荐理由**  
-> *dsh-our-free-model is a versatile local AI gateway enabling access to cutting-edge models like Kimi K3.1pro and DeepSeek V4.1 for free and unlimited use. Key features include a unified API for 170+ models, multi-account management, and intelligent decision-making for model selection. Users can deploy open-source dialogue, TTS, and video models effortlessly. Its local gateway supports OpenAI and Anthropic interfaces, offering automated routing and usage tracking. Ideal for developers and teams, it simplifies API integration and enhances productivity.*
-
-- ⭐ 103909 stars
-- 💻 JavaScript
-- 📅 Updated: 2027-01-01
-
-![dsh-our-free-model](2027/01-01/2027-01-01_daily-top_dsh-our-free-model.png)
+![ffmpeg-skill](2027/01-02/2027-01-02_daily-top_ffmpeg-skill.png)
 
 ---
 
@@ -141,4 +142,4 @@
 
 ---
 
-*⚡ Powered by Smart Trending Algorithm | Generated at 2027-01-01 06:15:04 UTC
+*⚡ Powered by Smart Trending Algorithm | Generated at 2027-01-02 05:43:45 UTC
